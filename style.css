@@ -729,6 +729,12 @@ figure.phone { margin: 0; }
 .lookup-msg-info { color: var(--ink-2); }
 .lookup-waiting { display: grid; gap: 10px; }
 .lookup-waiting p { margin: 0; }
+.lookup-promo { margin-top: 14px; display: grid; gap: 12px; padding: clamp(16px, 3vw, 22px); border-radius: var(--radius-lg); background: var(--ink); color: var(--paper); }
+.lookup-promo h3 { margin: 0 0 4px; font-size: 1.05rem; color: var(--paper); }
+.lookup-promo p { margin: 0; color: color-mix(in srgb, var(--paper) 78%, transparent); }
+.lookup-promo-list { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; color: color-mix(in srgb, var(--paper) 88%, transparent); }
+.lookup-promo-list b { color: var(--paper); }
+.lookup-promo .btn { justify-self: start; }
 .lookup-stop {
   justify-self: start; font: inherit; font-size: var(--text-sm); font-weight: 700; color: var(--ink-2);
   background: transparent; border: 1.5px solid var(--line); border-radius: 999px; padding: 4px 12px; cursor: pointer;

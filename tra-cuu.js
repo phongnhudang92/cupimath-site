@@ -208,7 +208,34 @@
     stopBtn.type = 'button';
     stopBtn.addEventListener('click', onStop);
     box.append(el('p', null, text), stopBtn);
-    out.replaceChildren(box);
+    out.replaceChildren(box, promo());
+  }
+
+  // Trong lúc chờ điểm (có khi vài phút): giới thiệu Cú Pi Math + vài tính năng nổi bật + nút học thử.
+  var PROMO_FEATURES = [
+    ['Bài giảng từng dạng toán', 'từ mầm non đến lớp 9, có video cô giáo và Cú Pi giảng từng bước'],
+    ['Đề thi thử Toán quốc tế', 'TIMO, HKIMO, FMO, Kangaroo, SEAMO… bấm giờ như thi thật, có lời giải từng câu'],
+    ['Đấu trường và phần thưởng', 'cùng bạn bè đánh boss, nuôi Cú Pi, giữ nhịp học mỗi ngày'],
+    ['Phụ huynh theo dõi tiến độ', 'biết con mạnh yếu ở dạng nào để ôn đúng chỗ']
+  ];
+  function promo() {
+    var box = el('aside', 'lookup-promo');
+    var head = el('div', 'lookup-promo-head');
+    head.append(
+      el('h3', null, 'Trong lúc chờ điểm, bố mẹ làm quen với Cú Pi Math nhé'),
+      el('p', null, 'Cú Pi Math là app học toán tư duy và luyện thi Toán quốc tế cho bé từ mầm non đến lớp 9, dạy bằng tiếng Việt, '
+        + 'chạy trên điện thoại và máy tính.'));
+    var list = el('ul', 'lookup-promo-list');
+    PROMO_FEATURES.forEach(function (f) {
+      var li = el('li');
+      li.append(el('b', null, f[0]), document.createTextNode(': ' + f[1]));
+      list.append(li);
+    });
+    var a = el('a', 'btn', 'Học thử ngay');
+    a.href = '/app/';
+    a.setAttribute('data-track', 'tra-cuu-cho');
+    box.append(head, list, a);
+    return box;
   }
 
   function focusOn(node) {
@@ -261,7 +288,7 @@
   function nudge(c) {
     var who = callName(c.name);
     var text = notPassed(c) ? 'Cùng Cú Pi ôn lại cho ' + who + ' để lần sau tốt hơn'
-      : hasResult(c) ? (isTimo() ? 'Luyện đề vòng quốc gia cho ' : 'Luyện đề vòng tiếp theo cho ') + who
+      : hasResult(c) ? (isTimo() ? 'Luyện đề vòng quốc tế cho ' : 'Luyện đề vòng tiếp theo cho ') + who
       : 'Cho ' + who + ' luyện đề trong lúc chờ điểm';
     var a = el('a', 'lookup-nudge', text);
     a.href = appExamHref(gradeOf(c.grade)) || '/app/';
@@ -318,12 +345,12 @@
   function invite(hasScore) {
     var box = el('aside', 'cta-box lookup-cta');
     var text = el('div');
-    var round = isTimo() ? 'vòng quốc gia' : 'vòng tiếp theo';
+    var round = isTimo() ? 'vòng quốc tế và các kì thi sắp tới' : 'vòng tiếp theo';
     text.append(
       el('h2', null, hasScore ? 'Tiếp đà cho ' + round : 'Trong lúc chờ điểm, ôn trước ' + round),
       el('p', null, isTimo()
-        ? 'Vòng quốc gia TIMO thi đề tiếng Anh và chỉ ghi đáp số. Trên Cú Pi Math, con luyện đề thi thử vòng quốc gia '
-          + 'đúng cấu trúc, có chú thích tiếng Việt và lời giải từng câu.'
+        ? 'Đề TIMO vòng quốc gia và quốc tế bằng tiếng Anh, chỉ ghi đáp số. Trên Cú Pi Math, con luyện đề thi thử '
+          + 'đúng cấu trúc, có chú thích tiếng Việt và lời giải từng câu, cùng nhiều cuộc thi khác như HKIMO, FMO, Kangaroo, SEAMO.'
         : 'Trên Cú Pi Math, con luyện đề thi thử ' + exam.label.replace(/\s*\d{4}(-\d{4})?.*$/, '')
           + ' và nhiều cuộc thi Toán quốc tế khác đúng cấu trúc, chấm điểm và có lời giải từng câu.'),
       el('p', null, 'Muốn con học toán tư duy đều đặn? Cú Pi có bài giảng từng dạng toán từ mầm non đến lớp 9, '
@@ -361,7 +388,6 @@
     if (!info) return null;
     var g = /-vqt$/.test(exam.key) ? null : commonGrade(list);
     var nxt = info.next && g !== null && info.next.grades.indexOf(g) >= 0 ? info.next : null;
-    var round = nxt ? ' ' + nxt.label : '';
     var href = info.base;
     if (nxt) href = nxt.base + gradeSlug(g) + '/';
     else if (g !== null && info.grades.indexOf(g) >= 0) href = info.base + gradeSlug(g) + '/';
@@ -369,10 +395,10 @@
     var box = el('aside', 'cta-box lookup-practice');
     var text = el('div');
     text.append(
-      el('h2', null, where ? 'Làm thử đề ' + info.name + round + where : 'Đề thi thử ' + info.name + ' có đáp án'),
+      el('h2', null, where ? 'Làm thử đề ' + info.name + where : 'Đề thi thử ' + info.name + ' có đáp án'),
       el('p', null, 'Đề do Cú Pi Math biên soạn theo cấu trúc đã công bố, có đáp án và lời giải từng câu, xem miễn phí.'));
     var app = where ? appExamHref(g) : null;
-    var a = el('a', 'btn', app ? 'Cho con làm thử ngay' : where ? 'Xem đề ' + info.name + round + where : 'Xem đề thi thử ' + info.name);
+    var a = el('a', 'btn', app ? 'Cho con làm thử ngay' : where ? 'Xem đề ' + info.name + where : 'Xem đề thi thử ' + info.name);
     a.href = app || href;
     a.setAttribute('data-track', 'tra-cuu-de');
     box.append(text, a);
