@@ -79,7 +79,7 @@
    "headline": "Đề thi SASMO lớp 8 có đáp án: 25 câu, 90 phút",
    "description": "Đề thi SASMO lớp 8 có đáp án: vòng quốc gia, 25 câu, 90 phút, theo cấu trúc đã công bố. Xem đề và lời giải miễn phí.",
    "inLanguage": "vi",
-   "dateModified": "2026-12-14",
+   "dateModified": "2026-12-24",
    "datePublished": "2026-10-02",
    "mainEntityOfPage": "https://cupimath.com/de-thi-sasmo/lop-8/",
    "image": "https://cupimath.com/img/og-thcs.png?v=5",
@@ -141,77 +141,47 @@
     {
      "@type": "Question",
      "name": "Câu 1",
-     "text": "Tìm số nhỏ nhất có bốn chữ số mà chia cho 6, 7 hoặc 10 đều dư 1. A. 1049  B. 1050  C. 1051  D. 1261  E. 1471",
+     "text": "Kim tự tháp số 5 tầng: mỗi ô ở tầng trên bằng tổng hai ô nằm ngay dưới nó. Hàng đáy (từ trái sang phải): 1, 7, 6, 1, x. Ô trên cùng là 78. Tìm x. A. 4  B. 8  C. 9  D. 12  E. 19",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: C. 1051. Nhận dạng: số chia 6, 7 và 10 đều dư 1. Ý tưởng: gọi N là số cần tìm; N − 1 chia hết cho cả 6, 7 và 10. Bước 1: BCNN(6, 7, 10) = 210 (6 = 2 × 3, 10 = 2 × 5 → lấy số mũ lớn nhất: 2 × 3 × 5 × 7). Bước 2: N = 210 × t + 1 (t = 0, 1, 2, …). Bước 3: N ≥ 1000 nên 210 × t ≥ 1000 − 1 = 999; 999 : 210 = 4 (dư 159), t nhỏ nhất là 5: N = 210 × 5 + 1 = 1051. Vậy số cần tìm là 1051."
+      "text": "Đáp án: C. 9. Nhận dạng: kim tự tháp số, mỗi ô bằng tổng hai ô dưới nó, hỏi một ô ở hàng đáy. Ý tưởng: dựng từng tầng từ đáy lên đỉnh, giữ x như một số chưa biết, rồi viết ô trên cùng theo x và giải phương trình. Bước 1: Dựng từng tầng từ hàng đáy lên, giữ x như một số chưa biết (tầng 1 là hàng đáy): tầng 2: 8, 13, 7, x + 1; tầng 3: 21, 20, x + 8; tầng 4: 41, x + 28; đỉnh: x + 69. Bước 2: Ô trên cùng là 78: x + 69 = 78, nên x = 78 − 69 = 9. Vậy x = 9. Mẹo: hệ số của x (1) là số đường đi từ ô đó lên đỉnh, hàng đáy 5 ô có hệ số 1, 4, 6, 4, 1."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 2",
-     "text": "Sơn kín 6 mặt một khối lập phương cần 3 lọ sơn. Khối trong hình gồm 6 khối lập phương như thế xếp chồng (lưới bên phải ghi số tầng mỗi chỗ, nhìn từ trên). Cần ít nhất bao nhiêu lọ sơn để sơn tất cả các mặt trừ mặt đáy của khối? A. 1  B. 11  C. 13  D. 18  E. 22",
+     "text": "Tính tổng của 20 bội liên tiếp của 3, biết số nhỏ nhất trong đó là 828. A. 17100  B. 17130  C. 17132  D. 17160  E. 34260",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: B. 11. Nhận dạng: sơn các mặt ngoài của khối lập phương xếp chồng, không có chỗ lõm bị che. Ý tưởng: đếm số ô nhìn thấy từ mỗi hướng: trước = sau, bên trái = bên phải, trên = dưới. Bước 1: Nhìn từ trước (mỗi cột lấy số tầng cao nhất): 3 + 1 + 1 = 5; nhìn từ bên (mỗi hàng): 3 + 1 = 4; nhìn từ trên: 4 ô. Bước 2: Số mặt cần sơn (tất cả các mặt trừ mặt đáy): 2 × (5 + 4) + 4 = 22. Bước 3: Mỗi lọ sơn được 6 : 3 = 2 mặt, nên cần 22 : 2 = 11 lọ. Vậy cần ít nhất 11 lọ sơn."
+      "text": "Đáp án: B. 17130. Nhận dạng: tổng 20 bội liên tiếp của 3 (dãy cách đều), biết số nhỏ nhất. Ý tưởng: tìm số ở đầu kia rồi ghép số đầu với số cuối. Bước 1: Từ số đầu tới số cuối có 20 − 1 = 19 khoảng cách, mỗi khoảng 3 (hai bội liên tiếp của 3 hơn kém nhau 3). Bước 2: Số lớn nhất: 828 + 19 × 3 = 885. Bước 3: Ghép số đầu với số cuối: 828 + 885 = 1713; 20 số tạo thành 20 : 2 = 10 cặp. Bước 4: Tổng: 1713 × 10 = 17130. Vậy tổng bằng 17130."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 3",
-     "text": "Người ta đếm được 51 con gồm gà và bò, tổng cộng có 188 chân. Hỏi có bao nhiêu con gà? A. 3  B. 6  C. 7  D. 8  E. 86",
+     "text": "Sơn kín 6 mặt một khối lập phương cần 3 lọ sơn. Khối trong hình gồm 6 khối lập phương như thế xếp chồng (lưới bên phải ghi số tầng mỗi chỗ, nhìn từ trên). Cần ít nhất bao nhiêu lọ sơn để sơn tất cả các mặt trừ mặt đáy của khối? A. 1  B. 7  C. 10  D. 11  E. 18",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: D. 8. Nhận dạng: hai loại, biết tổng số và tổng số chân, hỏi số lượng một loại. Ý tưởng: giả sử tất cả đều là loại có giá trị nhỏ hơn, phần chân thừa ra chia cho phần chênh của mỗi lần thay là số loại kia. Bước 1: Giả sử cả 51 con đều là gà (2 chân mỗi con): tổng là 2 × 51 = 102 chân. Bước 2: Thực tế 188 chân, thừa ra 188 − 102 = 86 chân. Bước 3: Mỗi lần thay 1 gà bằng 1 bò thì tổng tăng 4 − 2 = 2 chân, nên số bò là 86 : 2 = 43. Bước 4: Số gà là 51 − 43 = 8. Kiểm: 2 × 8 + 4 × 43 = 188. Vậy có 8 con gà."
+      "text": "Đáp án: D. 11. Nhận dạng: sơn các mặt ngoài của khối lập phương xếp chồng, không có chỗ lõm bị che. Ý tưởng: đếm số ô nhìn thấy từ mỗi hướng: trước = sau, bên trái = bên phải, trên = dưới. Bước 1: Nhìn từ trước (mỗi cột lấy số tầng cao nhất): 3 + 1 + 1 = 5; nhìn từ bên (mỗi hàng): 3 + 1 = 4; nhìn từ trên: 4 ô. Bước 2: Số mặt cần sơn (tất cả các mặt trừ mặt đáy): 2 × (5 + 4) + 4 = 22. Bước 3: Mỗi lọ sơn được 6 : 3 = 2 mặt, nên cần 22 : 2 = 11 lọ. Vậy cần ít nhất 11 lọ sơn."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 4",
-     "text": "Khi xoay một trang giấy 180° (lộn ngược cả số), các chữ số 0, 1, 8 vẫn đọc là 0, 1, 8, còn 6 đọc thành 9 và 9 đọc thành 6. Số 69909 được viết trên trang giấy rồi xoay 180° thì đọc ra một số mới. Hiệu của số lớn và số bé trong hai số đó là bao nhiêu? A. 9235  B. 9238  C. 9239  D. 9240  E. 21177",
+     "text": "Số 15⁵ có bao nhiêu ước dương? A. 25  B. 36  C. 37  D. 38  E. 41",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: D. 9240. Nhận dạng: xoay một số 180°, hỏi số mới hoặc hiệu, tổng của hai số. Ý tưởng: xoay 180° thì thứ tự chữ số bị đảo ngược (chữ số đầu xuống cuối) và mỗi chữ số đổi theo quy tắc: 0, 1, 8 giữ nguyên, 6 thành 9, 9 thành 6. Bước 1: Đảo thứ tự các chữ số của 69909: 90996. Bước 2: Đổi từng chữ số (6 thành 9, 9 thành 6, các chữ số khác giữ nguyên): 60669. Bước 3: Hiệu hai số: 69909 − 60669 = 9240. Vậy hiệu là 9240."
+      "text": "Đáp án: B. 36. Nhận dạng: đếm số ước của một luỹ thừa. Ý tưởng: phân tích cơ số ra thừa số nguyên tố, nhân mỗi số mũ với số mũ của luỹ thừa. Bước 1: 15 = 3 × 5, nên 15⁵ = (3 × 5)⁵ = 3⁵ × 5⁵. Bước 2: Số mũ của 3 chọn từ 0 đến 5: 6 cách; số mũ của 5 chọn từ 0 đến 5: 6 cách. Bước 3: Số ước = 6 × 6 = 36. Vậy 15⁵ có 36 ước."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 5",
-     "text": "Gọi x₁, x₂ là hai nghiệm của phương trình x² − 14x + 24 = 0. Tính x₁² + x₂². A. 147  B. 148  C. 172  D. 196  E. 244",
-     "eduQuestionType": "Flashcard",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Đáp án: B. 148. Nhận dạng: hỏi biểu thức đối xứng của hai nghiệm, không cần tìm nghiệm. Ý tưởng: định lí Viète: phương trình x² − Sx + P = 0 có tổng hai nghiệm S, tích P. Bước 1: Viète: x₁ + x₂ = 14, x₁ × x₂ = 24. Bước 2: x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂. Bước 3: = 14² − 2 × 24 = 196 − 48 = 148. Vậy x₁² + x₂² = 148."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Câu 6",
-     "text": "Trên kệ có 5 viên bi xanh, 3 viên bi đen, 7 viên bi vàng. Có bao nhiêu cách lấy ra cùng lúc 2 viên bi khác màu? A. 71  B. 73  C. 75  D. 105  E. 142",
-     "eduQuestionType": "Flashcard",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Đáp án: A. 71. Nhận dạng: quy tắc nhân và cộng, chọn 2 viên bi khác màu. Ý tưởng: chia theo cặp màu; trong mỗi cặp, chọn 1 viên bi màu này và 1 viên bi màu kia nên nhân; các cặp màu cộng lại. Bước 1 (các cặp màu): xanh – đen, xanh – vàng, đen – vàng. Bước 2 (mỗi cặp nhân): 5 × 3 = 15, 5 × 7 = 35, 3 × 7 = 21. Bước 3 (cộng): 15 + 35 + 21 = 71. Vậy có 71 cách. Mẹo: kiểm tra: số cách lấy 2 viên bi bất kì trừ số cách lấy 2 viên bi cùng màu cũng ra 71."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Câu 7",
-     "text": "Có bao nhiêu số nguyên x thoả mãn x² − 14x ≤ −40? A. 5  B. 6  C. 7  D. 8  E. 10",
-     "eduQuestionType": "Flashcard",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Đáp án: C. 7. Nhận dạng: bất phương trình có x², hỏi các nghiệm nguyên. Ý tưởng: chuyển về một vế, phân tích thành tích hai nhân tử; tích âm (hoặc bằng 0) khi hai nhân tử trái dấu. Bước 1: Chuyển vế: x² − 14x + 40 ≤ 0. Hai số có tích 40, tổng −14 là −4 và −10: (x − 4)(x − 10) ≤ 0. Bước 2: (x − 4) lớn hơn (x − 10), tích ≤ 0 nên x − 4 ≥ 0 và x − 10 ≤ 0. Bước 3: 4 ≤ x ≤ 10: số nguyên từ 4 đến 10: 10 − 4 + 1 = 7 số. Vậy có 7 số nguyên."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Câu 8",
-     "text": "Tìm giá trị lớn nhất của biểu thức D = −3x² + 24x − 7. A. 41  B. 44  C. 45  D. 46  E. 51",
+     "text": "Tìm giá trị lớn nhất của biểu thức D = −3x² + 24x − 7. A. 41  B. 42  C. 43  D. 46  E. 51",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -220,38 +190,48 @@
     },
     {
      "@type": "Question",
-     "name": "Câu 9",
-     "text": "Có bao nhiêu cặp số nguyên (x, y) thoả mãn xy + 4x − 4y = 58? A. 16  B. 17  C. 18  D. 19  E. 20",
+     "name": "Câu 6",
+     "text": "Gieo một con xúc xắc cân đối (các mặt 1 đến 6 chấm) 3 lần liên tiếp. Tính xác suất để tổng các số chấm chia hết cho 6. Viết xác suất đó thành phân số tối giản a/b. Tính a + b. A. 2  B. 3  C. 4  D. 6  E. 7",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: A. 16. Nhận dạng: phương trình có xy, x, y, hỏi mọi nghiệm nguyên (cả âm). Ý tưởng: nhóm thành tích hai ngoặc bằng một số; mỗi ước của số đó cho đúng một nghiệm. Bước 1: Trừ 16 hai vế: xy + 4x − 4y − 16 = 42. Bước 2: Nhóm: x(y + 4) − 4(y + 4) = (x − 4)(y + 4) = 42. Bước 3: x − 4 là một ước của 42 (dương hoặc âm), y + 4 là thương; mỗi ước cho một cặp (x, y) nguyên. Bước 4: 42 có 8 ước dương (1, 2, 3, 6, 7, 14, 21, 42), thêm 8 ước âm: 8 × 2 = 16. Vậy có 16 cặp."
+      "text": "Đáp án: E. 7. Nhận dạng: gieo xúc xắc nhiều lần, xác suất theo tổng các số chấm. Ý tưởng: cho 2 lần đầu tự do, rồi đếm số mặt của lần cuối làm tổng đúng điều kiện. Bước 1 (số kết quả có thể): 6 × 6 × 6 = 216. Bước 2 (2 lần đầu): 6 × 6 = 36 cách; với mỗi cách, tổng đã biết. Bước 3 (lần cuối): 6 mặt 1, 2, …, 6 có đủ 6 số dư khác nhau khi chia cho 6, nên đúng 1 mặt làm tổng chia hết cho 6: 1 cách; thoả: 36 × 1 = 36. Bước 4 (xác suất): 36/216 = 1/6. Bước 5 (tính a + b): xác suất là 1/6, a = 1, b = 6; 1 + 6 = 7. Vậy a + b = 7. Mẹo: kết quả không phụ thuộc số lần gieo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Câu 7",
+     "text": "Người ta đếm được 51 con gồm gà và bò, tổng cộng có 188 chân. Hỏi có bao nhiêu con gà? A. 4  B. 5  C. 6  D. 7  E. 8",
+     "eduQuestionType": "Flashcard",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Đáp án: E. 8. Nhận dạng: hai loại, biết tổng số và tổng số chân, hỏi số lượng một loại. Ý tưởng: giả sử tất cả đều là loại có giá trị nhỏ hơn, phần chân thừa ra chia cho phần chênh của mỗi lần thay là số loại kia. Bước 1: Giả sử cả 51 con đều là gà (2 chân mỗi con): tổng là 2 × 51 = 102 chân. Bước 2: Thực tế 188 chân, thừa ra 188 − 102 = 86 chân. Bước 3: Mỗi lần thay 1 gà bằng 1 bò thì tổng tăng 4 − 2 = 2 chân, nên số bò là 86 : 2 = 43. Bước 4: Số gà là 51 − 43 = 8. Kiểm: 2 × 8 + 4 × 43 = 188. Vậy có 8 con gà."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Câu 8",
+     "text": "Tìm số dư khi chia 55²⁰²⁴ cho 14. A. 0  B. 1  C. 6  D. 8  E. 13",
+     "eduQuestionType": "Flashcard",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Đáp án: B. 1. Nhận dạng: số dư khi chia một luỹ thừa có số mũ lớn. Ý tưởng: viết cơ số thành bội của 14 cộng 1 hoặc trừ 1, rồi xem tích các thừa số như vậy. Bước 1: 55 = 14 × 4 − 1 (55 chia 14 dư 13, kém bội của 14 một đơn vị). Bước 2: (bội của 14 − 1) × (bội của 14 − 1) = bội của 14 + 1, nên 55² chia 14 dư 1. Bước 3: 2024 chẵn: 55²⁰²⁴ = (55²)¹⁰¹², tích các số chia 14 dư 1, nên dư 1. Vậy 55²⁰²⁴ chia 14 dư 1."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Câu 9",
+     "text": "Một chiếc flycam bay 7 m về hướng Tây, rồi 12 m về hướng Bắc, rồi 2 m về hướng Đông. Lúc đó chiếc flycam cách chỗ xuất phát bao nhiêu m (theo đường thẳng)? A. 8  B. 10  C. 11  D. 13  E. 14",
+     "eduQuestionType": "Flashcard",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Đáp án: D. 13. Nhận dạng: đi nhiều đoạn theo các hướng Đông – Tây – Nam – Bắc, hỏi khoảng cách thẳng. Ý tưởng: gom các đoạn Đông – Tây thành một độ lệch ngang, Nam – Bắc thành một độ lệch dọc, rồi Pytago. Bước 1: Lệch ngang: 7 − 2 = 5 m (về hướng Tây); lệch dọc (Bắc – Nam): 12 m. Bước 2: Hai độ lệch vuông góc, khoảng cách là cạnh huyền d: d × d = 5 × 5 + 12 × 12 = 25 + 144 = 169. Bước 3: 13 × 13 = 169, nên d = 13 m. Vậy chiếc flycam cách chỗ xuất phát 13 m."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 10",
-     "text": "Thuê một chiếc xe đạp có hai gói giá (x là số giờ, y là số tiền tính bằng nghìn đồng). Gói A: y = 20x + 110. Gói B: y = 30x. Thuê bao nhiêu giờ thì hai gói phải trả bằng nhau? A. 3  B. 11  C. 12  D. 15  E. 16",
-     "eduQuestionType": "Flashcard",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Đáp án: B. 11. Nhận dạng: so sánh hai hàm số bậc nhất, tìm giao điểm. Ý tưởng: hai gói bằng nhau khi hai biểu thức bằng nhau. Bước 1 (hai gói bằng nhau): 20x + 110 = 30x. Bước 2 (giải): 30x − 20x = 110, 10x = 110, x = 11. Vậy thuê 11 giờ thì bằng nhau."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Câu 11",
-     "text": "Tam giác vuông có cạnh dài nhất bằng 41 m và chu vi bằng 90 m. Diện tích tam giác là bao nhiêu m²? A. 178  B. 180  C. 183  D. 185  E. 190",
-     "eduQuestionType": "Flashcard",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Đáp án: B. 180. Nhận dạng: tam giác vuông biết chu vi và cạnh huyền. Ý tưởng: không cần tìm từng cạnh, dùng hằng đẳng thức (a + b)² = a² + b² + 2ab để tìm tích ab. Bước 1: Gọi a, b là hai cạnh góc vuông, c = 41 là cạnh huyền: a + b = 90 − 41 = 49. Bước 2: Pytago: a² + b² = c² = 41 × 41 = 1681. Bước 3: (a + b)² = 49 × 49 = 2401 = 1681 + 2ab, nên 2ab = 2401 − 1681 = 720, ab = 720 : 2 = 360. Bước 4: Diện tích = ab : 2 = 360 : 2 = 180 (m²). Vậy diện tích tam giác là 180 m²."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Câu 12",
-     "text": "Có 12 đồng xu đều đang ngửa. Mỗi lần lật, phải chọn đúng 6 đồng xu bất kì rồi lật mặt của chúng. Cần ít nhất bao nhiêu lần lật để cả 12 đồng xu đều sấp? A. 0  B. 1  C. 2  D. 6  E. 12",
+     "text": "Có 12 đồng xu đều đang ngửa. Mỗi lần lật, phải chọn đúng 6 đồng xu bất kì rồi lật mặt của chúng. Cần ít nhất bao nhiêu lần lật để cả 12 đồng xu đều sấp? A. 0  B. 1  C. 2  D. 3  E. 5",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -260,97 +240,127 @@
     },
     {
      "@type": "Question",
-     "name": "Câu 13",
-     "text": "Biểu đồ cột cho biết số sách một cửa hàng bán được trong các tháng. Số sách bán trong tháng 4 tăng bao nhiêu phần trăm so với tháng 1? A. 150  B. 156  C. 160  D. 163  E. 165",
+     "name": "Câu 11",
+     "text": "Tam giác vuông có cạnh dài nhất bằng 41 m và chu vi bằng 90 m. Diện tích tam giác là bao nhiêu m²? A. 175  B. 176  C. 177  D. 180  E. 183",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: C. 160. Nhận dạng: đọc biểu đồ cột, tính phần trăm tăng. Ý tưởng: phần trăm tăng = phần tăng thêm : số lúc đầu × 100 (so với tháng 1 nên chia cho số của tháng 1). Bước 1 (đọc số liệu): tháng 1: 25; tháng 4: 65. Bước 2 (phần tăng): 65 − 25 = 40. Bước 3 (phần trăm): 40 : 25 × 100 = 160. Vậy tăng 160%."
+      "text": "Đáp án: D. 180. Nhận dạng: tam giác vuông biết chu vi và cạnh huyền. Ý tưởng: không cần tìm từng cạnh, dùng hằng đẳng thức (a + b)² = a² + b² + 2ab để tìm tích ab. Bước 1: Gọi a, b là hai cạnh góc vuông, c = 41 là cạnh huyền: a + b = 90 − 41 = 49. Bước 2: Pytago: a² + b² = c² = 41 × 41 = 1681. Bước 3: (a + b)² = 49 × 49 = 2401 = 1681 + 2ab, nên 2ab = 2401 − 1681 = 720, ab = 720 : 2 = 360. Bước 4: Diện tích = ab : 2 = 360 : 2 = 180 (m²). Vậy diện tích tam giác là 180 m²."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Câu 12",
+     "text": "Gọi x₁, x₂ là hai nghiệm của phương trình x² − 14x + 24 = 0. Tính x₁² + x₂². A. 148  B. 149  C. 172  D. 196  E. 244",
+     "eduQuestionType": "Flashcard",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Đáp án: A. 148. Nhận dạng: hỏi biểu thức đối xứng của hai nghiệm, không cần tìm nghiệm. Ý tưởng: định lí Viète: phương trình x² − Sx + P = 0 có tổng hai nghiệm S, tích P. Bước 1: Viète: x₁ + x₂ = 14, x₁ × x₂ = 24. Bước 2: x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂. Bước 3: = 14² − 2 × 24 = 196 − 48 = 148. Vậy x₁² + x₂² = 148."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Câu 13",
+     "text": "Tìm số nhỏ nhất có bốn chữ số mà chia cho 6, 7 hoặc 10 đều dư 1. A. 1046  B. 1049  C. 1051  D. 1261  E. 1471",
+     "eduQuestionType": "Flashcard",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Đáp án: C. 1051. Nhận dạng: số chia 6, 7 và 10 đều dư 1. Ý tưởng: gọi N là số cần tìm; N − 1 chia hết cho cả 6, 7 và 10. Bước 1: BCNN(6, 7, 10) = 210 (6 = 2 × 3, 10 = 2 × 5 → lấy số mũ lớn nhất: 2 × 3 × 5 × 7). Bước 2: N = 210 × t + 1 (t = 0, 1, 2, …). Bước 3: N ≥ 1000 nên 210 × t ≥ 1000 − 1 = 999; 999 : 210 = 4 (dư 159), t nhỏ nhất là 5: N = 210 × 5 + 1 = 1051. Vậy số cần tìm là 1051."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 14",
-     "text": "Số 15⁵ có bao nhiêu ước dương? A. 16  B. 20  C. 25  D. 32  E. 36",
+     "text": "Tam giác ABC có diện tích 175 cm². M nằm trên AB với AM : MB = 4 : 1, N nằm trên AC với MN ∥ BC. Tính diện tích tứ giác MNCB. A. 58  B. 60  C. 63  D. 65  E. 66",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: E. 36. Nhận dạng: đếm số ước của một luỹ thừa. Ý tưởng: phân tích cơ số ra thừa số nguyên tố, nhân mỗi số mũ với số mũ của luỹ thừa. Bước 1: 15 = 3 × 5, nên 15⁵ = (3 × 5)⁵ = 3⁵ × 5⁵. Bước 2: Số mũ của 3 chọn từ 0 đến 5: 6 cách; số mũ của 5 chọn từ 0 đến 5: 6 cách. Bước 3: Số ước = 6 × 6 = 36. Vậy 15⁵ có 36 ước."
+      "text": "Đáp án: C. 63. Nhận dạng: đường thẳng song song với một cạnh cắt tam giác thành tam giác nhỏ và tứ giác. Ý tưởng: ΔAMN ∼ ΔABC (Ta-lét), tỉ số diện tích bằng bình phương tỉ số đồng dạng. Bước 1: AM : AB = 4 : (4 + 1) = 4/5. Bước 2: S(AMN) = 175 × 16 : 25 = 112 (cm²). Bước 3: S(MNCB) = 175 − 112 = 63 (cm²). Vậy diện tích tứ giác MNCB là 63 cm²."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 15",
-     "text": "Một tam giác vuông có hai cạnh dài 7 m và 24 m; cạnh thứ ba cũng có độ dài là số nguyên (theo m). Tính cạnh thứ ba. A. 25  B. 27  C. 30  D. 31  E. 35",
+     "text": "Một hàng có 8 chiếc ghế. 5 bạn học sinh chọn chỗ ngồi, mỗi bạn một ghế, còn 3 ghế để trống (ghế trống coi như giống nhau). Có bao nhiêu cách ngồi? A. 6715  B. 6716  C. 6720  D. 6723  E. 6724",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: A. 25. Nhận dạng: tam giác vuông biết hai cạnh nhưng chưa biết cạnh nào là cạnh huyền. Ý tưởng: thử cả hai trường hợp, cạnh thứ ba là cạnh huyền hoặc là cạnh góc vuông; chỉ giữ trường hợp ra số nguyên. Bước 1: Nếu cạnh thứ ba là cạnh huyền: bình phương của nó = 7 × 7 + 24 × 24 = 49 + 576 = 625. Bước 2: Nếu cạnh thứ ba là cạnh góc vuông: bình phương của nó = 24 × 24 − 7 × 7 = 576 − 49 = 527, không là bình phương của số nguyên, loại. Bước 3: Chỉ còn trường hợp cạnh thứ ba là cạnh huyền: 25 × 25 = 625, nên cạnh đó dài 25. Vậy cạnh thứ ba dài 25 m."
+      "text": "Đáp án: C. 6720. Nhận dạng: hoán vị có lặp, có vật khác nhau và vật giống nhau. Ý tưởng: xếp như thể các vật đều khác nhau, rồi chia cho số cách đổi chỗ các vật giống nhau; kí hiệu 8! là tích các số từ 1 đến 8, đọc là 8 giai thừa. Bước 1 (đếm vật): 5 + 3 = 8 vật; 3 vật giống nhau. Bước 2 (coi như khác nhau): 8 vật xếp thành hàng có 8 × 7 × … × 1 = 8! cách. Bước 3 (chia cho 3! cách đổi chỗ 3 vật giống nhau, vì các cách đổi chỗ này không tạo cách xếp mới): 8! : 3! = 8 × 7 × 6 × 5 × 4 = 6720. Vậy có 6720 cách. Mẹo: cũng là chọn chỗ có thứ tự cho 5 vật khác nhau trong 8 chỗ: 8 × 7 × 6 × 5 × 4."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 16",
-     "text": "Tính tổng của 20 bội liên tiếp của 3, biết số nhỏ nhất trong đó là 828.",
+     "text": "Có bao nhiêu số nguyên x thoả mãn x² − 14x ≤ −40?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 17130. Nhận dạng: tổng 20 bội liên tiếp của 3 (dãy cách đều), biết số nhỏ nhất. Ý tưởng: tìm số ở đầu kia rồi ghép số đầu với số cuối. Bước 1: Từ số đầu tới số cuối có 20 − 1 = 19 khoảng cách, mỗi khoảng 3 (hai bội liên tiếp của 3 hơn kém nhau 3). Bước 2: Số lớn nhất: 828 + 19 × 3 = 885. Bước 3: Ghép số đầu với số cuối: 828 + 885 = 1713; 20 số tạo thành 20 : 2 = 10 cặp. Bước 4: Tổng: 1713 × 10 = 17130. Vậy tổng bằng 17130."
+      "text": "Đáp án: 7. Nhận dạng: bất phương trình có x², hỏi các nghiệm nguyên. Ý tưởng: chuyển về một vế, phân tích thành tích hai nhân tử; tích âm (hoặc bằng 0) khi hai nhân tử trái dấu. Bước 1: Chuyển vế: x² − 14x + 40 ≤ 0. Hai số có tích 40, tổng −14 là −4 và −10: (x − 4)(x − 10) ≤ 0. Bước 2: (x − 4) lớn hơn (x − 10), tích ≤ 0 nên x − 4 ≥ 0 và x − 10 ≤ 0. Bước 3: 4 ≤ x ≤ 10: số nguyên từ 4 đến 10: 10 − 4 + 1 = 7 số. Vậy có 7 số nguyên."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 17",
-     "text": "Một hàng có 8 chiếc ghế. 5 bạn học sinh chọn chỗ ngồi, mỗi bạn một ghế, còn 3 ghế để trống (ghế trống coi như giống nhau). Có bao nhiêu cách ngồi?",
+     "text": "Trên kệ có 5 viên bi xanh, 3 viên bi đen, 7 viên bi vàng. Có bao nhiêu cách lấy ra cùng lúc 2 viên bi khác màu?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 6720. Nhận dạng: hoán vị có lặp, có vật khác nhau và vật giống nhau. Ý tưởng: xếp như thể các vật đều khác nhau, rồi chia cho số cách đổi chỗ các vật giống nhau; kí hiệu 8! là tích các số từ 1 đến 8, đọc là 8 giai thừa. Bước 1 (đếm vật): 5 + 3 = 8 vật; 3 vật giống nhau. Bước 2 (coi như khác nhau): 8 vật xếp thành hàng có 8 × 7 × … × 1 = 8! cách. Bước 3 (chia cho 3! cách đổi chỗ 3 vật giống nhau, vì các cách đổi chỗ này không tạo cách xếp mới): 8! : 3! = 8 × 7 × 6 × 5 × 4 = 6720. Vậy có 6720 cách. Mẹo: cũng là chọn chỗ có thứ tự cho 5 vật khác nhau trong 8 chỗ: 8 × 7 × 6 × 5 × 4."
+      "text": "Đáp án: 71. Nhận dạng: quy tắc nhân và cộng, chọn 2 viên bi khác màu. Ý tưởng: chia theo cặp màu; trong mỗi cặp, chọn 1 viên bi màu này và 1 viên bi màu kia nên nhân; các cặp màu cộng lại. Bước 1 (các cặp màu): xanh – đen, xanh – vàng, đen – vàng. Bước 2 (mỗi cặp nhân): 5 × 3 = 15, 5 × 7 = 35, 3 × 7 = 21. Bước 3 (cộng): 15 + 35 + 21 = 71. Vậy có 71 cách. Mẹo: kiểm tra: số cách lấy 2 viên bi bất kì trừ số cách lấy 2 viên bi cùng màu cũng ra 71."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 18",
-     "text": "Tam giác ABC có diện tích 175 cm². M nằm trên AB với AM : MB = 4 : 1, N nằm trên AC với MN ∥ BC. Tính diện tích tứ giác MNCB.",
+     "text": "Khi xoay một trang giấy 180° (lộn ngược cả số), các chữ số 0, 1, 8 vẫn đọc là 0, 1, 8, còn 6 đọc thành 9 và 9 đọc thành 6. Số 69909 được viết trên trang giấy rồi xoay 180° thì đọc ra một số mới. Hiệu của số lớn và số bé trong hai số đó là bao nhiêu?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 63. Nhận dạng: đường thẳng song song với một cạnh cắt tam giác thành tam giác nhỏ và tứ giác. Ý tưởng: ΔAMN ∼ ΔABC (Ta-lét), tỉ số diện tích bằng bình phương tỉ số đồng dạng. Bước 1: AM : AB = 4 : (4 + 1) = 4/5. Bước 2: S(AMN) = 175 × 16 : 25 = 112 (cm²). Bước 3: S(MNCB) = 175 − 112 = 63 (cm²). Vậy diện tích tứ giác MNCB là 63 cm²."
+      "text": "Đáp án: 9240. Nhận dạng: xoay một số 180°, hỏi số mới hoặc hiệu, tổng của hai số. Ý tưởng: xoay 180° thì thứ tự chữ số bị đảo ngược (chữ số đầu xuống cuối) và mỗi chữ số đổi theo quy tắc: 0, 1, 8 giữ nguyên, 6 thành 9, 9 thành 6. Bước 1: Đảo thứ tự các chữ số của 69909: 90996. Bước 2: Đổi từng chữ số (6 thành 9, 9 thành 6, các chữ số khác giữ nguyên): 60669. Bước 3: Hiệu hai số: 69909 − 60669 = 9240. Vậy hiệu là 9240."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 19",
-     "text": "Một chiếc flycam bay 7 m về hướng Tây, rồi 12 m về hướng Bắc, rồi 2 m về hướng Đông. Lúc đó chiếc flycam cách chỗ xuất phát bao nhiêu m (theo đường thẳng)?",
+     "text": "Có bao nhiêu cặp số nguyên (x, y) thoả mãn xy + 4x − 4y = 58?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 13. Nhận dạng: đi nhiều đoạn theo các hướng Đông – Tây – Nam – Bắc, hỏi khoảng cách thẳng. Ý tưởng: gom các đoạn Đông – Tây thành một độ lệch ngang, Nam – Bắc thành một độ lệch dọc, rồi Pytago. Bước 1: Lệch ngang: 7 − 2 = 5 m (về hướng Tây); lệch dọc (Bắc – Nam): 12 m. Bước 2: Hai độ lệch vuông góc, khoảng cách là cạnh huyền d: d × d = 5 × 5 + 12 × 12 = 25 + 144 = 169. Bước 3: 13 × 13 = 169, nên d = 13 m. Vậy chiếc flycam cách chỗ xuất phát 13 m."
+      "text": "Đáp án: 16. Nhận dạng: phương trình có xy, x, y, hỏi mọi nghiệm nguyên (cả âm). Ý tưởng: nhóm thành tích hai ngoặc bằng một số; mỗi ước của số đó cho đúng một nghiệm. Bước 1: Trừ 16 hai vế: xy + 4x − 4y − 16 = 42. Bước 2: Nhóm: x(y + 4) − 4(y + 4) = (x − 4)(y + 4) = 42. Bước 3: x − 4 là một ước của 42 (dương hoặc âm), y + 4 là thương; mỗi ước cho một cặp (x, y) nguyên. Bước 4: 42 có 8 ước dương (1, 2, 3, 6, 7, 14, 21, 42), thêm 8 ước âm: 8 × 2 = 16. Vậy có 16 cặp."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 20",
-     "text": "Tìm số dư khi chia 55²⁰²⁴ cho 14.",
+     "text": "Biểu đồ cột cho biết số sách một cửa hàng bán được trong các tháng. Số sách bán trong tháng 4 tăng bao nhiêu phần trăm so với tháng 1?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 1. Nhận dạng: số dư khi chia một luỹ thừa có số mũ lớn. Ý tưởng: viết cơ số thành bội của 14 cộng 1 hoặc trừ 1, rồi xem tích các thừa số như vậy. Bước 1: 55 = 14 × 4 − 1 (55 chia 14 dư 13, kém bội của 14 một đơn vị). Bước 2: (bội của 14 − 1) × (bội của 14 − 1) = bội của 14 + 1, nên 55² chia 14 dư 1. Bước 3: 2024 chẵn: 55²⁰²⁴ = (55²)¹⁰¹², tích các số chia 14 dư 1, nên dư 1. Vậy 55²⁰²⁴ chia 14 dư 1."
+      "text": "Đáp án: 160. Nhận dạng: đọc biểu đồ cột, tính phần trăm tăng. Ý tưởng: phần trăm tăng = phần tăng thêm : số lúc đầu × 100 (so với tháng 1 nên chia cho số của tháng 1). Bước 1 (đọc số liệu): tháng 1: 25; tháng 4: 65. Bước 2 (phần tăng): 65 − 25 = 40. Bước 3 (phần trăm): 40 : 25 × 100 = 160. Vậy tăng 160%."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 21",
-     "text": "Kim tự tháp số 5 tầng: mỗi ô ở tầng trên bằng tổng hai ô nằm ngay dưới nó. Hàng đáy (từ trái sang phải): 1, 7, 6, 1, x. Ô trên cùng là 78. Tìm x.",
+     "text": "Một tam giác vuông có hai cạnh dài 7 m và 24 m; cạnh thứ ba cũng có độ dài là số nguyên (theo m). Tính cạnh thứ ba.",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 9. Nhận dạng: kim tự tháp số, mỗi ô bằng tổng hai ô dưới nó, hỏi một ô ở hàng đáy. Ý tưởng: dựng từng tầng từ đáy lên đỉnh, giữ x như một số chưa biết, rồi viết ô trên cùng theo x và giải phương trình. Bước 1: Dựng từng tầng từ hàng đáy lên, giữ x như một số chưa biết (tầng 1 là hàng đáy): tầng 2: 8, 13, 7, x + 1; tầng 3: 21, 20, x + 8; tầng 4: 41, x + 28; đỉnh: x + 69. Bước 2: Ô trên cùng là 78: x + 69 = 78, nên x = 78 − 69 = 9. Vậy x = 9. Mẹo: hệ số của x (1) là số đường đi từ ô đó lên đỉnh, hàng đáy 5 ô có hệ số 1, 4, 6, 4, 1."
+      "text": "Đáp án: 25. Nhận dạng: tam giác vuông biết hai cạnh nhưng chưa biết cạnh nào là cạnh huyền. Ý tưởng: thử cả hai trường hợp, cạnh thứ ba là cạnh huyền hoặc là cạnh góc vuông; chỉ giữ trường hợp ra số nguyên. Bước 1: Nếu cạnh thứ ba là cạnh huyền: bình phương của nó = 7 × 7 + 24 × 24 = 49 + 576 = 625. Bước 2: Nếu cạnh thứ ba là cạnh góc vuông: bình phương của nó = 24 × 24 − 7 × 7 = 576 − 49 = 527, không là bình phương của số nguyên, loại. Bước 3: Chỉ còn trường hợp cạnh thứ ba là cạnh huyền: 25 × 25 = 625, nên cạnh đó dài 25. Vậy cạnh thứ ba dài 25 m."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 22",
+     "text": "Thuê một chiếc xe đạp có hai gói giá (x là số giờ, y là số tiền tính bằng nghìn đồng). Gói A: y = 20x + 110. Gói B: y = 30x. Thuê bao nhiêu giờ thì hai gói phải trả bằng nhau?",
+     "eduQuestionType": "Flashcard",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Đáp án: 11. Nhận dạng: so sánh hai hàm số bậc nhất, tìm giao điểm. Ý tưởng: hai gói bằng nhau khi hai biểu thức bằng nhau. Bước 1 (hai gói bằng nhau): 20x + 110 = 30x. Bước 2 (giải): 30x − 20x = 110, 10x = 110, x = 11. Vậy thuê 11 giờ thì bằng nhau."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Câu 23",
      "text": "Có bao nhiêu số nguyên x thoả mãn −7 > (−9 − 4x)/3 > −14?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
@@ -360,32 +370,22 @@
     },
     {
      "@type": "Question",
-     "name": "Câu 23",
-     "text": "Gieo một con xúc xắc cân đối (các mặt 1 đến 6 chấm) 3 lần liên tiếp. Tính xác suất để tổng các số chấm chia hết cho 6. Viết xác suất đó thành phân số tối giản a/b. Tính a + b.",
-     "eduQuestionType": "Flashcard",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Đáp án: 7. Nhận dạng: gieo xúc xắc nhiều lần, xác suất theo tổng các số chấm. Ý tưởng: cho 2 lần đầu tự do, rồi đếm số mặt của lần cuối làm tổng đúng điều kiện. Bước 1 (số kết quả có thể): 6 × 6 × 6 = 216. Bước 2 (2 lần đầu): 6 × 6 = 36 cách; với mỗi cách, tổng đã biết. Bước 3 (lần cuối): 6 mặt 1, 2, …, 6 có đủ 6 số dư khác nhau khi chia cho 6, nên đúng 1 mặt làm tổng chia hết cho 6: 1 cách; thoả: 36 × 1 = 36. Bước 4 (xác suất): 36/216 = 1/6. Bước 5 (tính a + b): xác suất là 1/6, a = 1, b = 6; 1 + 6 = 7. Vậy a + b = 7. Mẹo: kết quả không phụ thuộc số lần gieo."
-     }
-    },
-    {
-     "@type": "Question",
      "name": "Câu 24",
-     "text": "Mảnh đất hình thang vuông có hai cạnh đứng dài 11 m (trái) và 16 m (phải), cạnh đáy dài 14 m. Một điểm trên đáy chia đáy thành 6 m (bên trái) và 8 m (bên phải); nối điểm đó với đỉnh hai cạnh đứng được tam giác tô. Tính diện tích tam giác tô.",
-     "eduQuestionType": "Flashcard",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Đáp án: 92. Nhận dạng: tam giác có ba đỉnh nằm trên một hình thang vuông, không biết ngay đáy và chiều cao. Ý tưởng: lấy diện tích hình thang trừ hai tam giác vuông ở hai bên. Bước 1: Hình thang vuông có hai đáy 11 và 16, chiều cao 6 + 8 = 14: diện tích (11 + 16) × 14 : 2 = 189 (m²). Bước 2: Tam giác vuông bên trái: 11 × 6 : 2 = 33; bên phải: 16 × 8 : 2 = 64 (m²). Bước 3: Tam giác tô = 189 − 33 − 64 = 92 (m²). Vậy diện tích tam giác tô là 92 m²."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Câu 25",
      "text": "Nghĩ một số, trừ 9, trừ 15, nhân với 5, rồi bình phương kết quả, được 900. Có hai số thoả đề. Số lớn hơn trong hai số có thể nghĩ là số nào?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Đáp án: 30. Nhận dạng: chuỗi phép tính kết thúc bằng bình phương, hỏi số ban đầu (có hai số). Ý tưởng: đi ngược từ kết quả, mỗi phép tính đổi thành phép ngược (cộng ↔ trừ, nhân ↔ chia), và bình phương cho hai giá trị đối nhau. Bước 1: Trước khi bình phương là số t có t² = 900, nên t = 30 hoặc t = −30. Bước 2: Nhánh t = 30, đi ngược: 30 : 5 = 6, 6 + 15 = 21, 21 + 9 = 30. Số nghĩ là 30. Bước 3: Nhánh t = −30, đi ngược: −30 : 5 = −6, −6 + 15 = 9, 9 + 9 = 18. Số nghĩ là 18. Bước 4: Hai số là 30 và 18. Vậy số lớn hơn là 30."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Câu 25",
+     "text": "Mảnh đất hình thang vuông có hai cạnh đứng dài 11 m (trái) và 16 m (phải), cạnh đáy dài 14 m. Một điểm trên đáy chia đáy thành 6 m (bên trái) và 8 m (bên phải); nối điểm đó với đỉnh hai cạnh đứng được tam giác tô. Tính diện tích tam giác tô.",
+     "eduQuestionType": "Flashcard",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Đáp án: 92. Nhận dạng: tam giác có ba đỉnh nằm trên một hình thang vuông, không biết ngay đáy và chiều cao. Ý tưởng: lấy diện tích hình thang trừ hai tam giác vuông ở hai bên. Bước 1: Hình thang vuông có hai đáy 11 và 16, chiều cao 6 + 8 = 14: diện tích (11 + 16) × 14 : 2 = 189 (m²). Bước 2: Tam giác vuông bên trái: 11 × 6 : 2 = 33; bên phải: 16 × 8 : 2 = 64 (m²). Bước 3: Tam giác tô = 189 − 33 − 64 = 92 (m²). Vậy diện tích tam giác tô là 92 m²."
      }
     }
    ]
@@ -447,7 +447,7 @@
     <span class="kicker">Đề thi SASMO</span>
     <h1>Đề thi SASMO lớp 8 có đáp án và lời giải chi tiết (Vòng quốc gia)</h1>
     <p>Đề thi SASMO lớp 8 có đáp án: vòng quốc gia, 25 câu, 90 phút, theo cấu trúc đã công bố. Xem đề và lời giải miễn phí.</p>
-    <div class="page-meta"><span>Cập nhật: 14/12/2026</span><span>Biên soạn: đội ngũ Cú Pi Math</span></div>
+    <div class="page-meta"><span>Cập nhật: 24/12/2026</span><span>Biên soạn: đội ngũ Cú Pi Math</span></div>
   </div>
 </section>
 
@@ -458,7 +458,7 @@
 
 
 <h2>Đề SASMO lớp 8 có gì đáng chú ý?</h2>
-<p>Đề gồm 25 câu làm trong 90 phút, trung bình khoảng 3,6 phút cho mỗi câu. Đề trải trên 25 dạng bài khác nhau, không dạng nào lặp lại; mảng chiếm nhiều câu nhất là hình học (24%).</p>
+<p>Đề gồm 25 câu làm trong 90 phút, trung bình khoảng 3,6 phút cho mỗi câu. Đề trải trên 25 dạng bài khác nhau, không dạng nào lặp lại; mảng chiếm nhiều câu nhất là số học (24%).</p>
 <p>Mốc giải trong đề thi thử Cú Pi Math: Huy chương Vàng (ước tính) từ 72,25 điểm; Huy chương Bạc (ước tính) từ 59,5 điểm; Huy chương Đồng (ước tính) từ 46,75 điểm (đề tối đa 85 điểm). Chỗ ghi “ước tính” là Cú Pi tự quy đổi vì ban tổ chức chưa công bố mốc chính thức.</p>
 <p>Ghi chú về đề: Cho sẵn 15 điểm; trắc nghiệm sai trừ 1 điểm. Vàng/Bạc/Đồng 8%/12%/20% thí sinh.</p>
 <p>So với <a href="/de-thi-sasmo/lop-7/">đề lớp 7</a> có 25 câu, 90 phút: đề lớp 8 cùng số câu và cùng thời gian.</p>
@@ -479,209 +479,209 @@
 <ol class="questions" start="1">
 <li class="q" id="cau-1">
   <div class="q-head"><span class="q-n">Câu 1</span><span class="q-pts">2 điểm · sai trừ 1</span></div>
-  <p class="q-stem">Tìm số nhỏ nhất có bốn chữ số mà chia cho 6, 7 hoặc 10 đều dư 1.</p><p class="q-en" lang="en">Find the smallest four-digit number that leaves remainder 1 when divided by each of 6, 7, 10.</p><ol class="q-opts"><li><b>A.</b> 1049</li><li><b>B.</b> 1050</li><li><b>C.</b> 1051</li><li><b>D.</b> 1261</li><li><b>E.</b> 1471</li></ol>
+  <p class="q-stem">Kim tự tháp số 5 tầng: mỗi ô ở tầng trên bằng tổng hai ô nằm ngay dưới nó. Hàng đáy (từ trái sang phải): 1, 7, 6, 1, x. Ô trên cùng là 78. Tìm x.</p><p class="q-en" lang="en">A number pyramid with 5 levels: each cell above the bottom row equals the sum of the two cells just below it. The bottom row (left to right): 1, 7, 6, 1, x. The top cell is 78. Find x.</p><ol class="q-opts"><li><b>A.</b> 4</li><li><b>B.</b> 8</li><li><b>C.</b> 9</li><li><b>D.</b> 12</li><li><b>E.</b> 19</li></ol>
   <details><summary>Đáp án và lời giải câu 1</summary>
-    <p><b>Đáp án: C. 1051</b></p>
-    <p>Nhận dạng: số chia 6, 7 và 10 đều dư 1.<br>Ý tưởng: gọi N là số cần tìm;<br>N − 1 chia hết cho cả 6, 7 và 10.<br>Bước 1: BCNN(6, 7, 10) = 210 (6 = 2 × 3, 10 = 2 × 5 → lấy số mũ lớn nhất: 2 × 3 × 5 × 7).<br>Bước 2: N = 210 × t + 1 (t = 0, 1, 2, …).<br>Bước 3: N ≥ 1000 nên 210 × t ≥ 1000 − 1 = 999;<br>999 : 210 = 4 (dư 159), t nhỏ nhất là 5: N = 210 × 5 + 1 = 1051.<br>Vậy số cần tìm là 1051.</p>
+    <p><b>Đáp án: C. 9</b></p>
+    <p>Nhận dạng: kim tự tháp số, mỗi ô bằng tổng hai ô dưới nó, hỏi một ô ở hàng đáy.<br>Ý tưởng: dựng từng tầng từ đáy lên đỉnh, giữ x như một số chưa biết, rồi viết ô trên cùng theo x và giải phương trình.<br>Bước 1: Dựng từng tầng từ hàng đáy lên, giữ x như một số chưa biết (tầng 1 là hàng đáy): tầng 2: 8, 13, 7, x + 1;<br>tầng 3: 21, 20, x + 8;<br>tầng 4: 41, x + 28;<br>đỉnh: x + 69.<br>Bước 2: Ô trên cùng là 78: x + 69 = 78, nên x = 78 − 69 = 9.<br>Vậy x = 9.<br>Mẹo: hệ số của x (1) là số đường đi từ ô đó lên đỉnh, hàng đáy 5 ô có hệ số 1, 4, 6, 4, 1.</p>
   </details>
 </li>
 <li class="q" id="cau-2">
   <div class="q-head"><span class="q-n">Câu 2</span><span class="q-pts">2 điểm · sai trừ 1</span></div>
-  <p class="q-stem">Sơn kín 6 mặt một khối lập phương cần 3 lọ sơn. Khối trong hình gồm 6 khối lập phương như thế xếp chồng (lưới bên phải ghi số tầng mỗi chỗ, nhìn từ trên). Cần ít nhất bao nhiêu lọ sơn để sơn tất cả các mặt trừ mặt đáy của khối?</p><p class="q-en" lang="en">Painting all 6 faces of one cube takes 3 pots of paint. The solid in the picture is made of 6 such cubes (the grid on the right gives the number of layers at each spot, seen from above). At least how many pots are needed to paint all faces except the bottom of the solid?</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 2"><svg width="300" height="138" viewBox="0 0 300 138" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="70.4,70 91.1,82 70.4,94 49.6,82" stroke="currentColor" stroke-width="1.2" fill="#bfdbfe"/><polygon points="49.6,106 70.4,118 70.4,94 49.6,82" stroke="currentColor" stroke-width="1.2" fill="#93c5fd"/><polygon points="28.8,70 49.6,82 28.8,94 8,82" stroke="currentColor" stroke-width="1.2" fill="#bfdbfe"/><polygon points="49.6,106 28.8,118 28.8,94 49.6,82" stroke="currentColor" stroke-width="1.2" fill="#60a5fa"/><polygon points="8,106 28.8,118 28.8,94 8,82" stroke="currentColor" stroke-width="1.2" fill="#93c5fd"/><polygon points="70.4,70 49.6,82 49.6,58 70.4,46" stroke="currentColor" stroke-width="1.2" fill="#60a5fa"/><polygon points="28.8,70 49.6,82 49.6,58 28.8,46" stroke="currentColor" stroke-width="1.2" fill="#93c5fd"/><polygon points="91.1,82 111.9,94 91.1,106 70.4,94" stroke="currentColor" stroke-width="1.2" fill="#bfdbfe"/><polygon points="111.9,118 91.1,130 91.1,106 111.9,94" stroke="currentColor" stroke-width="1.2" fill="#60a5fa"/><polygon points="70.4,118 91.1,130 91.1,106 70.4,94" stroke="currentColor" stroke-width="1.2" fill="#93c5fd"/><polygon points="49.6,10 70.4,22 49.6,34 28.8,22" stroke="currentColor" stroke-width="1.2" fill="#bfdbfe"/><polygon points="70.4,46 49.6,58 49.6,34 70.4,22" stroke="currentColor" stroke-width="1.2" fill="#60a5fa"/><polygon points="28.8,46 49.6,58 49.6,34 28.8,22" stroke="currentColor" stroke-width="1.2" fill="#93c5fd"/><text x="250" y="18" font-size="11" text-anchor="middle" stroke="none" fill="#9ca3af">nhìn từ trên</text><rect x="214" y="26" width="24" height="24" stroke="currentColor" stroke-width="1.2" fill="#bfdbfe"/><text x="226" y="43" font-size="12" text-anchor="middle" stroke="none" fill="#111" font-weight="bold">3</text><rect x="238" y="26" width="24" height="24" stroke="currentColor" stroke-width="1.2" fill="#bfdbfe"/><text x="250" y="43" font-size="12" text-anchor="middle" stroke="none" fill="#111" font-weight="bold">1</text><rect x="262" y="26" width="24" height="24" stroke="currentColor" stroke-width="1.2" fill="#bfdbfe"/><text x="274" y="43" font-size="12" text-anchor="middle" stroke="none" fill="#111" font-weight="bold">1</text><rect x="214" y="50" width="24" height="24" stroke="currentColor" stroke-width="1.2" fill="#bfdbfe"/><text x="226" y="67" font-size="12" text-anchor="middle" stroke="none" fill="#111" font-weight="bold">1</text><text x="250" y="88" font-size="10" text-anchor="middle" stroke="none" fill="#9ca3af">↓ phía trước</text></svg></div><ol class="q-opts"><li><b>A.</b> 1</li><li><b>B.</b> 11</li><li><b>C.</b> 13</li><li><b>D.</b> 18</li><li><b>E.</b> 22</li></ol>
+  <p class="q-stem">Tính tổng của 20 bội liên tiếp của 3, biết số nhỏ nhất trong đó là 828.</p><p class="q-en" lang="en">Find the sum of 20 consecutive multiples of 3 if the smallest of them is 828.</p><ol class="q-opts"><li><b>A.</b> 17100</li><li><b>B.</b> 17130</li><li><b>C.</b> 17132</li><li><b>D.</b> 17160</li><li><b>E.</b> 34260</li></ol>
   <details><summary>Đáp án và lời giải câu 2</summary>
-    <p><b>Đáp án: B. 11</b></p>
-    <p>Nhận dạng: sơn các mặt ngoài của khối lập phương xếp chồng, không có chỗ lõm bị che.<br>Ý tưởng: đếm số ô nhìn thấy từ mỗi hướng: trước = sau, bên trái = bên phải, trên = dưới.<br>Bước 1: Nhìn từ trước (mỗi cột lấy số tầng cao nhất): 3 + 1 + 1 = 5;<br>nhìn từ bên (mỗi hàng): 3 + 1 = 4;<br>nhìn từ trên: 4 ô.<br>Bước 2: Số mặt cần sơn (tất cả các mặt trừ mặt đáy): 2 × (5 + 4) + 4 = 22.<br>Bước 3: Mỗi lọ sơn được 6 : 3 = 2 mặt, nên cần 22 : 2 = 11 lọ.<br>Vậy cần ít nhất 11 lọ sơn.</p>
+    <p><b>Đáp án: B. 17130</b></p>
+    <p>Nhận dạng: tổng 20 bội liên tiếp của 3 (dãy cách đều), biết số nhỏ nhất.<br>Ý tưởng: tìm số ở đầu kia rồi ghép số đầu với số cuối.<br>Bước 1: Từ số đầu tới số cuối có 20 − 1 = 19 khoảng cách, mỗi khoảng 3 (hai bội liên tiếp của 3 hơn kém nhau 3).<br>Bước 2: Số lớn nhất: 828 + 19 × 3 = 885.<br>Bước 3: Ghép số đầu với số cuối: 828 + 885 = 1713;<br>20 số tạo thành 20 : 2 = 10 cặp.<br>Bước 4: Tổng: 1713 × 10 = 17130.<br>Vậy tổng bằng 17130.</p>
   </details>
 </li>
 <li class="q" id="cau-3">
   <div class="q-head"><span class="q-n">Câu 3</span><span class="q-pts">2 điểm · sai trừ 1</span></div>
-  <p class="q-stem">Người ta đếm được 51 con gồm gà và bò, tổng cộng có 188 chân. Hỏi có bao nhiêu con gà?</p><p class="q-en" lang="en">There are 51 animals, hens and cows, with 188 legs in total. How many hens are there?</p><ol class="q-opts"><li><b>A.</b> 3</li><li><b>B.</b> 6</li><li><b>C.</b> 7</li><li><b>D.</b> 8</li><li><b>E.</b> 86</li></ol>
+  <p class="q-stem">Sơn kín 6 mặt một khối lập phương cần 3 lọ sơn. Khối trong hình gồm 6 khối lập phương như thế xếp chồng (lưới bên phải ghi số tầng mỗi chỗ, nhìn từ trên). Cần ít nhất bao nhiêu lọ sơn để sơn tất cả các mặt trừ mặt đáy của khối?</p><p class="q-en" lang="en">Painting all 6 faces of one cube takes 3 pots of paint. The solid in the picture is made of 6 such cubes (the grid on the right gives the number of layers at each spot, seen from above). At least how many pots are needed to paint all faces except the bottom of the solid?</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 3"><svg width="300" height="138" viewBox="0 0 300 138" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="70.4,70 91.1,82 70.4,94 49.6,82" stroke="currentColor" stroke-width="1.2" fill="#bfdbfe"/><polygon points="49.6,106 70.4,118 70.4,94 49.6,82" stroke="currentColor" stroke-width="1.2" fill="#93c5fd"/><polygon points="28.8,70 49.6,82 28.8,94 8,82" stroke="currentColor" stroke-width="1.2" fill="#bfdbfe"/><polygon points="49.6,106 28.8,118 28.8,94 49.6,82" stroke="currentColor" stroke-width="1.2" fill="#60a5fa"/><polygon points="8,106 28.8,118 28.8,94 8,82" stroke="currentColor" stroke-width="1.2" fill="#93c5fd"/><polygon points="70.4,70 49.6,82 49.6,58 70.4,46" stroke="currentColor" stroke-width="1.2" fill="#60a5fa"/><polygon points="28.8,70 49.6,82 49.6,58 28.8,46" stroke="currentColor" stroke-width="1.2" fill="#93c5fd"/><polygon points="91.1,82 111.9,94 91.1,106 70.4,94" stroke="currentColor" stroke-width="1.2" fill="#bfdbfe"/><polygon points="111.9,118 91.1,130 91.1,106 111.9,94" stroke="currentColor" stroke-width="1.2" fill="#60a5fa"/><polygon points="70.4,118 91.1,130 91.1,106 70.4,94" stroke="currentColor" stroke-width="1.2" fill="#93c5fd"/><polygon points="49.6,10 70.4,22 49.6,34 28.8,22" stroke="currentColor" stroke-width="1.2" fill="#bfdbfe"/><polygon points="70.4,46 49.6,58 49.6,34 70.4,22" stroke="currentColor" stroke-width="1.2" fill="#60a5fa"/><polygon points="28.8,46 49.6,58 49.6,34 28.8,22" stroke="currentColor" stroke-width="1.2" fill="#93c5fd"/><text x="250" y="18" font-size="11" text-anchor="middle" stroke="none" fill="#9ca3af">nhìn từ trên</text><rect x="214" y="26" width="24" height="24" stroke="currentColor" stroke-width="1.2" fill="#bfdbfe"/><text x="226" y="43" font-size="12" text-anchor="middle" stroke="none" fill="#111" font-weight="bold">3</text><rect x="238" y="26" width="24" height="24" stroke="currentColor" stroke-width="1.2" fill="#bfdbfe"/><text x="250" y="43" font-size="12" text-anchor="middle" stroke="none" fill="#111" font-weight="bold">1</text><rect x="262" y="26" width="24" height="24" stroke="currentColor" stroke-width="1.2" fill="#bfdbfe"/><text x="274" y="43" font-size="12" text-anchor="middle" stroke="none" fill="#111" font-weight="bold">1</text><rect x="214" y="50" width="24" height="24" stroke="currentColor" stroke-width="1.2" fill="#bfdbfe"/><text x="226" y="67" font-size="12" text-anchor="middle" stroke="none" fill="#111" font-weight="bold">1</text><text x="250" y="88" font-size="10" text-anchor="middle" stroke="none" fill="#9ca3af">↓ phía trước</text></svg></div><ol class="q-opts"><li><b>A.</b> 1</li><li><b>B.</b> 7</li><li><b>C.</b> 10</li><li><b>D.</b> 11</li><li><b>E.</b> 18</li></ol>
   <details><summary>Đáp án và lời giải câu 3</summary>
-    <p><b>Đáp án: D. 8</b></p>
-    <p>Nhận dạng: hai loại, biết tổng số và tổng số chân, hỏi số lượng một loại.<br>Ý tưởng: giả sử tất cả đều là loại có giá trị nhỏ hơn, phần chân thừa ra chia cho phần chênh của mỗi lần thay là số loại kia.<br>Bước 1: Giả sử cả 51 con đều là gà (2 chân mỗi con): tổng là 2 × 51 = 102 chân.<br>Bước 2: Thực tế 188 chân, thừa ra 188 − 102 = 86 chân.<br>Bước 3: Mỗi lần thay 1 gà bằng 1 bò thì tổng tăng 4 − 2 = 2 chân, nên số bò là 86 : 2 = 43.<br>Bước 4: Số gà là 51 − 43 = 8.<br>Kiểm: 2 × 8 + 4 × 43 = 188.<br>Vậy có 8 con gà.</p>
+    <p><b>Đáp án: D. 11</b></p>
+    <p>Nhận dạng: sơn các mặt ngoài của khối lập phương xếp chồng, không có chỗ lõm bị che.<br>Ý tưởng: đếm số ô nhìn thấy từ mỗi hướng: trước = sau, bên trái = bên phải, trên = dưới.<br>Bước 1: Nhìn từ trước (mỗi cột lấy số tầng cao nhất): 3 + 1 + 1 = 5;<br>nhìn từ bên (mỗi hàng): 3 + 1 = 4;<br>nhìn từ trên: 4 ô.<br>Bước 2: Số mặt cần sơn (tất cả các mặt trừ mặt đáy): 2 × (5 + 4) + 4 = 22.<br>Bước 3: Mỗi lọ sơn được 6 : 3 = 2 mặt, nên cần 22 : 2 = 11 lọ.<br>Vậy cần ít nhất 11 lọ sơn.</p>
   </details>
 </li>
 <li class="q" id="cau-4">
   <div class="q-head"><span class="q-n">Câu 4</span><span class="q-pts">2 điểm · sai trừ 1</span></div>
-  <p class="q-stem">Khi xoay một trang giấy 180° (lộn ngược cả số), các chữ số 0, 1, 8 vẫn đọc là 0, 1, 8, còn 6 đọc thành 9 và 9 đọc thành 6. Số 69909 được viết trên trang giấy rồi xoay 180° thì đọc ra một số mới. Hiệu của số lớn và số bé trong hai số đó là bao nhiêu?</p><p class="q-en" lang="en">When a sheet of paper is turned 180° (the whole number upside down), the digits 0, 1, 8 are still read as 0, 1, 8, while 6 is read as 9 and 9 as 6. The number 69909 is written on a sheet which is then turned 180°, and a new number is read. What is the difference between the larger and the smaller of the two numbers?</p><ol class="q-opts"><li><b>A.</b> 9235</li><li><b>B.</b> 9238</li><li><b>C.</b> 9239</li><li><b>D.</b> 9240</li><li><b>E.</b> 21177</li></ol>
+  <p class="q-stem">Số 15⁵ có bao nhiêu ước dương?</p><p class="q-en" lang="en">How many positive divisors does 15⁵ have?</p><ol class="q-opts"><li><b>A.</b> 25</li><li><b>B.</b> 36</li><li><b>C.</b> 37</li><li><b>D.</b> 38</li><li><b>E.</b> 41</li></ol>
   <details><summary>Đáp án và lời giải câu 4</summary>
-    <p><b>Đáp án: D. 9240</b></p>
-    <p>Nhận dạng: xoay một số 180°, hỏi số mới hoặc hiệu, tổng của hai số.<br>Ý tưởng: xoay 180° thì thứ tự chữ số bị đảo ngược (chữ số đầu xuống cuối) và mỗi chữ số đổi theo quy tắc: 0, 1, 8 giữ nguyên, 6 thành 9, 9 thành 6.<br>Bước 1: Đảo thứ tự các chữ số của 69909: 90996.<br>Bước 2: Đổi từng chữ số (6 thành 9, 9 thành 6, các chữ số khác giữ nguyên): 60669.<br>Bước 3: Hiệu hai số: 69909 − 60669 = 9240.<br>Vậy hiệu là 9240.</p>
+    <p><b>Đáp án: B. 36</b></p>
+    <p>Nhận dạng: đếm số ước của một luỹ thừa.<br>Ý tưởng: phân tích cơ số ra thừa số nguyên tố, nhân mỗi số mũ với số mũ của luỹ thừa.<br>Bước 1: 15 = 3 × 5, nên 15⁵ = (3 × 5)⁵ = 3⁵ × 5⁵.<br>Bước 2: Số mũ của 3 chọn từ 0 đến 5: 6 cách;<br>số mũ của 5 chọn từ 0 đến 5: 6 cách.<br>Bước 3: Số ước = 6 × 6 = 36.<br>Vậy 15⁵ có 36 ước.</p>
   </details>
 </li>
 <li class="q" id="cau-5">
   <div class="q-head"><span class="q-n">Câu 5</span><span class="q-pts">2 điểm · sai trừ 1</span></div>
-  <p class="q-stem">Gọi x₁, x₂ là hai nghiệm của phương trình x² − 14x + 24 = 0. Tính x₁² + x₂².</p><p class="q-en" lang="en">Let x₁, x₂ be the two roots of x² − 14x + 24 = 0. Find x₁² + x₂².</p><ol class="q-opts"><li><b>A.</b> 147</li><li><b>B.</b> 148</li><li><b>C.</b> 172</li><li><b>D.</b> 196</li><li><b>E.</b> 244</li></ol>
+  <p class="q-stem">Tìm giá trị lớn nhất của biểu thức D = −3x² + 24x − 7.</p><p class="q-en" lang="en">Find the maximum value of D = −3x² + 24x − 7.</p><ol class="q-opts"><li><b>A.</b> 41</li><li><b>B.</b> 42</li><li><b>C.</b> 43</li><li><b>D.</b> 46</li><li><b>E.</b> 51</li></ol>
   <details><summary>Đáp án và lời giải câu 5</summary>
-    <p><b>Đáp án: B. 148</b></p>
-    <p>Nhận dạng: hỏi biểu thức đối xứng của hai nghiệm, không cần tìm nghiệm.<br>Ý tưởng: định lí Viète: phương trình x² − Sx + P = 0 có tổng hai nghiệm S, tích P.<br>Bước 1: Viète: x₁ + x₂ = 14, x₁ × x₂ = 24.<br>Bước 2: x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂.<br>Bước 3: = 14² − 2 × 24 = 196 − 48 = 148.<br>Vậy x₁² + x₂² = 148.</p>
-  </details>
-</li>
-<li class="q" id="cau-6">
-  <div class="q-head"><span class="q-n">Câu 6</span><span class="q-pts">2 điểm · sai trừ 1</span></div>
-  <p class="q-stem">Trên kệ có 5 viên bi xanh, 3 viên bi đen, 7 viên bi vàng. Có bao nhiêu cách lấy ra cùng lúc 2 viên bi khác màu?</p><p class="q-en" lang="en">A shelf has 5 blue, 3 black, 7 yellow marbles. In how many ways can 2 marbles of different colours be taken out at the same time?</p><ol class="q-opts"><li><b>A.</b> 71</li><li><b>B.</b> 73</li><li><b>C.</b> 75</li><li><b>D.</b> 105</li><li><b>E.</b> 142</li></ol>
-  <details><summary>Đáp án và lời giải câu 6</summary>
-    <p><b>Đáp án: A. 71</b></p>
-    <p>Nhận dạng: quy tắc nhân và cộng, chọn 2 viên bi khác màu.<br>Ý tưởng: chia theo cặp màu;<br>trong mỗi cặp, chọn 1 viên bi màu này và 1 viên bi màu kia nên nhân;<br>các cặp màu cộng lại.<br>Bước 1 (các cặp màu): xanh – đen, xanh – vàng, đen – vàng.<br>Bước 2 (mỗi cặp nhân): 5 × 3 = 15, 5 × 7 = 35, 3 × 7 = 21.<br>Bước 3 (cộng): 15 + 35 + 21 = 71.<br>Vậy có 71 cách.<br>Mẹo: kiểm tra: số cách lấy 2 viên bi bất kì trừ số cách lấy 2 viên bi cùng màu cũng ra 71.</p>
-  </details>
-</li>
-<li class="q" id="cau-7">
-  <div class="q-head"><span class="q-n">Câu 7</span><span class="q-pts">2 điểm · sai trừ 1</span></div>
-  <p class="q-stem">Có bao nhiêu số nguyên x thoả mãn x² − 14x ≤ −40?</p><p class="q-en" lang="en">How many integers x satisfy x² − 14x ≤ −40?</p><ol class="q-opts"><li><b>A.</b> 5</li><li><b>B.</b> 6</li><li><b>C.</b> 7</li><li><b>D.</b> 8</li><li><b>E.</b> 10</li></ol>
-  <details><summary>Đáp án và lời giải câu 7</summary>
-    <p><b>Đáp án: C. 7</b></p>
-    <p>Nhận dạng: bất phương trình có x², hỏi các nghiệm nguyên.<br>Ý tưởng: chuyển về một vế, phân tích thành tích hai nhân tử;<br>tích âm (hoặc bằng 0) khi hai nhân tử trái dấu.<br>Bước 1: Chuyển vế: x² − 14x + 40 ≤ 0.<br>Hai số có tích 40, tổng −14 là −4 và −10: (x − 4)(x − 10) ≤ 0.<br>Bước 2: (x − 4) lớn hơn (x − 10), tích ≤ 0 nên x − 4 ≥ 0 và x − 10 ≤ 0.<br>Bước 3: 4 ≤ x ≤ 10: số nguyên từ 4 đến 10: 10 − 4 + 1 = 7 số.<br>Vậy có 7 số nguyên.</p>
-  </details>
-</li>
-<li class="q" id="cau-8">
-  <div class="q-head"><span class="q-n">Câu 8</span><span class="q-pts">2 điểm · sai trừ 1</span></div>
-  <p class="q-stem">Tìm giá trị lớn nhất của biểu thức D = −3x² + 24x − 7.</p><p class="q-en" lang="en">Find the maximum value of D = −3x² + 24x − 7.</p><ol class="q-opts"><li><b>A.</b> 41</li><li><b>B.</b> 44</li><li><b>C.</b> 45</li><li><b>D.</b> 46</li><li><b>E.</b> 51</li></ol>
-  <details><summary>Đáp án và lời giải câu 8</summary>
     <p><b>Đáp án: A. 41</b></p>
     <p>Nhận dạng: tam thức có hệ số của x² âm, hỏi lớn nhất.<br>Ý tưởng: đưa về D = M − a(x − h)²;<br>phần trừ đi ≥ 0 nên D ≤ M.<br>Bước 1: x² − 8x = (x − 4)² − 16, nên D = −3(x² − 8x) − 7 = −3(x − 4)² + 3 × 16 − 7.<br>Bước 2: D = 41 − 3(x − 4)².<br>Bước 3: (x − 4)² ≥ 0, bằng 0 khi x = 4;<br>nên D ≤ 41.<br>Vậy giá trị lớn nhất của D là 41.</p>
   </details>
 </li>
+<li class="q" id="cau-6">
+  <div class="q-head"><span class="q-n">Câu 6</span><span class="q-pts">2 điểm · sai trừ 1</span></div>
+  <p class="q-stem">Gieo một con xúc xắc cân đối (các mặt 1 đến 6 chấm) 3 lần liên tiếp. Tính xác suất để tổng các số chấm chia hết cho 6. Viết xác suất đó thành phân số tối giản a/b. Tính a + b.</p><p class="q-en" lang="en">A fair die (faces 1 to 6) is rolled 3 times. Find the probability that the total is divisible by 6. Write this probability as a fraction a/b in lowest terms. Find a + b.</p><ol class="q-opts"><li><b>A.</b> 2</li><li><b>B.</b> 3</li><li><b>C.</b> 4</li><li><b>D.</b> 6</li><li><b>E.</b> 7</li></ol>
+  <details><summary>Đáp án và lời giải câu 6</summary>
+    <p><b>Đáp án: E. 7</b></p>
+    <p>Nhận dạng: gieo xúc xắc nhiều lần, xác suất theo tổng các số chấm.<br>Ý tưởng: cho 2 lần đầu tự do, rồi đếm số mặt của lần cuối làm tổng đúng điều kiện.<br>Bước 1 (số kết quả có thể): 6 × 6 × 6 = 216.<br>Bước 2 (2 lần đầu): 6 × 6 = 36 cách;<br>với mỗi cách, tổng đã biết.<br>Bước 3 (lần cuối): 6 mặt 1, 2, …, 6 có đủ 6 số dư khác nhau khi chia cho 6, nên đúng 1 mặt làm tổng chia hết cho 6: 1 cách;<br>thoả: 36 × 1 = 36.<br>Bước 4 (xác suất): 36/216 = 1/6.<br>Bước 5 (tính a + b): xác suất là 1/6, a = 1, b = 6;<br>1 + 6 = 7.<br>Vậy a + b = 7.<br>Mẹo: kết quả không phụ thuộc số lần gieo.</p>
+  </details>
+</li>
+<li class="q" id="cau-7">
+  <div class="q-head"><span class="q-n">Câu 7</span><span class="q-pts">2 điểm · sai trừ 1</span></div>
+  <p class="q-stem">Người ta đếm được 51 con gồm gà và bò, tổng cộng có 188 chân. Hỏi có bao nhiêu con gà?</p><p class="q-en" lang="en">There are 51 animals, hens and cows, with 188 legs in total. How many hens are there?</p><ol class="q-opts"><li><b>A.</b> 4</li><li><b>B.</b> 5</li><li><b>C.</b> 6</li><li><b>D.</b> 7</li><li><b>E.</b> 8</li></ol>
+  <details><summary>Đáp án và lời giải câu 7</summary>
+    <p><b>Đáp án: E. 8</b></p>
+    <p>Nhận dạng: hai loại, biết tổng số và tổng số chân, hỏi số lượng một loại.<br>Ý tưởng: giả sử tất cả đều là loại có giá trị nhỏ hơn, phần chân thừa ra chia cho phần chênh của mỗi lần thay là số loại kia.<br>Bước 1: Giả sử cả 51 con đều là gà (2 chân mỗi con): tổng là 2 × 51 = 102 chân.<br>Bước 2: Thực tế 188 chân, thừa ra 188 − 102 = 86 chân.<br>Bước 3: Mỗi lần thay 1 gà bằng 1 bò thì tổng tăng 4 − 2 = 2 chân, nên số bò là 86 : 2 = 43.<br>Bước 4: Số gà là 51 − 43 = 8.<br>Kiểm: 2 × 8 + 4 × 43 = 188.<br>Vậy có 8 con gà.</p>
+  </details>
+</li>
+<li class="q" id="cau-8">
+  <div class="q-head"><span class="q-n">Câu 8</span><span class="q-pts">2 điểm · sai trừ 1</span></div>
+  <p class="q-stem">Tìm số dư khi chia 55²⁰²⁴ cho 14.</p><p class="q-en" lang="en">Find the remainder when 55²⁰²⁴ is divided by 14.</p><ol class="q-opts"><li><b>A.</b> 0</li><li><b>B.</b> 1</li><li><b>C.</b> 6</li><li><b>D.</b> 8</li><li><b>E.</b> 13</li></ol>
+  <details><summary>Đáp án và lời giải câu 8</summary>
+    <p><b>Đáp án: B. 1</b></p>
+    <p>Nhận dạng: số dư khi chia một luỹ thừa có số mũ lớn.<br>Ý tưởng: viết cơ số thành bội của 14 cộng 1 hoặc trừ 1, rồi xem tích các thừa số như vậy.<br>Bước 1: 55 = 14 × 4 − 1 (55 chia 14 dư 13, kém bội của 14 một đơn vị).<br>Bước 2: (bội của 14 − 1) × (bội của 14 − 1) = bội của 14 + 1, nên 55² chia 14 dư 1.<br>Bước 3: 2024 chẵn: 55²⁰²⁴ = (55²)¹⁰¹², tích các số chia 14 dư 1, nên dư 1.<br>Vậy 55²⁰²⁴ chia 14 dư 1.</p>
+  </details>
+</li>
 <li class="q" id="cau-9">
   <div class="q-head"><span class="q-n">Câu 9</span><span class="q-pts">2 điểm · sai trừ 1</span></div>
-  <p class="q-stem">Có bao nhiêu cặp số nguyên (x, y) thoả mãn xy + 4x − 4y = 58?</p><p class="q-en" lang="en">How many pairs of integers (x, y) satisfy xy + 4x − 4y = 58?</p><ol class="q-opts"><li><b>A.</b> 16</li><li><b>B.</b> 17</li><li><b>C.</b> 18</li><li><b>D.</b> 19</li><li><b>E.</b> 20</li></ol>
+  <p class="q-stem">Một chiếc flycam bay 7 m về hướng Tây, rồi 12 m về hướng Bắc, rồi 2 m về hướng Đông. Lúc đó chiếc flycam cách chỗ xuất phát bao nhiêu m (theo đường thẳng)?</p><p class="q-en" lang="en">A drone flies 7 m west, then 12 m north, then 2 m east. How far from the starting point is the drone now, in a straight line, in m?</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 9"><svg width="300" height="174" viewBox="0 0 300 174" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="161.9,146 86.1,146 86.1,16 107.8,16" stroke="#2563eb" stroke-width="2.2" fill="none"/><circle cx="161.9" cy="146" r="4" stroke="#16a34a" stroke-width="1" fill="#16a34a"/><circle cx="107.8" cy="16" r="4" stroke="#dc2626" stroke-width="1" fill="#dc2626"/><line x1="161.9" y1="146" x2="107.8" y2="16" stroke="#f97316" stroke-width="2" stroke-dasharray="5 3"/><text x="149.9" y="168" font-size="11" text-anchor="start" stroke="none" fill="#16a34a" font-weight="bold">xuất phát</text><text x="124" y="164" font-size="11" text-anchor="middle" stroke="none" fill="#2563eb" font-weight="bold">7</text><text x="80.1" y="85" font-size="11" text-anchor="end" stroke="none" fill="#2563eb" font-weight="bold">12</text><text x="96.9" y="12" font-size="11" text-anchor="middle" stroke="none" fill="#2563eb" font-weight="bold">2</text><text x="144.1" y="81.2" font-size="12" text-anchor="start" stroke="none" fill="#f97316" font-weight="bold">?</text><line x1="213.9" y1="42" x2="213.9" y2="16" stroke="#9ca3af" stroke-width="1.4"/><polygon points="213.9,16 217,22.3 210.9,22.3" stroke="#9ca3af" stroke-width="1" fill="#9ca3af"/><text x="213.9" y="12" font-size="10" text-anchor="middle" stroke="none" fill="#9ca3af" font-weight="bold">Bắc</text></svg></div><ol class="q-opts"><li><b>A.</b> 8</li><li><b>B.</b> 10</li><li><b>C.</b> 11</li><li><b>D.</b> 13</li><li><b>E.</b> 14</li></ol>
   <details><summary>Đáp án và lời giải câu 9</summary>
-    <p><b>Đáp án: A. 16</b></p>
-    <p>Nhận dạng: phương trình có xy, x, y, hỏi mọi nghiệm nguyên (cả âm).<br>Ý tưởng: nhóm thành tích hai ngoặc bằng một số;<br>mỗi ước của số đó cho đúng một nghiệm.<br>Bước 1: Trừ 16 hai vế: xy + 4x − 4y − 16 = 42.<br>Bước 2: Nhóm: x(y + 4) − 4(y + 4) = (x − 4)(y + 4) = 42.<br>Bước 3: x − 4 là một ước của 42 (dương hoặc âm), y + 4 là thương;<br>mỗi ước cho một cặp (x, y) nguyên.<br>Bước 4: 42 có 8 ước dương (1, 2, 3, 6, 7, 14, 21, 42), thêm 8 ước âm: 8 × 2 = 16.<br>Vậy có 16 cặp.</p>
+    <p><b>Đáp án: D. 13</b></p>
+    <p>Nhận dạng: đi nhiều đoạn theo các hướng Đông – Tây – Nam – Bắc, hỏi khoảng cách thẳng.<br>Ý tưởng: gom các đoạn Đông – Tây thành một độ lệch ngang, Nam – Bắc thành một độ lệch dọc, rồi Pytago.<br>Bước 1: Lệch ngang: 7 − 2 = 5 m (về hướng Tây);<br>lệch dọc (Bắc – Nam): 12 m.<br>Bước 2: Hai độ lệch vuông góc, khoảng cách là cạnh huyền d: d × d = 5 × 5 + 12 × 12 = 25 + 144 = 169.<br>Bước 3: 13 × 13 = 169, nên d = 13 m.<br>Vậy chiếc flycam cách chỗ xuất phát 13 m.</p>
   </details>
 </li>
 <li class="q" id="cau-10">
   <div class="q-head"><span class="q-n">Câu 10</span><span class="q-pts">2 điểm · sai trừ 1</span></div>
-  <p class="q-stem">Thuê một chiếc xe đạp có hai gói giá (x là số giờ, y là số tiền tính bằng nghìn đồng). Gói A: y = 20x + 110. Gói B: y = 30x. Thuê bao nhiêu giờ thì hai gói phải trả bằng nhau?</p><p class="q-en" lang="en">A bicycle can be hired on two plans (x = number of hours, y = cost in thousand dong). Plan A: y = 20x + 110. Plan B: y = 30x. For how many hours do the two plans cost the same?</p><ol class="q-opts"><li><b>A.</b> 3</li><li><b>B.</b> 11</li><li><b>C.</b> 12</li><li><b>D.</b> 15</li><li><b>E.</b> 16</li></ol>
+  <p class="q-stem">Có 12 đồng xu đều đang ngửa. Mỗi lần lật, phải chọn đúng 6 đồng xu bất kì rồi lật mặt của chúng. Cần ít nhất bao nhiêu lần lật để cả 12 đồng xu đều sấp?</p><p class="q-en" lang="en">There are 12 coins, all showing heads. In each move you must choose exactly 6 coins and flip them. What is the smallest number of moves needed to make all 12 coins show tails?</p><ol class="q-opts"><li><b>A.</b> 0</li><li><b>B.</b> 1</li><li><b>C.</b> 2</li><li><b>D.</b> 3</li><li><b>E.</b> 5</li></ol>
   <details><summary>Đáp án và lời giải câu 10</summary>
-    <p><b>Đáp án: B. 11</b></p>
-    <p>Nhận dạng: so sánh hai hàm số bậc nhất, tìm giao điểm.<br>Ý tưởng: hai gói bằng nhau khi hai biểu thức bằng nhau.<br>Bước 1 (hai gói bằng nhau): 20x + 110 = 30x.<br>Bước 2 (giải): 30x − 20x = 110, 10x = 110, x = 11.<br>Vậy thuê 11 giờ thì bằng nhau.</p>
+    <p><b>Đáp án: C. 2</b></p>
+    <p>Nhận dạng: lật đúng k đồng xu mỗi lần, hỏi số lần ít nhất để đưa tất cả về sấp.<br>Ý tưởng: mỗi đồng phải được lật một số lẻ lần, nên tổng số lượt lật m × k phải lớn hơn hoặc bằng n và cùng tính chẵn lẻ với n.<br>Bước 1: Gọi m là số lần lật, tổng số lượt lật là m × 6.<br>Mỗi đồng lật ít nhất 1 lần nên m × 6 ≥ 12.<br>Bước 2: Mỗi đồng lật lẻ lần nên m × 6 − 12 là số chẵn (mỗi đồng lật 1 lần cộng thêm một số chẵn lần).<br>Bước 3: Thử m tăng dần: m = 1: 6 &lt; 12;<br>m = 2: 12 ≥ 12 và 12 − 12 = 0 chẵn, thoả.<br>Bước 4: Chỉ ra cách làm với 2 lần: lần 1: lật 6 đồng ngửa, còn 6 đồng ngửa;<br>lần 2: lật 6 đồng ngửa, còn 0 đồng ngửa.<br>Vậy cần ít nhất 2 lần lật.</p>
   </details>
 </li>
 <li class="q" id="cau-11">
   <div class="q-head"><span class="q-n">Câu 11</span><span class="q-pts">2 điểm · sai trừ 1</span></div>
-  <p class="q-stem">Tam giác vuông có cạnh dài nhất bằng 41 m và chu vi bằng 90 m. Diện tích tam giác là bao nhiêu m²?</p><p class="q-en" lang="en">A right triangle has perimeter 90 m and hypotenuse 41 m. Find its area in m².</p><ol class="q-opts"><li><b>A.</b> 178</li><li><b>B.</b> 180</li><li><b>C.</b> 183</li><li><b>D.</b> 185</li><li><b>E.</b> 190</li></ol>
+  <p class="q-stem">Tam giác vuông có cạnh dài nhất bằng 41 m và chu vi bằng 90 m. Diện tích tam giác là bao nhiêu m²?</p><p class="q-en" lang="en">A right triangle has perimeter 90 m and hypotenuse 41 m. Find its area in m².</p><ol class="q-opts"><li><b>A.</b> 175</li><li><b>B.</b> 176</li><li><b>C.</b> 177</li><li><b>D.</b> 180</li><li><b>E.</b> 183</li></ol>
   <details><summary>Đáp án và lời giải câu 11</summary>
-    <p><b>Đáp án: B. 180</b></p>
+    <p><b>Đáp án: D. 180</b></p>
     <p>Nhận dạng: tam giác vuông biết chu vi và cạnh huyền.<br>Ý tưởng: không cần tìm từng cạnh, dùng hằng đẳng thức (a + b)² = a² + b² + 2ab để tìm tích ab.<br>Bước 1: Gọi a, b là hai cạnh góc vuông, c = 41 là cạnh huyền: a + b = 90 − 41 = 49.<br>Bước 2: Pytago: a² + b² = c² = 41 × 41 = 1681.<br>Bước 3: (a + b)² = 49 × 49 = 2401 = 1681 + 2ab, nên 2ab = 2401 − 1681 = 720, ab = 720 : 2 = 360.<br>Bước 4: Diện tích = ab : 2 = 360 : 2 = 180 (m²).<br>Vậy diện tích tam giác là 180 m².</p>
   </details>
 </li>
 <li class="q" id="cau-12">
   <div class="q-head"><span class="q-n">Câu 12</span><span class="q-pts">2 điểm · sai trừ 1</span></div>
-  <p class="q-stem">Có 12 đồng xu đều đang ngửa. Mỗi lần lật, phải chọn đúng 6 đồng xu bất kì rồi lật mặt của chúng. Cần ít nhất bao nhiêu lần lật để cả 12 đồng xu đều sấp?</p><p class="q-en" lang="en">There are 12 coins, all showing heads. In each move you must choose exactly 6 coins and flip them. What is the smallest number of moves needed to make all 12 coins show tails?</p><ol class="q-opts"><li><b>A.</b> 0</li><li><b>B.</b> 1</li><li><b>C.</b> 2</li><li><b>D.</b> 6</li><li><b>E.</b> 12</li></ol>
+  <p class="q-stem">Gọi x₁, x₂ là hai nghiệm của phương trình x² − 14x + 24 = 0. Tính x₁² + x₂².</p><p class="q-en" lang="en">Let x₁, x₂ be the two roots of x² − 14x + 24 = 0. Find x₁² + x₂².</p><ol class="q-opts"><li><b>A.</b> 148</li><li><b>B.</b> 149</li><li><b>C.</b> 172</li><li><b>D.</b> 196</li><li><b>E.</b> 244</li></ol>
   <details><summary>Đáp án và lời giải câu 12</summary>
-    <p><b>Đáp án: C. 2</b></p>
-    <p>Nhận dạng: lật đúng k đồng xu mỗi lần, hỏi số lần ít nhất để đưa tất cả về sấp.<br>Ý tưởng: mỗi đồng phải được lật một số lẻ lần, nên tổng số lượt lật m × k phải lớn hơn hoặc bằng n và cùng tính chẵn lẻ với n.<br>Bước 1: Gọi m là số lần lật, tổng số lượt lật là m × 6.<br>Mỗi đồng lật ít nhất 1 lần nên m × 6 ≥ 12.<br>Bước 2: Mỗi đồng lật lẻ lần nên m × 6 − 12 là số chẵn (mỗi đồng lật 1 lần cộng thêm một số chẵn lần).<br>Bước 3: Thử m tăng dần: m = 1: 6 &lt; 12;<br>m = 2: 12 ≥ 12 và 12 − 12 = 0 chẵn, thoả.<br>Bước 4: Chỉ ra cách làm với 2 lần: lần 1: lật 6 đồng ngửa, còn 6 đồng ngửa;<br>lần 2: lật 6 đồng ngửa, còn 0 đồng ngửa.<br>Vậy cần ít nhất 2 lần lật.</p>
+    <p><b>Đáp án: A. 148</b></p>
+    <p>Nhận dạng: hỏi biểu thức đối xứng của hai nghiệm, không cần tìm nghiệm.<br>Ý tưởng: định lí Viète: phương trình x² − Sx + P = 0 có tổng hai nghiệm S, tích P.<br>Bước 1: Viète: x₁ + x₂ = 14, x₁ × x₂ = 24.<br>Bước 2: x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂.<br>Bước 3: = 14² − 2 × 24 = 196 − 48 = 148.<br>Vậy x₁² + x₂² = 148.</p>
   </details>
 </li>
 <li class="q" id="cau-13">
   <div class="q-head"><span class="q-n">Câu 13</span><span class="q-pts">2 điểm · sai trừ 1</span></div>
-  <p class="q-stem">Biểu đồ cột cho biết số sách một cửa hàng bán được trong các tháng. Số sách bán trong tháng 4 tăng bao nhiêu phần trăm so với tháng 1?</p><p class="q-en" lang="en">The bar chart shows books sold each month. By what percentage did sales in month 4 increase compared with month 1?</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 13"><svg width="300" height="212" viewBox="0 0 300 212" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><text x="150" y="24" font-size="13" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">Số sách bán được mỗi tháng</text><line x1="40" y1="174" x2="290" y2="174" stroke="currentColor" stroke-width="1.5"/><text x="36" y="178" font-size="10" text-anchor="end" stroke="none" fill="currentColor">0</text><line x1="40" y1="141.5" x2="290" y2="141.5" stroke="#9ca3af" stroke-width="0.6" stroke-dasharray="2 3"/><text x="36" y="145.5" font-size="10" text-anchor="end" stroke="none" fill="currentColor">20</text><line x1="40" y1="109" x2="290" y2="109" stroke="#9ca3af" stroke-width="0.6" stroke-dasharray="2 3"/><text x="36" y="113" font-size="10" text-anchor="end" stroke="none" fill="currentColor">40</text><line x1="40" y1="76.5" x2="290" y2="76.5" stroke="#9ca3af" stroke-width="0.6" stroke-dasharray="2 3"/><text x="36" y="80.5" font-size="10" text-anchor="end" stroke="none" fill="currentColor">60</text><line x1="40" y1="44" x2="290" y2="44" stroke="#9ca3af" stroke-width="0.6" stroke-dasharray="2 3"/><text x="36" y="48" font-size="10" text-anchor="end" stroke="none" fill="currentColor">80</text><line x1="40" y1="174" x2="40" y2="38" stroke="currentColor" stroke-width="1.5"/><text x="36" y="34" font-size="10" text-anchor="end" stroke="none" fill="currentColor">cuốn</text><rect x="53.8" y="133.4" width="35" height="40.6" stroke="#2563eb" stroke-width="1.2" fill="#2563eb" fill-opacity="0.7"/><text x="71.2" y="129.4" font-size="10" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">25</text><text x="71.2" y="188" font-size="10" text-anchor="middle" stroke="none" fill="currentColor">T1</text><rect x="116.2" y="60.2" width="35" height="113.8" stroke="#2563eb" stroke-width="1.2" fill="#2563eb" fill-opacity="0.7"/><text x="133.8" y="56.2" font-size="10" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">70</text><text x="133.8" y="188" font-size="10" text-anchor="middle" stroke="none" fill="currentColor">T2</text><rect x="178.8" y="92.8" width="35" height="81.2" stroke="#2563eb" stroke-width="1.2" fill="#2563eb" fill-opacity="0.7"/><text x="196.2" y="88.8" font-size="10" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">50</text><text x="196.2" y="188" font-size="10" text-anchor="middle" stroke="none" fill="currentColor">T3</text><rect x="241.2" y="68.4" width="35" height="105.6" stroke="#2563eb" stroke-width="1.2" fill="#2563eb" fill-opacity="0.7"/><text x="258.8" y="64.4" font-size="10" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">65</text><text x="258.8" y="188" font-size="10" text-anchor="middle" stroke="none" fill="currentColor">T4</text></svg></div><ol class="q-opts"><li><b>A.</b> 150</li><li><b>B.</b> 156</li><li><b>C.</b> 160</li><li><b>D.</b> 163</li><li><b>E.</b> 165</li></ol>
+  <p class="q-stem">Tìm số nhỏ nhất có bốn chữ số mà chia cho 6, 7 hoặc 10 đều dư 1.</p><p class="q-en" lang="en">Find the smallest four-digit number that leaves remainder 1 when divided by each of 6, 7, 10.</p><ol class="q-opts"><li><b>A.</b> 1046</li><li><b>B.</b> 1049</li><li><b>C.</b> 1051</li><li><b>D.</b> 1261</li><li><b>E.</b> 1471</li></ol>
   <details><summary>Đáp án và lời giải câu 13</summary>
-    <p><b>Đáp án: C. 160</b></p>
-    <p>Nhận dạng: đọc biểu đồ cột, tính phần trăm tăng.<br>Ý tưởng: phần trăm tăng = phần tăng thêm : số lúc đầu × 100 (so với tháng 1 nên chia cho số của tháng 1).<br>Bước 1 (đọc số liệu): tháng 1: 25;<br>tháng 4: 65.<br>Bước 2 (phần tăng): 65 − 25 = 40.<br>Bước 3 (phần trăm): 40 : 25 × 100 = 160.<br>Vậy tăng 160%.</p>
+    <p><b>Đáp án: C. 1051</b></p>
+    <p>Nhận dạng: số chia 6, 7 và 10 đều dư 1.<br>Ý tưởng: gọi N là số cần tìm;<br>N − 1 chia hết cho cả 6, 7 và 10.<br>Bước 1: BCNN(6, 7, 10) = 210 (6 = 2 × 3, 10 = 2 × 5 → lấy số mũ lớn nhất: 2 × 3 × 5 × 7).<br>Bước 2: N = 210 × t + 1 (t = 0, 1, 2, …).<br>Bước 3: N ≥ 1000 nên 210 × t ≥ 1000 − 1 = 999;<br>999 : 210 = 4 (dư 159), t nhỏ nhất là 5: N = 210 × 5 + 1 = 1051.<br>Vậy số cần tìm là 1051.</p>
   </details>
 </li>
 <li class="q" id="cau-14">
   <div class="q-head"><span class="q-n">Câu 14</span><span class="q-pts">2 điểm · sai trừ 1</span></div>
-  <p class="q-stem">Số 15⁵ có bao nhiêu ước dương?</p><p class="q-en" lang="en">How many positive divisors does 15⁵ have?</p><ol class="q-opts"><li><b>A.</b> 16</li><li><b>B.</b> 20</li><li><b>C.</b> 25</li><li><b>D.</b> 32</li><li><b>E.</b> 36</li></ol>
+  <p class="q-stem">Tam giác ABC có diện tích 175 cm². M nằm trên AB với AM : MB = 4 : 1, N nằm trên AC với MN ∥ BC. Tính diện tích tứ giác MNCB.</p><p class="q-en" lang="en">Triangle ABC has area 175 cm². M lies on AB with AM : MB = 4 : 1, and N lies on AC with MN ∥ BC. Find the area of quadrilateral MNCB.</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 14"><svg width="300" height="164" viewBox="0 0 300 164" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="83.4,112 203.4,112 225,136 75,136" stroke="#2563eb" stroke-width="1.4" fill="#2563eb" fill-opacity="0.25"/><polygon points="117,16 83.4,112 203.4,112" stroke="#2563eb" stroke-width="1.2" fill="#f97316" fill-opacity="0"/><polygon points="117,16 75,136 225,136" stroke="#2563eb" stroke-width="2.2" fill="none"/><line x1="83.4" y1="112" x2="203.4" y2="112" stroke="#2563eb" stroke-width="1.8"/><text x="117" y="10" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">A</text><text x="66" y="146" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">B</text><text x="234" y="146" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">C</text><text x="73.4" y="116" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">M</text><text x="213.4" y="116" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">N</text></svg></div><ol class="q-opts"><li><b>A.</b> 58</li><li><b>B.</b> 60</li><li><b>C.</b> 63</li><li><b>D.</b> 65</li><li><b>E.</b> 66</li></ol>
   <details><summary>Đáp án và lời giải câu 14</summary>
-    <p><b>Đáp án: E. 36</b></p>
-    <p>Nhận dạng: đếm số ước của một luỹ thừa.<br>Ý tưởng: phân tích cơ số ra thừa số nguyên tố, nhân mỗi số mũ với số mũ của luỹ thừa.<br>Bước 1: 15 = 3 × 5, nên 15⁵ = (3 × 5)⁵ = 3⁵ × 5⁵.<br>Bước 2: Số mũ của 3 chọn từ 0 đến 5: 6 cách;<br>số mũ của 5 chọn từ 0 đến 5: 6 cách.<br>Bước 3: Số ước = 6 × 6 = 36.<br>Vậy 15⁵ có 36 ước.</p>
+    <p><b>Đáp án: C. 63</b></p>
+    <p>Nhận dạng: đường thẳng song song với một cạnh cắt tam giác thành tam giác nhỏ và tứ giác.<br>Ý tưởng: ΔAMN ∼ ΔABC (Ta-lét), tỉ số diện tích bằng bình phương tỉ số đồng dạng.<br>Bước 1: AM : AB = 4 : (4 + 1) = 4/5.<br>Bước 2: S(AMN) = 175 × 16 : 25 = 112 (cm²).<br>Bước 3: S(MNCB) = 175 − 112 = 63 (cm²).<br>Vậy diện tích tứ giác MNCB là 63 cm².</p>
   </details>
 </li>
 <li class="q" id="cau-15">
   <div class="q-head"><span class="q-n">Câu 15</span><span class="q-pts">2 điểm · sai trừ 1</span></div>
-  <p class="q-stem">Một tam giác vuông có hai cạnh dài 7 m và 24 m; cạnh thứ ba cũng có độ dài là số nguyên (theo m). Tính cạnh thứ ba.</p><p class="q-en" lang="en">A right triangle has two sides of length 7 m and 24 m; the third side is also a whole number of m. Find the third side.</p><ol class="q-opts"><li><b>A.</b> 25</li><li><b>B.</b> 27</li><li><b>C.</b> 30</li><li><b>D.</b> 31</li><li><b>E.</b> 35</li></ol>
+  <p class="q-stem">Một hàng có 8 chiếc ghế. 5 bạn học sinh chọn chỗ ngồi, mỗi bạn một ghế, còn 3 ghế để trống (ghế trống coi như giống nhau). Có bao nhiêu cách ngồi?</p><p class="q-en" lang="en">A row has 8 chairs. 5 students each take one chair and 3 chairs stay empty (empty chairs are identical). In how many ways can they sit?</p><ol class="q-opts"><li><b>A.</b> 6715</li><li><b>B.</b> 6716</li><li><b>C.</b> 6720</li><li><b>D.</b> 6723</li><li><b>E.</b> 6724</li></ol>
   <details><summary>Đáp án và lời giải câu 15</summary>
-    <p><b>Đáp án: A. 25</b></p>
-    <p>Nhận dạng: tam giác vuông biết hai cạnh nhưng chưa biết cạnh nào là cạnh huyền.<br>Ý tưởng: thử cả hai trường hợp, cạnh thứ ba là cạnh huyền hoặc là cạnh góc vuông;<br>chỉ giữ trường hợp ra số nguyên.<br>Bước 1: Nếu cạnh thứ ba là cạnh huyền: bình phương của nó = 7 × 7 + 24 × 24 = 49 + 576 = 625.<br>Bước 2: Nếu cạnh thứ ba là cạnh góc vuông: bình phương của nó = 24 × 24 − 7 × 7 = 576 − 49 = 527, không là bình phương của số nguyên, loại.<br>Bước 3: Chỉ còn trường hợp cạnh thứ ba là cạnh huyền: 25 × 25 = 625, nên cạnh đó dài 25.<br>Vậy cạnh thứ ba dài 25 m.</p>
+    <p><b>Đáp án: C. 6720</b></p>
+    <p>Nhận dạng: hoán vị có lặp, có vật khác nhau và vật giống nhau.<br>Ý tưởng: xếp như thể các vật đều khác nhau, rồi chia cho số cách đổi chỗ các vật giống nhau;<br>kí hiệu 8! là tích các số từ 1 đến 8, đọc là 8 giai thừa.<br>Bước 1 (đếm vật): 5 + 3 = 8 vật;<br>3 vật giống nhau.<br>Bước 2 (coi như khác nhau): 8 vật xếp thành hàng có 8 × 7 × … × 1 = 8! cách.<br>Bước 3 (chia cho 3! cách đổi chỗ 3 vật giống nhau, vì các cách đổi chỗ này không tạo cách xếp mới): 8! : 3! = 8 × 7 × 6 × 5 × 4 = 6720.<br>Vậy có 6720 cách.<br>Mẹo: cũng là chọn chỗ có thứ tự cho 5 vật khác nhau trong 8 chỗ: 8 × 7 × 6 × 5 × 4.</p>
   </details>
 </li>
 </ol><h2>Phần 2: Điền đáp án <small>(10 câu × 4 điểm)</small></h2>
 <ol class="questions" start="16">
 <li class="q" id="cau-16">
   <div class="q-head"><span class="q-n">Câu 16</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem">Tính tổng của 20 bội liên tiếp của 3, biết số nhỏ nhất trong đó là 828.</p><p class="q-en" lang="en">Find the sum of 20 consecutive multiples of 3 if the smallest of them is 828.</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem">Có bao nhiêu số nguyên x thoả mãn x² − 14x ≤ −40?</p><p class="q-en" lang="en">How many integers x satisfy x² − 14x ≤ −40?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 16</summary>
-    <p><b>Đáp án: 17130</b></p>
-    <p>Nhận dạng: tổng 20 bội liên tiếp của 3 (dãy cách đều), biết số nhỏ nhất.<br>Ý tưởng: tìm số ở đầu kia rồi ghép số đầu với số cuối.<br>Bước 1: Từ số đầu tới số cuối có 20 − 1 = 19 khoảng cách, mỗi khoảng 3 (hai bội liên tiếp của 3 hơn kém nhau 3).<br>Bước 2: Số lớn nhất: 828 + 19 × 3 = 885.<br>Bước 3: Ghép số đầu với số cuối: 828 + 885 = 1713;<br>20 số tạo thành 20 : 2 = 10 cặp.<br>Bước 4: Tổng: 1713 × 10 = 17130.<br>Vậy tổng bằng 17130.</p>
+    <p><b>Đáp án: 7</b></p>
+    <p>Nhận dạng: bất phương trình có x², hỏi các nghiệm nguyên.<br>Ý tưởng: chuyển về một vế, phân tích thành tích hai nhân tử;<br>tích âm (hoặc bằng 0) khi hai nhân tử trái dấu.<br>Bước 1: Chuyển vế: x² − 14x + 40 ≤ 0.<br>Hai số có tích 40, tổng −14 là −4 và −10: (x − 4)(x − 10) ≤ 0.<br>Bước 2: (x − 4) lớn hơn (x − 10), tích ≤ 0 nên x − 4 ≥ 0 và x − 10 ≤ 0.<br>Bước 3: 4 ≤ x ≤ 10: số nguyên từ 4 đến 10: 10 − 4 + 1 = 7 số.<br>Vậy có 7 số nguyên.</p>
   </details>
 </li>
 <li class="q" id="cau-17">
   <div class="q-head"><span class="q-n">Câu 17</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem">Một hàng có 8 chiếc ghế. 5 bạn học sinh chọn chỗ ngồi, mỗi bạn một ghế, còn 3 ghế để trống (ghế trống coi như giống nhau). Có bao nhiêu cách ngồi?</p><p class="q-en" lang="en">A row has 8 chairs. 5 students each take one chair and 3 chairs stay empty (empty chairs are identical). In how many ways can they sit?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem">Trên kệ có 5 viên bi xanh, 3 viên bi đen, 7 viên bi vàng. Có bao nhiêu cách lấy ra cùng lúc 2 viên bi khác màu?</p><p class="q-en" lang="en">A shelf has 5 blue, 3 black, 7 yellow marbles. In how many ways can 2 marbles of different colours be taken out at the same time?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 17</summary>
-    <p><b>Đáp án: 6720</b></p>
-    <p>Nhận dạng: hoán vị có lặp, có vật khác nhau và vật giống nhau.<br>Ý tưởng: xếp như thể các vật đều khác nhau, rồi chia cho số cách đổi chỗ các vật giống nhau;<br>kí hiệu 8! là tích các số từ 1 đến 8, đọc là 8 giai thừa.<br>Bước 1 (đếm vật): 5 + 3 = 8 vật;<br>3 vật giống nhau.<br>Bước 2 (coi như khác nhau): 8 vật xếp thành hàng có 8 × 7 × … × 1 = 8! cách.<br>Bước 3 (chia cho 3! cách đổi chỗ 3 vật giống nhau, vì các cách đổi chỗ này không tạo cách xếp mới): 8! : 3! = 8 × 7 × 6 × 5 × 4 = 6720.<br>Vậy có 6720 cách.<br>Mẹo: cũng là chọn chỗ có thứ tự cho 5 vật khác nhau trong 8 chỗ: 8 × 7 × 6 × 5 × 4.</p>
+    <p><b>Đáp án: 71</b></p>
+    <p>Nhận dạng: quy tắc nhân và cộng, chọn 2 viên bi khác màu.<br>Ý tưởng: chia theo cặp màu;<br>trong mỗi cặp, chọn 1 viên bi màu này và 1 viên bi màu kia nên nhân;<br>các cặp màu cộng lại.<br>Bước 1 (các cặp màu): xanh – đen, xanh – vàng, đen – vàng.<br>Bước 2 (mỗi cặp nhân): 5 × 3 = 15, 5 × 7 = 35, 3 × 7 = 21.<br>Bước 3 (cộng): 15 + 35 + 21 = 71.<br>Vậy có 71 cách.<br>Mẹo: kiểm tra: số cách lấy 2 viên bi bất kì trừ số cách lấy 2 viên bi cùng màu cũng ra 71.</p>
   </details>
 </li>
 <li class="q" id="cau-18">
   <div class="q-head"><span class="q-n">Câu 18</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem">Tam giác ABC có diện tích 175 cm². M nằm trên AB với AM : MB = 4 : 1, N nằm trên AC với MN ∥ BC. Tính diện tích tứ giác MNCB.</p><p class="q-en" lang="en">Triangle ABC has area 175 cm². M lies on AB with AM : MB = 4 : 1, and N lies on AC with MN ∥ BC. Find the area of quadrilateral MNCB.</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 18"><svg width="300" height="164" viewBox="0 0 300 164" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="83.4,112 203.4,112 225,136 75,136" stroke="#2563eb" stroke-width="1.4" fill="#2563eb" fill-opacity="0.25"/><polygon points="117,16 83.4,112 203.4,112" stroke="#2563eb" stroke-width="1.2" fill="#f97316" fill-opacity="0"/><polygon points="117,16 75,136 225,136" stroke="#2563eb" stroke-width="2.2" fill="none"/><line x1="83.4" y1="112" x2="203.4" y2="112" stroke="#2563eb" stroke-width="1.8"/><text x="117" y="10" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">A</text><text x="66" y="146" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">B</text><text x="234" y="146" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">C</text><text x="73.4" y="116" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">M</text><text x="213.4" y="116" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">N</text></svg></div><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem">Khi xoay một trang giấy 180° (lộn ngược cả số), các chữ số 0, 1, 8 vẫn đọc là 0, 1, 8, còn 6 đọc thành 9 và 9 đọc thành 6. Số 69909 được viết trên trang giấy rồi xoay 180° thì đọc ra một số mới. Hiệu của số lớn và số bé trong hai số đó là bao nhiêu?</p><p class="q-en" lang="en">When a sheet of paper is turned 180° (the whole number upside down), the digits 0, 1, 8 are still read as 0, 1, 8, while 6 is read as 9 and 9 as 6. The number 69909 is written on a sheet which is then turned 180°, and a new number is read. What is the difference between the larger and the smaller of the two numbers?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 18</summary>
-    <p><b>Đáp án: 63</b></p>
-    <p>Nhận dạng: đường thẳng song song với một cạnh cắt tam giác thành tam giác nhỏ và tứ giác.<br>Ý tưởng: ΔAMN ∼ ΔABC (Ta-lét), tỉ số diện tích bằng bình phương tỉ số đồng dạng.<br>Bước 1: AM : AB = 4 : (4 + 1) = 4/5.<br>Bước 2: S(AMN) = 175 × 16 : 25 = 112 (cm²).<br>Bước 3: S(MNCB) = 175 − 112 = 63 (cm²).<br>Vậy diện tích tứ giác MNCB là 63 cm².</p>
+    <p><b>Đáp án: 9240</b></p>
+    <p>Nhận dạng: xoay một số 180°, hỏi số mới hoặc hiệu, tổng của hai số.<br>Ý tưởng: xoay 180° thì thứ tự chữ số bị đảo ngược (chữ số đầu xuống cuối) và mỗi chữ số đổi theo quy tắc: 0, 1, 8 giữ nguyên, 6 thành 9, 9 thành 6.<br>Bước 1: Đảo thứ tự các chữ số của 69909: 90996.<br>Bước 2: Đổi từng chữ số (6 thành 9, 9 thành 6, các chữ số khác giữ nguyên): 60669.<br>Bước 3: Hiệu hai số: 69909 − 60669 = 9240.<br>Vậy hiệu là 9240.</p>
   </details>
 </li>
 <li class="q" id="cau-19">
   <div class="q-head"><span class="q-n">Câu 19</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem">Một chiếc flycam bay 7 m về hướng Tây, rồi 12 m về hướng Bắc, rồi 2 m về hướng Đông. Lúc đó chiếc flycam cách chỗ xuất phát bao nhiêu m (theo đường thẳng)?</p><p class="q-en" lang="en">A drone flies 7 m west, then 12 m north, then 2 m east. How far from the starting point is the drone now, in a straight line, in m?</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 19"><svg width="300" height="174" viewBox="0 0 300 174" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="161.9,146 86.1,146 86.1,16 107.8,16" stroke="#2563eb" stroke-width="2.2" fill="none"/><circle cx="161.9" cy="146" r="4" stroke="#16a34a" stroke-width="1" fill="#16a34a"/><circle cx="107.8" cy="16" r="4" stroke="#dc2626" stroke-width="1" fill="#dc2626"/><line x1="161.9" y1="146" x2="107.8" y2="16" stroke="#f97316" stroke-width="2" stroke-dasharray="5 3"/><text x="149.9" y="168" font-size="11" text-anchor="start" stroke="none" fill="#16a34a" font-weight="bold">xuất phát</text><text x="124" y="164" font-size="11" text-anchor="middle" stroke="none" fill="#2563eb" font-weight="bold">7</text><text x="80.1" y="85" font-size="11" text-anchor="end" stroke="none" fill="#2563eb" font-weight="bold">12</text><text x="96.9" y="12" font-size="11" text-anchor="middle" stroke="none" fill="#2563eb" font-weight="bold">2</text><text x="144.1" y="81.2" font-size="12" text-anchor="start" stroke="none" fill="#f97316" font-weight="bold">?</text><line x1="213.9" y1="42" x2="213.9" y2="16" stroke="#9ca3af" stroke-width="1.4"/><polygon points="213.9,16 217,22.3 210.9,22.3" stroke="#9ca3af" stroke-width="1" fill="#9ca3af"/><text x="213.9" y="12" font-size="10" text-anchor="middle" stroke="none" fill="#9ca3af" font-weight="bold">Bắc</text></svg></div><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem">Có bao nhiêu cặp số nguyên (x, y) thoả mãn xy + 4x − 4y = 58?</p><p class="q-en" lang="en">How many pairs of integers (x, y) satisfy xy + 4x − 4y = 58?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 19</summary>
-    <p><b>Đáp án: 13</b></p>
-    <p>Nhận dạng: đi nhiều đoạn theo các hướng Đông – Tây – Nam – Bắc, hỏi khoảng cách thẳng.<br>Ý tưởng: gom các đoạn Đông – Tây thành một độ lệch ngang, Nam – Bắc thành một độ lệch dọc, rồi Pytago.<br>Bước 1: Lệch ngang: 7 − 2 = 5 m (về hướng Tây);<br>lệch dọc (Bắc – Nam): 12 m.<br>Bước 2: Hai độ lệch vuông góc, khoảng cách là cạnh huyền d: d × d = 5 × 5 + 12 × 12 = 25 + 144 = 169.<br>Bước 3: 13 × 13 = 169, nên d = 13 m.<br>Vậy chiếc flycam cách chỗ xuất phát 13 m.</p>
+    <p><b>Đáp án: 16</b></p>
+    <p>Nhận dạng: phương trình có xy, x, y, hỏi mọi nghiệm nguyên (cả âm).<br>Ý tưởng: nhóm thành tích hai ngoặc bằng một số;<br>mỗi ước của số đó cho đúng một nghiệm.<br>Bước 1: Trừ 16 hai vế: xy + 4x − 4y − 16 = 42.<br>Bước 2: Nhóm: x(y + 4) − 4(y + 4) = (x − 4)(y + 4) = 42.<br>Bước 3: x − 4 là một ước của 42 (dương hoặc âm), y + 4 là thương;<br>mỗi ước cho một cặp (x, y) nguyên.<br>Bước 4: 42 có 8 ước dương (1, 2, 3, 6, 7, 14, 21, 42), thêm 8 ước âm: 8 × 2 = 16.<br>Vậy có 16 cặp.</p>
   </details>
 </li>
 <li class="q" id="cau-20">
   <div class="q-head"><span class="q-n">Câu 20</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem">Tìm số dư khi chia 55²⁰²⁴ cho 14.</p><p class="q-en" lang="en">Find the remainder when 55²⁰²⁴ is divided by 14.</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem">Biểu đồ cột cho biết số sách một cửa hàng bán được trong các tháng. Số sách bán trong tháng 4 tăng bao nhiêu phần trăm so với tháng 1?</p><p class="q-en" lang="en">The bar chart shows books sold each month. By what percentage did sales in month 4 increase compared with month 1?</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 20"><svg width="300" height="212" viewBox="0 0 300 212" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><text x="150" y="24" font-size="13" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">Số sách bán được mỗi tháng</text><line x1="40" y1="174" x2="290" y2="174" stroke="currentColor" stroke-width="1.5"/><text x="36" y="178" font-size="10" text-anchor="end" stroke="none" fill="currentColor">0</text><line x1="40" y1="141.5" x2="290" y2="141.5" stroke="#9ca3af" stroke-width="0.6" stroke-dasharray="2 3"/><text x="36" y="145.5" font-size="10" text-anchor="end" stroke="none" fill="currentColor">20</text><line x1="40" y1="109" x2="290" y2="109" stroke="#9ca3af" stroke-width="0.6" stroke-dasharray="2 3"/><text x="36" y="113" font-size="10" text-anchor="end" stroke="none" fill="currentColor">40</text><line x1="40" y1="76.5" x2="290" y2="76.5" stroke="#9ca3af" stroke-width="0.6" stroke-dasharray="2 3"/><text x="36" y="80.5" font-size="10" text-anchor="end" stroke="none" fill="currentColor">60</text><line x1="40" y1="44" x2="290" y2="44" stroke="#9ca3af" stroke-width="0.6" stroke-dasharray="2 3"/><text x="36" y="48" font-size="10" text-anchor="end" stroke="none" fill="currentColor">80</text><line x1="40" y1="174" x2="40" y2="38" stroke="currentColor" stroke-width="1.5"/><text x="36" y="34" font-size="10" text-anchor="end" stroke="none" fill="currentColor">cuốn</text><rect x="53.8" y="133.4" width="35" height="40.6" stroke="#2563eb" stroke-width="1.2" fill="#2563eb" fill-opacity="0.7"/><text x="71.2" y="129.4" font-size="10" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">25</text><text x="71.2" y="188" font-size="10" text-anchor="middle" stroke="none" fill="currentColor">T1</text><rect x="116.2" y="60.2" width="35" height="113.8" stroke="#2563eb" stroke-width="1.2" fill="#2563eb" fill-opacity="0.7"/><text x="133.8" y="56.2" font-size="10" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">70</text><text x="133.8" y="188" font-size="10" text-anchor="middle" stroke="none" fill="currentColor">T2</text><rect x="178.8" y="92.8" width="35" height="81.2" stroke="#2563eb" stroke-width="1.2" fill="#2563eb" fill-opacity="0.7"/><text x="196.2" y="88.8" font-size="10" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">50</text><text x="196.2" y="188" font-size="10" text-anchor="middle" stroke="none" fill="currentColor">T3</text><rect x="241.2" y="68.4" width="35" height="105.6" stroke="#2563eb" stroke-width="1.2" fill="#2563eb" fill-opacity="0.7"/><text x="258.8" y="64.4" font-size="10" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">65</text><text x="258.8" y="188" font-size="10" text-anchor="middle" stroke="none" fill="currentColor">T4</text></svg></div><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 20</summary>
-    <p><b>Đáp án: 1</b></p>
-    <p>Nhận dạng: số dư khi chia một luỹ thừa có số mũ lớn.<br>Ý tưởng: viết cơ số thành bội của 14 cộng 1 hoặc trừ 1, rồi xem tích các thừa số như vậy.<br>Bước 1: 55 = 14 × 4 − 1 (55 chia 14 dư 13, kém bội của 14 một đơn vị).<br>Bước 2: (bội của 14 − 1) × (bội của 14 − 1) = bội của 14 + 1, nên 55² chia 14 dư 1.<br>Bước 3: 2024 chẵn: 55²⁰²⁴ = (55²)¹⁰¹², tích các số chia 14 dư 1, nên dư 1.<br>Vậy 55²⁰²⁴ chia 14 dư 1.</p>
+    <p><b>Đáp án: 160</b></p>
+    <p>Nhận dạng: đọc biểu đồ cột, tính phần trăm tăng.<br>Ý tưởng: phần trăm tăng = phần tăng thêm : số lúc đầu × 100 (so với tháng 1 nên chia cho số của tháng 1).<br>Bước 1 (đọc số liệu): tháng 1: 25;<br>tháng 4: 65.<br>Bước 2 (phần tăng): 65 − 25 = 40.<br>Bước 3 (phần trăm): 40 : 25 × 100 = 160.<br>Vậy tăng 160%.</p>
   </details>
 </li>
 <li class="q" id="cau-21">
   <div class="q-head"><span class="q-n">Câu 21</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem">Kim tự tháp số 5 tầng: mỗi ô ở tầng trên bằng tổng hai ô nằm ngay dưới nó. Hàng đáy (từ trái sang phải): 1, 7, 6, 1, x. Ô trên cùng là 78. Tìm x.</p><p class="q-en" lang="en">A number pyramid with 5 levels: each cell above the bottom row equals the sum of the two cells just below it. The bottom row (left to right): 1, 7, 6, 1, x. The top cell is 78. Find x.</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem">Một tam giác vuông có hai cạnh dài 7 m và 24 m; cạnh thứ ba cũng có độ dài là số nguyên (theo m). Tính cạnh thứ ba.</p><p class="q-en" lang="en">A right triangle has two sides of length 7 m and 24 m; the third side is also a whole number of m. Find the third side.</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 21</summary>
-    <p><b>Đáp án: 9</b></p>
-    <p>Nhận dạng: kim tự tháp số, mỗi ô bằng tổng hai ô dưới nó, hỏi một ô ở hàng đáy.<br>Ý tưởng: dựng từng tầng từ đáy lên đỉnh, giữ x như một số chưa biết, rồi viết ô trên cùng theo x và giải phương trình.<br>Bước 1: Dựng từng tầng từ hàng đáy lên, giữ x như một số chưa biết (tầng 1 là hàng đáy): tầng 2: 8, 13, 7, x + 1;<br>tầng 3: 21, 20, x + 8;<br>tầng 4: 41, x + 28;<br>đỉnh: x + 69.<br>Bước 2: Ô trên cùng là 78: x + 69 = 78, nên x = 78 − 69 = 9.<br>Vậy x = 9.<br>Mẹo: hệ số của x (1) là số đường đi từ ô đó lên đỉnh, hàng đáy 5 ô có hệ số 1, 4, 6, 4, 1.</p>
+    <p><b>Đáp án: 25</b></p>
+    <p>Nhận dạng: tam giác vuông biết hai cạnh nhưng chưa biết cạnh nào là cạnh huyền.<br>Ý tưởng: thử cả hai trường hợp, cạnh thứ ba là cạnh huyền hoặc là cạnh góc vuông;<br>chỉ giữ trường hợp ra số nguyên.<br>Bước 1: Nếu cạnh thứ ba là cạnh huyền: bình phương của nó = 7 × 7 + 24 × 24 = 49 + 576 = 625.<br>Bước 2: Nếu cạnh thứ ba là cạnh góc vuông: bình phương của nó = 24 × 24 − 7 × 7 = 576 − 49 = 527, không là bình phương của số nguyên, loại.<br>Bước 3: Chỉ còn trường hợp cạnh thứ ba là cạnh huyền: 25 × 25 = 625, nên cạnh đó dài 25.<br>Vậy cạnh thứ ba dài 25 m.</p>
   </details>
 </li>
 <li class="q" id="cau-22">
   <div class="q-head"><span class="q-n">Câu 22</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem">Có bao nhiêu số nguyên x thoả mãn −7 &gt; (−9 − 4x)/3 &gt; −14?</p><p class="q-en" lang="en">How many integer values of x satisfy −7 &gt; (−9 − 4x)/3 &gt; −14?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem">Thuê một chiếc xe đạp có hai gói giá (x là số giờ, y là số tiền tính bằng nghìn đồng). Gói A: y = 20x + 110. Gói B: y = 30x. Thuê bao nhiêu giờ thì hai gói phải trả bằng nhau?</p><p class="q-en" lang="en">A bicycle can be hired on two plans (x = number of hours, y = cost in thousand dong). Plan A: y = 20x + 110. Plan B: y = 30x. For how many hours do the two plans cost the same?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 22</summary>
-    <p><b>Đáp án: 5</b></p>
-    <p>Nhận dạng: bất phương trình kép có mẫu số, hỏi số nghiệm nguyên.<br>Ý tưởng: làm cùng một phép ở cả ba vế để x đứng một mình (nhân, chia số âm thì đổi chiều), rồi đếm số nguyên.<br>Bước 1: Viết lại theo chiều tăng: −14 &lt; (−9 − 4x)/3 &lt; −7.<br>Bước 2: Nhân ba vế với 3 (số dương, giữ chiều): −42 &lt; −4x − 9 &lt; −21.<br>Bước 3: Cộng 9 ở ba vế: −33 &lt; −4x &lt; −12.<br>Bước 4: Chia ba vế cho −4 (số âm, đổi chiều mọi dấu): 33/4 &gt; x &gt; 3, tức là 3 &lt; x &lt; 33/4.<br>Bước 5: Cận không nguyên, x nguyên: x &gt; 3 nên x ≥ 4;<br>x &lt; 33/4 tức là 4x &lt; 33: 4 × 8 = 32 được, 4 × 9 = 36 quá lớn, nên x ≤ 8.<br>Bước 6: Đếm số nguyên x từ 4 đến 8: 8 − 4 + 1 = 5.<br>Vậy có 5 số.</p>
+    <p><b>Đáp án: 11</b></p>
+    <p>Nhận dạng: so sánh hai hàm số bậc nhất, tìm giao điểm.<br>Ý tưởng: hai gói bằng nhau khi hai biểu thức bằng nhau.<br>Bước 1 (hai gói bằng nhau): 20x + 110 = 30x.<br>Bước 2 (giải): 30x − 20x = 110, 10x = 110, x = 11.<br>Vậy thuê 11 giờ thì bằng nhau.</p>
   </details>
 </li>
 <li class="q" id="cau-23">
   <div class="q-head"><span class="q-n">Câu 23</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem">Gieo một con xúc xắc cân đối (các mặt 1 đến 6 chấm) 3 lần liên tiếp. Tính xác suất để tổng các số chấm chia hết cho 6. Viết xác suất đó thành phân số tối giản a/b. Tính a + b.</p><p class="q-en" lang="en">A fair die (faces 1 to 6) is rolled 3 times. Find the probability that the total is divisible by 6. Write this probability as a fraction a/b in lowest terms. Find a + b.</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem">Có bao nhiêu số nguyên x thoả mãn −7 &gt; (−9 − 4x)/3 &gt; −14?</p><p class="q-en" lang="en">How many integer values of x satisfy −7 &gt; (−9 − 4x)/3 &gt; −14?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 23</summary>
-    <p><b>Đáp án: 7</b></p>
-    <p>Nhận dạng: gieo xúc xắc nhiều lần, xác suất theo tổng các số chấm.<br>Ý tưởng: cho 2 lần đầu tự do, rồi đếm số mặt của lần cuối làm tổng đúng điều kiện.<br>Bước 1 (số kết quả có thể): 6 × 6 × 6 = 216.<br>Bước 2 (2 lần đầu): 6 × 6 = 36 cách;<br>với mỗi cách, tổng đã biết.<br>Bước 3 (lần cuối): 6 mặt 1, 2, …, 6 có đủ 6 số dư khác nhau khi chia cho 6, nên đúng 1 mặt làm tổng chia hết cho 6: 1 cách;<br>thoả: 36 × 1 = 36.<br>Bước 4 (xác suất): 36/216 = 1/6.<br>Bước 5 (tính a + b): xác suất là 1/6, a = 1, b = 6;<br>1 + 6 = 7.<br>Vậy a + b = 7.<br>Mẹo: kết quả không phụ thuộc số lần gieo.</p>
+    <p><b>Đáp án: 5</b></p>
+    <p>Nhận dạng: bất phương trình kép có mẫu số, hỏi số nghiệm nguyên.<br>Ý tưởng: làm cùng một phép ở cả ba vế để x đứng một mình (nhân, chia số âm thì đổi chiều), rồi đếm số nguyên.<br>Bước 1: Viết lại theo chiều tăng: −14 &lt; (−9 − 4x)/3 &lt; −7.<br>Bước 2: Nhân ba vế với 3 (số dương, giữ chiều): −42 &lt; −4x − 9 &lt; −21.<br>Bước 3: Cộng 9 ở ba vế: −33 &lt; −4x &lt; −12.<br>Bước 4: Chia ba vế cho −4 (số âm, đổi chiều mọi dấu): 33/4 &gt; x &gt; 3, tức là 3 &lt; x &lt; 33/4.<br>Bước 5: Cận không nguyên, x nguyên: x &gt; 3 nên x ≥ 4;<br>x &lt; 33/4 tức là 4x &lt; 33: 4 × 8 = 32 được, 4 × 9 = 36 quá lớn, nên x ≤ 8.<br>Bước 6: Đếm số nguyên x từ 4 đến 8: 8 − 4 + 1 = 5.<br>Vậy có 5 số.</p>
   </details>
 </li>
 <li class="q" id="cau-24">
   <div class="q-head"><span class="q-n">Câu 24</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem">Mảnh đất hình thang vuông có hai cạnh đứng dài 11 m (trái) và 16 m (phải), cạnh đáy dài 14 m. Một điểm trên đáy chia đáy thành 6 m (bên trái) và 8 m (bên phải); nối điểm đó với đỉnh hai cạnh đứng được tam giác tô. Tính diện tích tam giác tô.</p><p class="q-en" lang="en">A right trapezoid plot has vertical sides 11 m (left) and 16 m (right) and a 14 m base. A point splits the base into 6 m (left) and 8 m (right); joining it to the tops of the vertical sides gives the shaded triangle. Find its area.</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 24"><svg width="300" height="154" viewBox="0 0 300 154" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="101.9,126 198.1,126 198.1,16 101.9,50.4" stroke="#2563eb" stroke-width="2.2" fill="none"/><polygon points="101.9,50.4 198.1,16 143.1,126" stroke="#2563eb" stroke-width="1.6" fill="#2563eb" fill-opacity="0.25"/><polyline points="110.9,126 110.9,117 101.9,117" stroke="#9ca3af" stroke-width="1.4" fill="none"/><polyline points="198.1,117 189.1,117 189.1,126" stroke="#9ca3af" stroke-width="1.4" fill="none"/><text x="95.9" y="92.2" font-size="11" text-anchor="end" stroke="none" fill="#2563eb" font-weight="bold">11 m</text><text x="204.1" y="75" font-size="11" text-anchor="start" stroke="none" fill="#2563eb" font-weight="bold">16 m</text><text x="122.5" y="144" font-size="11" text-anchor="middle" stroke="none" fill="#2563eb" font-weight="bold">6 m</text><text x="170.6" y="144" font-size="11" text-anchor="middle" stroke="none" fill="#2563eb" font-weight="bold">8 m</text></svg></div><p class="q-fill">Điền đáp số: ……</p>
-  <details><summary>Đáp án và lời giải câu 24</summary>
-    <p><b>Đáp án: 92</b></p>
-    <p>Nhận dạng: tam giác có ba đỉnh nằm trên một hình thang vuông, không biết ngay đáy và chiều cao.<br>Ý tưởng: lấy diện tích hình thang trừ hai tam giác vuông ở hai bên.<br>Bước 1: Hình thang vuông có hai đáy 11 và 16, chiều cao 6 + 8 = 14: diện tích (11 + 16) × 14 : 2 = 189 (m²).<br>Bước 2: Tam giác vuông bên trái: 11 × 6 : 2 = 33;<br>bên phải: 16 × 8 : 2 = 64 (m²).<br>Bước 3: Tam giác tô = 189 − 33 − 64 = 92 (m²).<br>Vậy diện tích tam giác tô là 92 m².</p>
-  </details>
-</li>
-<li class="q" id="cau-25">
-  <div class="q-head"><span class="q-n">Câu 25</span><span class="q-pts">4 điểm</span></div>
   <p class="q-stem">Nghĩ một số, trừ 9, trừ 15, nhân với 5, rồi bình phương kết quả, được 900. Có hai số thoả đề. Số lớn hơn trong hai số có thể nghĩ là số nào?</p><p class="q-en" lang="en">Think of a number, subtract 9, subtract 15, multiply by 5, then square the result to get 900. There are two such numbers. Which is the larger of the two possible numbers?</p><p class="q-fill">Điền đáp số: ……</p>
-  <details><summary>Đáp án và lời giải câu 25</summary>
+  <details><summary>Đáp án và lời giải câu 24</summary>
     <p><b>Đáp án: 30</b></p>
     <p>Nhận dạng: chuỗi phép tính kết thúc bằng bình phương, hỏi số ban đầu (có hai số).<br>Ý tưởng: đi ngược từ kết quả, mỗi phép tính đổi thành phép ngược (cộng ↔ trừ, nhân ↔ chia), và bình phương cho hai giá trị đối nhau.<br>Bước 1: Trước khi bình phương là số t có t² = 900, nên t = 30 hoặc t = −30.<br>Bước 2: Nhánh t = 30, đi ngược: 30 : 5 = 6, 6 + 15 = 21, 21 + 9 = 30.<br>Số nghĩ là 30.<br>Bước 3: Nhánh t = −30, đi ngược: −30 : 5 = −6, −6 + 15 = 9, 9 + 9 = 18.<br>Số nghĩ là 18.<br>Bước 4: Hai số là 30 và 18.<br>Vậy số lớn hơn là 30.</p>
   </details>
 </li>
+<li class="q" id="cau-25">
+  <div class="q-head"><span class="q-n">Câu 25</span><span class="q-pts">4 điểm</span></div>
+  <p class="q-stem">Mảnh đất hình thang vuông có hai cạnh đứng dài 11 m (trái) và 16 m (phải), cạnh đáy dài 14 m. Một điểm trên đáy chia đáy thành 6 m (bên trái) và 8 m (bên phải); nối điểm đó với đỉnh hai cạnh đứng được tam giác tô. Tính diện tích tam giác tô.</p><p class="q-en" lang="en">A right trapezoid plot has vertical sides 11 m (left) and 16 m (right) and a 14 m base. A point splits the base into 6 m (left) and 8 m (right); joining it to the tops of the vertical sides gives the shaded triangle. Find its area.</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 25"><svg width="300" height="154" viewBox="0 0 300 154" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="101.9,126 198.1,126 198.1,16 101.9,50.4" stroke="#2563eb" stroke-width="2.2" fill="none"/><polygon points="101.9,50.4 198.1,16 143.1,126" stroke="#2563eb" stroke-width="1.6" fill="#2563eb" fill-opacity="0.25"/><polyline points="110.9,126 110.9,117 101.9,117" stroke="#9ca3af" stroke-width="1.4" fill="none"/><polyline points="198.1,117 189.1,117 189.1,126" stroke="#9ca3af" stroke-width="1.4" fill="none"/><text x="95.9" y="92.2" font-size="11" text-anchor="end" stroke="none" fill="#2563eb" font-weight="bold">11 m</text><text x="204.1" y="75" font-size="11" text-anchor="start" stroke="none" fill="#2563eb" font-weight="bold">16 m</text><text x="122.5" y="144" font-size="11" text-anchor="middle" stroke="none" fill="#2563eb" font-weight="bold">6 m</text><text x="170.6" y="144" font-size="11" text-anchor="middle" stroke="none" fill="#2563eb" font-weight="bold">8 m</text></svg></div><p class="q-fill">Điền đáp số: ……</p>
+  <details><summary>Đáp án và lời giải câu 25</summary>
+    <p><b>Đáp án: 92</b></p>
+    <p>Nhận dạng: tam giác có ba đỉnh nằm trên một hình thang vuông, không biết ngay đáy và chiều cao.<br>Ý tưởng: lấy diện tích hình thang trừ hai tam giác vuông ở hai bên.<br>Bước 1: Hình thang vuông có hai đáy 11 và 16, chiều cao 6 + 8 = 14: diện tích (11 + 16) × 14 : 2 = 189 (m²).<br>Bước 2: Tam giác vuông bên trái: 11 × 6 : 2 = 33;<br>bên phải: 16 × 8 : 2 = 64 (m²).<br>Bước 3: Tam giác tô = 189 − 33 − 64 = 92 (m²).<br>Vậy diện tích tam giác tô là 92 m².</p>
+  </details>
+</li>
 </ol>
 <h2 id="dap-an">Đáp án đề thi SASMO lớp 8</h2>
-<div class="table-wrap"><table class="answer-key"><thead><tr><th scope="col">Câu</th><th scope="col">Đáp án</th></tr></thead><tbody><tr><td><a href="#cau-1">Câu 1</a></td><td>C. 1051</td></tr><tr><td><a href="#cau-2">Câu 2</a></td><td>B. 11</td></tr><tr><td><a href="#cau-3">Câu 3</a></td><td>D. 8</td></tr><tr><td><a href="#cau-4">Câu 4</a></td><td>D. 9240</td></tr><tr><td><a href="#cau-5">Câu 5</a></td><td>B. 148</td></tr><tr><td><a href="#cau-6">Câu 6</a></td><td>A. 71</td></tr><tr><td><a href="#cau-7">Câu 7</a></td><td>C. 7</td></tr><tr><td><a href="#cau-8">Câu 8</a></td><td>A. 41</td></tr><tr><td><a href="#cau-9">Câu 9</a></td><td>A. 16</td></tr><tr><td><a href="#cau-10">Câu 10</a></td><td>B. 11</td></tr><tr><td><a href="#cau-11">Câu 11</a></td><td>B. 180</td></tr><tr><td><a href="#cau-12">Câu 12</a></td><td>C. 2</td></tr><tr><td><a href="#cau-13">Câu 13</a></td><td>C. 160</td></tr><tr><td><a href="#cau-14">Câu 14</a></td><td>E. 36</td></tr><tr><td><a href="#cau-15">Câu 15</a></td><td>A. 25</td></tr><tr><td><a href="#cau-16">Câu 16</a></td><td>17130</td></tr><tr><td><a href="#cau-17">Câu 17</a></td><td>6720</td></tr><tr><td><a href="#cau-18">Câu 18</a></td><td>63</td></tr><tr><td><a href="#cau-19">Câu 19</a></td><td>13</td></tr><tr><td><a href="#cau-20">Câu 20</a></td><td>1</td></tr><tr><td><a href="#cau-21">Câu 21</a></td><td>9</td></tr><tr><td><a href="#cau-22">Câu 22</a></td><td>5</td></tr><tr><td><a href="#cau-23">Câu 23</a></td><td>7</td></tr><tr><td><a href="#cau-24">Câu 24</a></td><td>92</td></tr><tr><td><a href="#cau-25">Câu 25</a></td><td>30</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="answer-key"><thead><tr><th scope="col">Câu</th><th scope="col">Đáp án</th></tr></thead><tbody><tr><td><a href="#cau-1">Câu 1</a></td><td>C. 9</td></tr><tr><td><a href="#cau-2">Câu 2</a></td><td>B. 17130</td></tr><tr><td><a href="#cau-3">Câu 3</a></td><td>D. 11</td></tr><tr><td><a href="#cau-4">Câu 4</a></td><td>B. 36</td></tr><tr><td><a href="#cau-5">Câu 5</a></td><td>A. 41</td></tr><tr><td><a href="#cau-6">Câu 6</a></td><td>E. 7</td></tr><tr><td><a href="#cau-7">Câu 7</a></td><td>E. 8</td></tr><tr><td><a href="#cau-8">Câu 8</a></td><td>B. 1</td></tr><tr><td><a href="#cau-9">Câu 9</a></td><td>D. 13</td></tr><tr><td><a href="#cau-10">Câu 10</a></td><td>C. 2</td></tr><tr><td><a href="#cau-11">Câu 11</a></td><td>D. 180</td></tr><tr><td><a href="#cau-12">Câu 12</a></td><td>A. 148</td></tr><tr><td><a href="#cau-13">Câu 13</a></td><td>C. 1051</td></tr><tr><td><a href="#cau-14">Câu 14</a></td><td>C. 63</td></tr><tr><td><a href="#cau-15">Câu 15</a></td><td>C. 6720</td></tr><tr><td><a href="#cau-16">Câu 16</a></td><td>7</td></tr><tr><td><a href="#cau-17">Câu 17</a></td><td>71</td></tr><tr><td><a href="#cau-18">Câu 18</a></td><td>9240</td></tr><tr><td><a href="#cau-19">Câu 19</a></td><td>16</td></tr><tr><td><a href="#cau-20">Câu 20</a></td><td>160</td></tr><tr><td><a href="#cau-21">Câu 21</a></td><td>25</td></tr><tr><td><a href="#cau-22">Câu 22</a></td><td>11</td></tr><tr><td><a href="#cau-23">Câu 23</a></td><td>5</td></tr><tr><td><a href="#cau-24">Câu 24</a></td><td>30</td></tr><tr><td><a href="#cau-25">Câu 25</a></td><td>92</td></tr></tbody></table></div>
 <h2>Đề thi khác</h2>
 <p><b>Cùng cuộc thi SASMO, lớp khác:</b> <a href="/de-thi-sasmo/lop-2/">Lớp 2</a> · <a href="/de-thi-sasmo/lop-3/">Lớp 3</a> · <a href="/de-thi-sasmo/lop-4/">Lớp 4</a> · <a href="/de-thi-sasmo/lop-5/">Lớp 5</a> · <a href="/de-thi-sasmo/lop-6/">Lớp 6</a> · <a href="/de-thi-sasmo/lop-7/">Lớp 7</a> · <a href="/de-thi-sasmo/lop-9/">Lớp 9</a></p>
 
@@ -707,7 +707,7 @@
       <article class="learn-card">
         <a href="/toan-tu-duy/">
           <h3>Toán tư duy là gì?</h3>
-          <p>1132 dạng toán từ mầm non đến lớp 9 và cách cho con học hiệu quả.</p>
+          <p>1180 dạng toán từ mầm non đến lớp 9 và cách cho con học hiệu quả.</p>
         </a>
       </article>
       <article class="learn-card">
