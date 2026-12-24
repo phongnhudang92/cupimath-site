@@ -79,7 +79,7 @@
    "headline": "Đề thi PIMSO lớp 9: 10 câu mẫu có đáp án (30 câu, 90 phút)",
    "description": "Đề thi PIMSO lớp 9 (vòng quốc gia (Toán)): 10 câu mẫu có đáp án và lời giải. Đề đủ 30 câu, 90 phút, theo cấu trúc đã công bố; làm thử trong app.",
    "inLanguage": "vi",
-   "dateModified": "2026-12-24",
+   "dateModified": "2026-12-25",
    "datePublished": "2026-10-02",
    "mainEntityOfPage": "https://cupimath.com/de-thi-pimso/lop-9/",
    "image": "https://cupimath.com/img/og-thcs.png?v=5",
@@ -141,6 +141,16 @@
     {
      "@type": "Question",
      "name": "Câu 1",
+     "text": "Dung has more than (nhiều hơn) 400 and fewer than (ít hơn) 700 students, an odd number (số lẻ). Putting 17 students in each of the rows (hàng) leaves 2 students over. What is the largest (lớn nhất) possible number of students?",
+     "eduQuestionType": "Flashcard",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Đáp án: 699. Nhận dạng: số đồ chia cho 17 dư 2, là số lẻ trong một khoảng. Ý tưởng: gọi N là số cần tìm, viết N = 17 × t + 2, tìm t ở đầu khoảng nếu hỏi ít nhất, ở cuối khoảng nếu hỏi nhiều nhất, rồi chỉnh tính chẵn lẻ. Bước 1: Mỗi hàng 17 học sinh, thừa 2, nên N = 17 × t + 2 (t là số hàng). Bước 2: 400 < N < 700, tức là 401 ≤ N ≤ 699. 17 × t + 2 ≤ 699 nên 17 × t ≤ 697; 697 : 17 = 41, t lớn nhất là 41: N = 17 × 41 + 2 = 699. Bước 3: 699 là số lẻ, đúng yêu cầu. Vậy Dũng có nhiều nhất 699 học sinh."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Câu 2",
      "text": "How many positive (dương) divisors (số chia) does 4320 have?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
@@ -150,57 +160,37 @@
     },
     {
      "@type": "Question",
-     "name": "Câu 2",
-     "text": "Two positive integers (số nguyên dương) have GCD (ước chung lớn nhất) 8 and LCM (bội chung nhỏ nhất) 240. How many such pairs (unordered)?",
-     "eduQuestionType": "Flashcard",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Đáp án: 4. Nhận dạng: biết ƯCLN và BCNN của hai số. Ý tưởng: viết hai số là ƯCLN nhân với hai số nguyên tố cùng nhau. Bước 1: Gọi hai số là 8 × m và 8 × n (m ≤ n, m và n nguyên tố cùng nhau). BCNN của chúng là 8 × m × n = 240, nên m × n = 240 : 8 = 30. Bước 2: Các cặp (m, n) nguyên tố cùng nhau có tích 30: (1, 30), (2, 15), (3, 10), (5, 6). Vậy có 4 cặp: (8, 240), (16, 120), (24, 80), (40, 48)."
-     }
-    },
-    {
-     "@type": "Question",
      "name": "Câu 3",
-     "text": "How many pairs (cặp) of positive (dương) integers (x, y) with x ≤ y satisfy (thoả mãn) 1/x + 1/y = 1/250?",
+     "text": "Two positive integers (số nguyên dương) have GCD (ước chung lớn nhất) 10 and LCM (bội chung nhỏ nhất) 120. What is the smallest (nhỏ nhất) possible sum (tổng)?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 11. Nhận dạng: đếm nghiệm nguyên dương của phương trình 1/x + 1/y = 1/n. Ý tưởng: đếm tất cả cặp bằng số ước của n² rồi dùng tính đối xứng giữa x và y. Bước 1: Quy đồng: n(x + y) = xy với n = 250, tức (x − 250)(y − 250) = 250² = 62500. Bước 2: Vì 1/x < 1/n nên x > n; mỗi ước dương a của n² cho đúng một nghiệm x = n + a, y = n + n² : a. Bước 3: 250² = 2² × 5⁶ có (2 + 1) × (6 + 1) = 21 ước. Bước 4: Cặp x = y = 500 đếm một lần, còn lại đôi một đối xứng: (21 + 1) : 2 = 11. Vậy có 11 cặp."
+      "text": "Đáp án: 70. Nhận dạng: biết ƯCLN và BCNN của hai số. Ý tưởng: viết hai số là ƯCLN nhân với hai số nguyên tố cùng nhau. Bước 1: Gọi hai số là 10 × m và 10 × n (m ≤ n, m và n nguyên tố cùng nhau). BCNN của chúng là 10 × m × n = 120, nên m × n = 120 : 10 = 12. Bước 2: Các cặp (m, n) nguyên tố cùng nhau có tích 12: (1, 12), (3, 4). Bước 3: Tổng hai số: 10 × (1 + 12) = 130, 10 × (3 + 4) = 70. Vậy tổng nhỏ nhất là 70 (hai số 30 và 40)."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 4",
-     "text": "Given x, y are positive integers (số nguyên dương) with 3x + 8y = 862, find the greatest (lớn nhất) value (giá trị) of x − y.",
+     "text": "Train T1, train T2, train T3, train T4 depart on the same day at different hours (giờ): 6, 9, 10, 13. Each train stops at one track: track B, track E, track C or track D, no two the same. Clues: (1) Train T1 stops at track B. (2) The train that stops at track B departs exactly (đúng) 4 hours before the train that stops at track E. (3) Train T1 and train T2 depart 7 hours apart. At what hour does the train that stops at track E depart?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 280. Nhận dạng: phương trình bậc nhất hai ẩn nghiệm nguyên, tìm cực trị của một biểu thức bậc nhất. Ý tưởng: rút y theo x, điều kiện y nguyên cho x cách đều nhau; biểu thức cần tìm tăng (hoặc giảm) theo x nên đạt cực trị ở x lớn nhất hoặc nhỏ nhất. Bước 1: y = (862 − 3x)/8; y nguyên khi 862 − 3x chia hết cho 8, tức là x chia 8 dư 2 (thử x = 2: 862 − 6 = 856 = 8 × 107). Bước 2: y ≥ 1 nên 3x ≤ 854, x ≤ 854/3; x ≥ 1; x = 2, 10, 18, …, 282. Bước 3: x − y = (8x − (862 − 3x))/8 = (11x − 862)/8, tăng khi x tăng, nên giá trị lớn nhất đạt khi x lớn nhất: x = 282, y = 2. Bước 4: x − y = 282 − 2 = 280. Vậy giá trị lớn nhất là 280."
+      "text": "Đáp án: 10. Nhận dạng: ghép các người, vật, con số một với một dựa vào các manh mối. Ý tưởng: ghi manh mối chắc chắn vào bảng, rồi liệt kê các cặp số hợp với manh mối so sánh và loại dần. Bước 1: Manh mối 2: chuyến tàu đỗ ở đường B khởi hành trước chuyến tàu đỗ ở đường E đúng 4 giờ, nên (chuyến tàu đỗ ở đường E, chuyến tàu đỗ ở đường B) là (10, 6) hoặc (13, 9). Bước 2: Manh mối 3: tàu T1 và tàu T2 khởi hành cách nhau 7 giờ, nên (tàu T1, tàu T2) là (6, 13) hoặc (13, 6). Bước 3: Manh mối 1: tàu T1 đỗ ở đường B (cùng một chuyến tàu), mà chuyến tàu đỗ ở đường B không khởi hành lúc 13 giờ (bước 1) và tàu T1 không khởi hành lúc 9 giờ (bước 2), nên tàu T1 khởi hành lúc 6 giờ. Bước 4: Dùng lại manh mối 2: (chuyến tàu đỗ ở đường E, chuyến tàu đỗ ở đường B) là (10, 6) hoặc (13, 9). Chuyến tàu đỗ ở đường B không khởi hành lúc 9 giờ (bước 3), nên chỉ còn (10, 6). Vậy chuyến tàu đỗ ở đường E khởi hành lúc 10 giờ."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 5",
-     "text": "Bao, Lan, Nam, Dung go shopping and pay different amounts (thousand dong): 170, 270, 320, 370. Each person buys one item: a jacket, shoes, a backpack or a hat, no two the same. Clues: (1) Bao buys shoes. (2) Lan pays exactly (đúng) 50 thousand dong less than (ít hơn) Dung. (3) Nam pays 170 thousand dong. (4) The amounts paid by Lan and the person who buys shoes differ by 100 thousand dong. How many thousand dong does the person who buys shoes pay?",
+     "text": "Consider the equality √(a² − 16a + 64) = a − 8. It holds for every a ≥ m. What is the smallest (nhỏ nhất) such m?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 370. Nhận dạng: ghép các người, vật, con số một với một dựa vào các manh mối. Ý tưởng: ghi manh mối chắc chắn vào bảng, rồi liệt kê các cặp số hợp với manh mối so sánh và loại dần. Bước 1: Ghi manh mối 3: Nam trả 170 nghìn đồng. Bước 2: Manh mối 1: Bảo mua giày (cùng một người), mà Bảo không trả 170 nghìn đồng (Nam trả 170 nghìn đồng), nên Bảo trả 270, 320 hoặc 370 nghìn đồng. Bước 3: Manh mối 2: Lan trả ít hơn Dũng đúng 50 nghìn đồng, nên (Dũng, Lan) là (320, 270) hoặc (370, 320). Bước 4: Manh mối 4: Lan và người mua giày trả chênh nhau 100 nghìn đồng, nên (Lan, người mua giày) là (170, 270), (270, 170), (270, 370) hoặc (370, 270). Lan không trả 170 nghìn đồng (Nam trả 170 nghìn đồng), không trả 370 nghìn đồng (bước 3) và người mua giày không trả 170 nghìn đồng (bước 2), nên chỉ còn (270, 370). Vậy người mua giày trả 370 nghìn đồng."
+      "text": "Đáp án: 8. Nhận dạng: tìm khoảng giá trị để một đẳng thức có căn hoặc trị tuyệt đối đúng. Ý tưởng: đưa về |u| = u hoặc |u| = −u rồi xét dấu của u. Bước 1: a² − 16a + 64 = (a − 8)² nên vế trái là |a − 8|. Bước 2: |u| = u khi u ≥ 0, ở đây u = a − 8, tức a ≥ 8. Vậy số m nhỏ nhất là 8. Mẹo: √(u²) bằng |u| chứ không phải u."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 6",
-     "text": "Trang notes that √(a² − 22a + 121) = a − 11 is not always true. It holds for every a ≥ m. What is the smallest (nhỏ nhất) such m?",
-     "eduQuestionType": "Flashcard",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Đáp án: 11. Nhận dạng: tìm khoảng giá trị để một đẳng thức có căn hoặc trị tuyệt đối đúng. Ý tưởng: đưa về |u| = u hoặc |u| = −u rồi xét dấu của u. Bước 1: a² − 22a + 121 = (a − 11)² nên vế trái là |a − 11|. Bước 2: |u| = u khi u ≥ 0, ở đây u = a − 11, tức a ≥ 11. Vậy số m nhỏ nhất là 11. Mẹo: √(u²) bằng |u| chứ không phải u."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Câu 7",
      "text": "How many integer (số nguyên) values (giá trị) of x satisfy (thoả mãn) −49 ≤ −9x − 4 ≤ −34?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
@@ -210,32 +200,42 @@
     },
     {
      "@type": "Question",
-     "name": "Câu 8",
-     "text": "Here is a sequence (dãy số): 3, 10, 21, 36, 55, 78, … Find the 25th term (số hạng).",
+     "name": "Câu 7",
+     "text": "Here is a sequence (dãy số): 3, 10, 21, 36, 55, 78, … Find the 50th term (số hạng).",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 1275. Nhận dạng: dãy số mà mỗi số tách được thành tích của số thứ tự với một số đều đặn. Ý tưởng: phân tích từng số thành hai thừa số, nhận ra một thừa số là số thứ tự n, thừa số kia tăng đều, viết số thứ n = n × (thừa số kia). Bước 1: Tách các số thành hai thừa số: 2 × 5, 3 × 7, 4 × 9, 5 × 11, … Thừa số thứ nhất là số thứ tự n; thừa số thứ hai 5, 7, 9, 11 tăng đều 2, nên bằng 2 × n + 1 (n = 1: 3 đúng là số thứ nhất). Bước 2: Số thứ 25: 25 × (2 × 25 + 1) = 25 × 51 = 1275. Vậy đáp án là 1275. Mẹo: hiệu hai số liền nhau tăng đều thì số hạng có dạng bậc hai theo n, thử tách thành tích."
+      "text": "Đáp án: 5050. Nhận dạng: dãy số mà mỗi số tách được thành tích của số thứ tự với một số đều đặn. Ý tưởng: phân tích từng số thành hai thừa số, nhận ra một thừa số là số thứ tự n, thừa số kia tăng đều, viết số thứ n = n × (thừa số kia). Bước 1: Tách các số thành hai thừa số: 2 × 5, 3 × 7, 4 × 9, 5 × 11, … Thừa số thứ nhất là số thứ tự n; thừa số thứ hai 5, 7, 9, 11 tăng đều 2, nên bằng 2 × n + 1 (n = 1: 3 đúng là số thứ nhất). Bước 2: Số thứ 50: 50 × (2 × 50 + 1) = 50 × 101 = 5050. Vậy đáp án là 5050. Mẹo: hiệu hai số liền nhau tăng đều thì số hạng có dạng bậc hai theo n, thử tách thành tích."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Câu 8",
+     "text": "From M outside circle (hình tròn) O, tangents (tiếp tuyến) MA, MB are drawn (A, B the points of tangency), MA = 13 cm. The tangent at a point (điểm) C on the minor arc (cung) AB meets MA, MB at P and Q. Find the perimeter (chu vi) of triangle (hình tam giác) MPQ.",
+     "eduQuestionType": "Flashcard",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Đáp án: 26. Nhận dạng: nhiều tiếp tuyến kẻ từ cùng một điểm. Ý tưởng: hai tiếp tuyến kẻ từ một điểm tới đường tròn thì bằng nhau: PA = PC, QB = QC, MA = MB. Bước 1: PQ = PC + CQ = PA + QB. Bước 2: Chu vi = MP + PQ + QM = (MP + PA) + (QB + QM) = MA + MB. Bước 3: = 13 + 13 = 26 (cm). Vậy chu vi tam giác MPQ là 26 cm."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 9",
-     "text": "A convex (lồi) polygon (đa giác) has 20 sides (cạnh). How many diagonals (đường chéo) does it have?",
+     "text": "Square (hình vuông) ABCD has side 14 cm. At each vertex (đỉnh) an arc (cung) centred there with radius (bán kính) 7 cm is drawn inside the square. Find the area (diện tích) of the part of the square outside the four arcs (use π = 3.14).",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 170. Nhận dạng: đếm số đường chéo của đa giác lồi. Ý tưởng: đếm đường chéo đi ra từ mỗi đỉnh rồi chia 2, vì mỗi đường chéo có hai đầu. Bước 1: Từ một đỉnh nối được 20 − 3 = 17 đường chéo (bỏ chính nó và hai đỉnh kề). Bước 2: 20 đỉnh cho 20 × 17 = 340 lần đếm; mỗi đường chéo được đếm hai lần. Bước 3: Số đường chéo: 340 : 2 = 170. Vậy có 170 đường chéo."
+      "text": "Đáp án: 42,14. Nhận dạng: bốn phần tư hình tròn bằng nhau ở bốn góc. Ý tưởng: bốn phần tư hình tròn ghép lại thành một hình tròn bán kính bằng nửa cạnh. Bước 1: Bốn phần tư = một hình tròn: 3,14 × 7 × 7 = 153,86. Bước 2: Phần còn lại = 196 − 153,86 = 42,14. Vậy diện tích phần còn lại là 42,14 cm²."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 10",
-     "text": "Acute angle (góc nhọn) θ has sin θ = 3/4. Find 48 × cos²θ.",
+     "text": "In how many ways (cách) can 5 friends sit around a round dining table? Two arrangements (cách sắp xếp) that differ only by a rotation count as the same.",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 21. Nhận dạng: biết một tỉ số lượng giác của góc nhọn θ, tính biểu thức chứa tỉ số khác. Ý tưởng: dùng sin²θ + cos²θ = 1 (với góc nhọn, sin và cos đều dương). Bước 1: cos²θ = 1 − sin²θ = 1 − 9/16 = 7/16. Bước 2: 48 × 7/16 = 3 × 7 = 21. Vậy 48 × cos²θ = 21."
+      "text": "Đáp án: 24. Nhận dạng: đếm số cách xếp người quanh một vòng tròn. Ý tưởng: cố định một người làm mốc rồi xếp những người còn lại như một hàng. Bước 1: Cố định một người vào một ghế để bỏ các cách chỉ khác nhau do xoay; còn lại 5 − 1 = 4 người. Bước 2: Xếp 4 người vào 4 ghế: 4! = 4 × 3 × 2 × 1 = 24 cách. Vậy có 24 cách. Mẹo: xếp thành hàng có n! cách, quanh vòng tròn chỉ có (n − 1)! cách."
      }
     }
    ]
@@ -297,7 +297,7 @@
     <span class="kicker">Đề thi PIMSO</span>
     <h1>Đề thi PIMSO lớp 9 (Vòng quốc gia (Toán)): 10 câu mẫu có đáp án và lời giải</h1>
     <p>Đề thi PIMSO lớp 9 (vòng quốc gia (Toán)): 10 câu mẫu có đáp án và lời giải. Đề đủ 30 câu, 90 phút, theo cấu trúc đã công bố; làm thử trong app.</p>
-    <div class="page-meta"><span>Cập nhật: 24/12/2026</span><span>Biên soạn: đội ngũ Cú Pi Math</span></div>
+    <div class="page-meta"><span>Cập nhật: 25/12/2026</span><span>Biên soạn: đội ngũ Cú Pi Math</span></div>
   </div>
 </section>
 
@@ -308,7 +308,7 @@
 
 
 <h2>Đề PIMSO lớp 9 có gì đáng chú ý?</h2>
-<p>Đề gồm 30 câu làm trong 90 phút, trung bình khoảng 3 phút cho mỗi câu. Đề trải trên 30 dạng bài khác nhau, không dạng nào lặp lại; mảng chiếm nhiều câu nhất là lý thuyết số (33%).</p>
+<p>Đề gồm 30 câu làm trong 90 phút, trung bình khoảng 3 phút cho mỗi câu. Đề trải trên 30 dạng bài khác nhau, không dạng nào lặp lại; mảng chiếm nhiều câu nhất là lý thuyết số (37%).</p>
 <p>Mốc giải trong đề thi thử Cú Pi Math: Huy chương Vàng từ 130 điểm; Huy chương Bạc từ 115 điểm; Huy chương Đồng từ 100 điểm (đề tối đa 150 điểm).</p>
 <p>Ghi chú về đề: Không trừ điểm. Mốc giải 130/115/100 trên 150. Chỉ nộp đáp số cuối (điền đáp án) theo đề mẫu vòng quốc gia. Mốc giải theo nguồn Malaysia; thông báo Việt Nam 2026–27 ghi khác.</p>
 <p>So với <a href="/de-thi-pimso/lop-8/">đề lớp 8</a> có 30 câu, 90 phút: đề lớp 9 cùng số câu và cùng thời gian.</p>
@@ -328,82 +328,82 @@
 <ol class="questions" start="1">
 <li class="q" id="cau-1">
   <div class="q-head"><span class="q-n">Câu 1</span><span class="q-pts">5 điểm</span></div>
-  <p class="q-stem" lang="en">How many positive (dương) divisors (số chia) does 4320 have?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Dung has more than (nhiều hơn) 400 and fewer than (ít hơn) 700 students, an odd number (số lẻ). Putting 17 students in each of the rows (hàng) leaves 2 students over. What is the largest (lớn nhất) possible number of students?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 1</summary>
-    <p><b>Đáp án: 48</b></p>
-    <p>Nhận dạng: đếm số ước của một số lớn.<br>Ý tưởng: phân tích ra thừa số nguyên tố, mỗi ước là một cách chọn số mũ cho từng thừa số.<br>Bước 1: Chia liên tiếp cho số nguyên tố nhỏ nhất: 4320 : 2 = 2160, : 2 = 1080, : 2 = 540, : 2 = 270, : 2 = 135, : 3 = 45, : 3 = 15, : 3 = 5, : 5 = 1.<br>Vậy 4320 = 2⁵ × 3³ × 5.<br>Bước 2: Mỗi ước là tích các thừa số đó với số mũ không lớn hơn;<br>số mũ của 2 chọn từ 0 đến 5: 6 cách;<br>số mũ của 3 chọn từ 0 đến 3: 4 cách;<br>số mũ của 5 chọn từ 0 đến 1: 2 cách.<br>Bước 3: Số ước = (5 + 1) × (3 + 1) × (1 + 1) = 6 × 4 × 2 = 48.<br>Vậy 4320 có 48 ước.<br>Mẹo: số ước bằng tích các (số mũ + 1), lỗi hay sai là cộng các số mũ thay vì nhân.</p>
+    <p><b>Đáp án: 699</b></p>
+    <p>Nhận dạng: số đồ chia cho 17 dư 2, là số lẻ trong một khoảng.<br>Ý tưởng: gọi N là số cần tìm, viết N = 17 × t + 2, tìm t ở đầu khoảng nếu hỏi ít nhất, ở cuối khoảng nếu hỏi nhiều nhất, rồi chỉnh tính chẵn lẻ.<br>Bước 1: Mỗi hàng 17 học sinh, thừa 2, nên N = 17 × t + 2 (t là số hàng).<br>Bước 2: 400 &lt; N &lt; 700, tức là 401 ≤ N ≤ 699.<br>17 × t + 2 ≤ 699 nên 17 × t ≤ 697;<br>697 : 17 = 41, t lớn nhất là 41: N = 17 × 41 + 2 = 699.<br>Bước 3: 699 là số lẻ, đúng yêu cầu.<br>Vậy Dũng có nhiều nhất 699 học sinh.</p>
   </details>
 </li>
 <li class="q" id="cau-2">
   <div class="q-head"><span class="q-n">Câu 2</span><span class="q-pts">5 điểm</span></div>
-  <p class="q-stem" lang="en">Two positive integers (số nguyên dương) have GCD (ước chung lớn nhất) 8 and LCM (bội chung nhỏ nhất) 240. How many such pairs (unordered)?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">How many positive (dương) divisors (số chia) does 4320 have?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 2</summary>
-    <p><b>Đáp án: 4</b></p>
-    <p>Nhận dạng: biết ƯCLN và BCNN của hai số.<br>Ý tưởng: viết hai số là ƯCLN nhân với hai số nguyên tố cùng nhau.<br>Bước 1: Gọi hai số là 8 × m và 8 × n (m ≤ n, m và n nguyên tố cùng nhau).<br>BCNN của chúng là 8 × m × n = 240, nên m × n = 240 : 8 = 30.<br>Bước 2: Các cặp (m, n) nguyên tố cùng nhau có tích 30: (1, 30), (2, 15), (3, 10), (5, 6).<br>Vậy có 4 cặp: (8, 240), (16, 120), (24, 80), (40, 48).</p>
+    <p><b>Đáp án: 48</b></p>
+    <p>Nhận dạng: đếm số ước của một số lớn.<br>Ý tưởng: phân tích ra thừa số nguyên tố, mỗi ước là một cách chọn số mũ cho từng thừa số.<br>Bước 1: Chia liên tiếp cho số nguyên tố nhỏ nhất: 4320 : 2 = 2160, : 2 = 1080, : 2 = 540, : 2 = 270, : 2 = 135, : 3 = 45, : 3 = 15, : 3 = 5, : 5 = 1.<br>Vậy 4320 = 2⁵ × 3³ × 5.<br>Bước 2: Mỗi ước là tích các thừa số đó với số mũ không lớn hơn;<br>số mũ của 2 chọn từ 0 đến 5: 6 cách;<br>số mũ của 3 chọn từ 0 đến 3: 4 cách;<br>số mũ của 5 chọn từ 0 đến 1: 2 cách.<br>Bước 3: Số ước = (5 + 1) × (3 + 1) × (1 + 1) = 6 × 4 × 2 = 48.<br>Vậy 4320 có 48 ước.<br>Mẹo: số ước bằng tích các (số mũ + 1), lỗi hay sai là cộng các số mũ thay vì nhân.</p>
   </details>
 </li>
 <li class="q" id="cau-3">
   <div class="q-head"><span class="q-n">Câu 3</span><span class="q-pts">5 điểm</span></div>
-  <p class="q-stem" lang="en">How many pairs (cặp) of positive (dương) integers (x, y) with x ≤ y satisfy (thoả mãn) 1/x + 1/y = 1/250?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Two positive integers (số nguyên dương) have GCD (ước chung lớn nhất) 10 and LCM (bội chung nhỏ nhất) 120. What is the smallest (nhỏ nhất) possible sum (tổng)?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 3</summary>
-    <p><b>Đáp án: 11</b></p>
-    <p>Nhận dạng: đếm nghiệm nguyên dương của phương trình 1/x + 1/y = 1/n.<br>Ý tưởng: đếm tất cả cặp bằng số ước của n² rồi dùng tính đối xứng giữa x và y.<br>Bước 1: Quy đồng: n(x + y) = xy với n = 250, tức (x − 250)(y − 250) = 250² = 62500.<br>Bước 2: Vì 1/x &lt; 1/n nên x &gt; n;<br>mỗi ước dương a của n² cho đúng một nghiệm x = n + a, y = n + n² : a.<br>Bước 3: 250² = 2² × 5⁶ có (2 + 1) × (6 + 1) = 21 ước.<br>Bước 4: Cặp x = y = 500 đếm một lần, còn lại đôi một đối xứng: (21 + 1) : 2 = 11.<br>Vậy có 11 cặp.</p>
+    <p><b>Đáp án: 70</b></p>
+    <p>Nhận dạng: biết ƯCLN và BCNN của hai số.<br>Ý tưởng: viết hai số là ƯCLN nhân với hai số nguyên tố cùng nhau.<br>Bước 1: Gọi hai số là 10 × m và 10 × n (m ≤ n, m và n nguyên tố cùng nhau).<br>BCNN của chúng là 10 × m × n = 120, nên m × n = 120 : 10 = 12.<br>Bước 2: Các cặp (m, n) nguyên tố cùng nhau có tích 12: (1, 12), (3, 4).<br>Bước 3: Tổng hai số: 10 × (1 + 12) = 130, 10 × (3 + 4) = 70.<br>Vậy tổng nhỏ nhất là 70 (hai số 30 và 40).</p>
   </details>
 </li>
 <li class="q" id="cau-4">
   <div class="q-head"><span class="q-n">Câu 4</span><span class="q-pts">5 điểm</span></div>
-  <p class="q-stem" lang="en">Given x, y are positive integers (số nguyên dương) with 3x + 8y = 862, find the greatest (lớn nhất) value (giá trị) of x − y.</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Train T1, train T2, train T3, train T4 depart on the same day at different hours (giờ): 6, 9, 10, 13. Each train stops at one track: track B, track E, track C or track D, no two the same. Clues: (1) Train T1 stops at track B. (2) The train that stops at track B departs exactly (đúng) 4 hours before the train that stops at track E. (3) Train T1 and train T2 depart 7 hours apart. At what hour does the train that stops at track E depart?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 4</summary>
-    <p><b>Đáp án: 280</b></p>
-    <p>Nhận dạng: phương trình bậc nhất hai ẩn nghiệm nguyên, tìm cực trị của một biểu thức bậc nhất.<br>Ý tưởng: rút y theo x, điều kiện y nguyên cho x cách đều nhau;<br>biểu thức cần tìm tăng (hoặc giảm) theo x nên đạt cực trị ở x lớn nhất hoặc nhỏ nhất.<br>Bước 1: y = (862 − 3x)/8;<br>y nguyên khi 862 − 3x chia hết cho 8, tức là x chia 8 dư 2 (thử x = 2: 862 − 6 = 856 = 8 × 107).<br>Bước 2: y ≥ 1 nên 3x ≤ 854, x ≤ 854/3;<br>x ≥ 1;<br>x = 2, 10, 18, …, 282.<br>Bước 3: x − y = (8x − (862 − 3x))/8 = (11x − 862)/8, tăng khi x tăng, nên giá trị lớn nhất đạt khi x lớn nhất: x = 282, y = 2.<br>Bước 4: x − y = 282 − 2 = 280.<br>Vậy giá trị lớn nhất là 280.</p>
+    <p><b>Đáp án: 10</b></p>
+    <p>Nhận dạng: ghép các người, vật, con số một với một dựa vào các manh mối.<br>Ý tưởng: ghi manh mối chắc chắn vào bảng, rồi liệt kê các cặp số hợp với manh mối so sánh và loại dần.<br>Bước 1: Manh mối 2: chuyến tàu đỗ ở đường B khởi hành trước chuyến tàu đỗ ở đường E đúng 4 giờ, nên (chuyến tàu đỗ ở đường E, chuyến tàu đỗ ở đường B) là (10, 6) hoặc (13, 9).<br>Bước 2: Manh mối 3: tàu T1 và tàu T2 khởi hành cách nhau 7 giờ, nên (tàu T1, tàu T2) là (6, 13) hoặc (13, 6).<br>Bước 3: Manh mối 1: tàu T1 đỗ ở đường B (cùng một chuyến tàu), mà chuyến tàu đỗ ở đường B không khởi hành lúc 13 giờ (bước 1) và tàu T1 không khởi hành lúc 9 giờ (bước 2), nên tàu T1 khởi hành lúc 6 giờ.<br>Bước 4: Dùng lại manh mối 2: (chuyến tàu đỗ ở đường E, chuyến tàu đỗ ở đường B) là (10, 6) hoặc (13, 9).<br>Chuyến tàu đỗ ở đường B không khởi hành lúc 9 giờ (bước 3), nên chỉ còn (10, 6).<br>Vậy chuyến tàu đỗ ở đường E khởi hành lúc 10 giờ.</p>
   </details>
 </li>
 <li class="q" id="cau-5">
   <div class="q-head"><span class="q-n">Câu 5</span><span class="q-pts">5 điểm</span></div>
-  <p class="q-stem" lang="en">Bao, Lan, Nam, Dung go shopping and pay different amounts (thousand dong): 170, 270, 320, 370. Each person buys one item: a jacket, shoes, a backpack or a hat, no two the same. Clues: (1) Bao buys shoes. (2) Lan pays exactly (đúng) 50 thousand dong less than (ít hơn) Dung. (3) Nam pays 170 thousand dong. (4) The amounts paid by Lan and the person who buys shoes differ by 100 thousand dong. How many thousand dong does the person who buys shoes pay?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Consider the equality √(a² − 16a + 64) = a − 8. It holds for every a ≥ m. What is the smallest (nhỏ nhất) such m?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 5</summary>
-    <p><b>Đáp án: 370</b></p>
-    <p>Nhận dạng: ghép các người, vật, con số một với một dựa vào các manh mối.<br>Ý tưởng: ghi manh mối chắc chắn vào bảng, rồi liệt kê các cặp số hợp với manh mối so sánh và loại dần.<br>Bước 1: Ghi manh mối 3: Nam trả 170 nghìn đồng.<br>Bước 2: Manh mối 1: Bảo mua giày (cùng một người), mà Bảo không trả 170 nghìn đồng (Nam trả 170 nghìn đồng), nên Bảo trả 270, 320 hoặc 370 nghìn đồng.<br>Bước 3: Manh mối 2: Lan trả ít hơn Dũng đúng 50 nghìn đồng, nên (Dũng, Lan) là (320, 270) hoặc (370, 320).<br>Bước 4: Manh mối 4: Lan và người mua giày trả chênh nhau 100 nghìn đồng, nên (Lan, người mua giày) là (170, 270), (270, 170), (270, 370) hoặc (370, 270).<br>Lan không trả 170 nghìn đồng (Nam trả 170 nghìn đồng), không trả 370 nghìn đồng (bước 3) và người mua giày không trả 170 nghìn đồng (bước 2), nên chỉ còn (270, 370).<br>Vậy người mua giày trả 370 nghìn đồng.</p>
+    <p><b>Đáp án: 8</b></p>
+    <p>Nhận dạng: tìm khoảng giá trị để một đẳng thức có căn hoặc trị tuyệt đối đúng.<br>Ý tưởng: đưa về |u| = u hoặc |u| = −u rồi xét dấu của u.<br>Bước 1: a² − 16a + 64 = (a − 8)² nên vế trái là |a − 8|.<br>Bước 2: |u| = u khi u ≥ 0, ở đây u = a − 8, tức a ≥ 8.<br>Vậy số m nhỏ nhất là 8.<br>Mẹo: √(u²) bằng |u| chứ không phải u.</p>
   </details>
 </li>
 <li class="q" id="cau-6">
   <div class="q-head"><span class="q-n">Câu 6</span><span class="q-pts">5 điểm</span></div>
-  <p class="q-stem" lang="en">Trang notes that √(a² − 22a + 121) = a − 11 is not always true. It holds for every a ≥ m. What is the smallest (nhỏ nhất) such m?</p><p class="q-fill">Điền đáp số: ……</p>
-  <details><summary>Đáp án và lời giải câu 6</summary>
-    <p><b>Đáp án: 11</b></p>
-    <p>Nhận dạng: tìm khoảng giá trị để một đẳng thức có căn hoặc trị tuyệt đối đúng.<br>Ý tưởng: đưa về |u| = u hoặc |u| = −u rồi xét dấu của u.<br>Bước 1: a² − 22a + 121 = (a − 11)² nên vế trái là |a − 11|.<br>Bước 2: |u| = u khi u ≥ 0, ở đây u = a − 11, tức a ≥ 11.<br>Vậy số m nhỏ nhất là 11.<br>Mẹo: √(u²) bằng |u| chứ không phải u.</p>
-  </details>
-</li>
-<li class="q" id="cau-7">
-  <div class="q-head"><span class="q-n">Câu 7</span><span class="q-pts">5 điểm</span></div>
   <p class="q-stem" lang="en">How many integer (số nguyên) values (giá trị) of x satisfy (thoả mãn) −49 ≤ −9x − 4 ≤ −34?</p><p class="q-fill">Điền đáp số: ……</p>
-  <details><summary>Đáp án và lời giải câu 7</summary>
+  <details><summary>Đáp án và lời giải câu 6</summary>
     <p><b>Đáp án: 2</b></p>
     <p>Nhận dạng: bất phương trình kép bậc nhất, đếm nghiệm nguyên có điều kiện.<br>Ý tưởng: biến đổi đồng thời ba vế cho x đứng giữa;<br>nhân / chia số âm thì đổi chiều cả hai dấu.<br>Bước 1: Cộng cả ba vế với 4: −45 ≤ −9x ≤ −30.<br>Bước 2: Chia cho −9 (số âm nên đổi chiều): 5 ≥ x ≥ 10/3, tức là 10/3 ≤ x ≤ 5.<br>Bước 3: Các số nguyên thoả mãn: 4, 5.<br>Bước 4: Đếm: 2 số.<br>Vậy có 2 số.</p>
   </details>
 </li>
+<li class="q" id="cau-7">
+  <div class="q-head"><span class="q-n">Câu 7</span><span class="q-pts">5 điểm</span></div>
+  <p class="q-stem" lang="en">Here is a sequence (dãy số): 3, 10, 21, 36, 55, 78, … Find the 50th term (số hạng).</p><p class="q-fill">Điền đáp số: ……</p>
+  <details><summary>Đáp án và lời giải câu 7</summary>
+    <p><b>Đáp án: 5050</b></p>
+    <p>Nhận dạng: dãy số mà mỗi số tách được thành tích của số thứ tự với một số đều đặn.<br>Ý tưởng: phân tích từng số thành hai thừa số, nhận ra một thừa số là số thứ tự n, thừa số kia tăng đều, viết số thứ n = n × (thừa số kia).<br>Bước 1: Tách các số thành hai thừa số: 2 × 5, 3 × 7, 4 × 9, 5 × 11, … Thừa số thứ nhất là số thứ tự n;<br>thừa số thứ hai 5, 7, 9, 11 tăng đều 2, nên bằng 2 × n + 1 (n = 1: 3 đúng là số thứ nhất).<br>Bước 2: Số thứ 50: 50 × (2 × 50 + 1) = 50 × 101 = 5050.<br>Vậy đáp án là 5050.<br>Mẹo: hiệu hai số liền nhau tăng đều thì số hạng có dạng bậc hai theo n, thử tách thành tích.</p>
+  </details>
+</li>
 <li class="q" id="cau-8">
   <div class="q-head"><span class="q-n">Câu 8</span><span class="q-pts">5 điểm</span></div>
-  <p class="q-stem" lang="en">Here is a sequence (dãy số): 3, 10, 21, 36, 55, 78, … Find the 25th term (số hạng).</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">From M outside circle (hình tròn) O, tangents (tiếp tuyến) MA, MB are drawn (A, B the points of tangency), MA = 13 cm. The tangent at a point (điểm) C on the minor arc (cung) AB meets MA, MB at P and Q. Find the perimeter (chu vi) of triangle (hình tam giác) MPQ.</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 8"><svg width="300" height="184" viewBox="0 0 300 184" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="129" cy="86" r="56" stroke="#2563eb" stroke-width="2" fill="none"/><line x1="241" y1="86" x2="157" y2="37.5" stroke="#2563eb" stroke-width="1.8"/><line x1="241" y1="86" x2="157" y2="134.5" stroke="#2563eb" stroke-width="1.8"/><line x1="185" y1="53.7" x2="185" y2="118.3" stroke="#f97316" stroke-width="1.8"/><text x="163.5" y="30.2" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">A</text><text x="163.5" y="149.8" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">B</text><text x="198" y="90" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">C</text><text x="251" y="90" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">M</text><text x="191" y="49.7" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">P</text><text x="191" y="132.3" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">Q</text><circle cx="129" cy="86" r="2.5" stroke="currentColor" stroke-width="1" fill="currentColor"/><text x="120" y="100" font-size="11" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">O</text></svg></div><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 8</summary>
-    <p><b>Đáp án: 1275</b></p>
-    <p>Nhận dạng: dãy số mà mỗi số tách được thành tích của số thứ tự với một số đều đặn.<br>Ý tưởng: phân tích từng số thành hai thừa số, nhận ra một thừa số là số thứ tự n, thừa số kia tăng đều, viết số thứ n = n × (thừa số kia).<br>Bước 1: Tách các số thành hai thừa số: 2 × 5, 3 × 7, 4 × 9, 5 × 11, … Thừa số thứ nhất là số thứ tự n;<br>thừa số thứ hai 5, 7, 9, 11 tăng đều 2, nên bằng 2 × n + 1 (n = 1: 3 đúng là số thứ nhất).<br>Bước 2: Số thứ 25: 25 × (2 × 25 + 1) = 25 × 51 = 1275.<br>Vậy đáp án là 1275.<br>Mẹo: hiệu hai số liền nhau tăng đều thì số hạng có dạng bậc hai theo n, thử tách thành tích.</p>
+    <p><b>Đáp án: 26</b></p>
+    <p>Nhận dạng: nhiều tiếp tuyến kẻ từ cùng một điểm.<br>Ý tưởng: hai tiếp tuyến kẻ từ một điểm tới đường tròn thì bằng nhau: PA = PC, QB = QC, MA = MB.<br>Bước 1: PQ = PC + CQ = PA + QB.<br>Bước 2: Chu vi = MP + PQ + QM = (MP + PA) + (QB + QM) = MA + MB.<br>Bước 3: = 13 + 13 = 26 (cm).<br>Vậy chu vi tam giác MPQ là 26 cm.</p>
   </details>
 </li>
 <li class="q" id="cau-9">
   <div class="q-head"><span class="q-n">Câu 9</span><span class="q-pts">5 điểm</span></div>
-  <p class="q-stem" lang="en">A convex (lồi) polygon (đa giác) has 20 sides (cạnh). How many diagonals (đường chéo) does it have?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Square (hình vuông) ABCD has side 14 cm. At each vertex (đỉnh) an arc (cung) centred there with radius (bán kính) 7 cm is drawn inside the square. Find the area (diện tích) of the part of the square outside the four arcs (use π = 3.14).</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 9"><svg width="300" height="174" viewBox="0 0 300 174" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M150.0,146.0 A65.0,65.0 0 0 1 215.0,81.0 A65.0,65.0 0 0 1 150.0,16.0 A65.0,65.0 0 0 1 85.0,81.0 A65.0,65.0 0 0 1 150.0,146.0 Z" stroke="#f97316" stroke-width="0.1" fill="#f97316" fill-opacity="0.35"/><polygon points="85,146 215,146 215,16 85,16" stroke="#2563eb" stroke-width="2.2" fill="none"/><path d="M150.0,146.0 A65.0,65.0 0 0 0 85.0,81.0" stroke="#2563eb" stroke-width="1.8" fill="none"/><path d="M215.0,81.0 A65.0,65.0 0 0 0 150.0,146.0" stroke="#2563eb" stroke-width="1.8" fill="none"/><path d="M150.0,16.0 A65.0,65.0 0 0 0 215.0,81.0" stroke="#2563eb" stroke-width="1.8" fill="none"/><path d="M85.0,81.0 A65.0,65.0 0 0 0 150.0,16.0" stroke="#2563eb" stroke-width="1.8" fill="none"/><text x="76" y="16" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">A</text><text x="224" y="16" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">B</text><text x="224" y="156" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">C</text><text x="76" y="156" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">D</text><text x="150" y="164" font-size="11" text-anchor="middle" stroke="none" fill="#2563eb" font-weight="bold">14 cm</text></svg></div><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 9</summary>
-    <p><b>Đáp án: 170</b></p>
-    <p>Nhận dạng: đếm số đường chéo của đa giác lồi.<br>Ý tưởng: đếm đường chéo đi ra từ mỗi đỉnh rồi chia 2, vì mỗi đường chéo có hai đầu.<br>Bước 1: Từ một đỉnh nối được 20 − 3 = 17 đường chéo (bỏ chính nó và hai đỉnh kề).<br>Bước 2: 20 đỉnh cho 20 × 17 = 340 lần đếm;<br>mỗi đường chéo được đếm hai lần.<br>Bước 3: Số đường chéo: 340 : 2 = 170.<br>Vậy có 170 đường chéo.</p>
+    <p><b>Đáp án: 42,14</b></p>
+    <p>Nhận dạng: bốn phần tư hình tròn bằng nhau ở bốn góc.<br>Ý tưởng: bốn phần tư hình tròn ghép lại thành một hình tròn bán kính bằng nửa cạnh.<br>Bước 1: Bốn phần tư = một hình tròn: 3,14 × 7 × 7 = 153,86.<br>Bước 2: Phần còn lại = 196 − 153,86 = 42,14.<br>Vậy diện tích phần còn lại là 42,14 cm².</p>
   </details>
 </li>
 <li class="q" id="cau-10">
   <div class="q-head"><span class="q-n">Câu 10</span><span class="q-pts">5 điểm</span></div>
-  <p class="q-stem" lang="en">Acute angle (góc nhọn) θ has sin θ = 3/4. Find 48 × cos²θ.</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">In how many ways (cách) can 5 friends sit around a round dining table? Two arrangements (cách sắp xếp) that differ only by a rotation count as the same.</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 10</summary>
-    <p><b>Đáp án: 21</b></p>
-    <p>Nhận dạng: biết một tỉ số lượng giác của góc nhọn θ, tính biểu thức chứa tỉ số khác.<br>Ý tưởng: dùng sin²θ + cos²θ = 1 (với góc nhọn, sin và cos đều dương).<br>Bước 1: cos²θ = 1 − sin²θ = 1 − 9/16 = 7/16.<br>Bước 2: 48 × 7/16 = 3 × 7 = 21.<br>Vậy 48 × cos²θ = 21.</p>
+    <p><b>Đáp án: 24</b></p>
+    <p>Nhận dạng: đếm số cách xếp người quanh một vòng tròn.<br>Ý tưởng: cố định một người làm mốc rồi xếp những người còn lại như một hàng.<br>Bước 1: Cố định một người vào một ghế để bỏ các cách chỉ khác nhau do xoay;<br>còn lại 5 − 1 = 4 người.<br>Bước 2: Xếp 4 người vào 4 ghế: 4! = 4 × 3 × 2 × 1 = 24 cách.<br>Vậy có 24 cách.<br>Mẹo: xếp thành hàng có n! cách, quanh vòng tròn chỉ có (n − 1)! cách.</p>
   </details>
 </li>
 </ol><h2>Phần 2: Câu 11–20 <small>(10 câu × 5 điểm)</small></h2>
@@ -419,7 +419,7 @@
 </aside>
 
 <h2 id="dap-an">Đáp án đề thi PIMSO lớp 9 (10 câu đầu)</h2>
-<div class="table-wrap"><table class="answer-key"><thead><tr><th scope="col">Câu</th><th scope="col">Đáp án</th></tr></thead><tbody><tr><td><a href="#cau-1">Câu 1</a></td><td>48</td></tr><tr><td><a href="#cau-2">Câu 2</a></td><td>4</td></tr><tr><td><a href="#cau-3">Câu 3</a></td><td>11</td></tr><tr><td><a href="#cau-4">Câu 4</a></td><td>280</td></tr><tr><td><a href="#cau-5">Câu 5</a></td><td>370</td></tr><tr><td><a href="#cau-6">Câu 6</a></td><td>11</td></tr><tr><td><a href="#cau-7">Câu 7</a></td><td>2</td></tr><tr><td><a href="#cau-8">Câu 8</a></td><td>1275</td></tr><tr><td><a href="#cau-9">Câu 9</a></td><td>170</td></tr><tr><td><a href="#cau-10">Câu 10</a></td><td>21</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="answer-key"><thead><tr><th scope="col">Câu</th><th scope="col">Đáp án</th></tr></thead><tbody><tr><td><a href="#cau-1">Câu 1</a></td><td>699</td></tr><tr><td><a href="#cau-2">Câu 2</a></td><td>48</td></tr><tr><td><a href="#cau-3">Câu 3</a></td><td>70</td></tr><tr><td><a href="#cau-4">Câu 4</a></td><td>10</td></tr><tr><td><a href="#cau-5">Câu 5</a></td><td>8</td></tr><tr><td><a href="#cau-6">Câu 6</a></td><td>2</td></tr><tr><td><a href="#cau-7">Câu 7</a></td><td>5050</td></tr><tr><td><a href="#cau-8">Câu 8</a></td><td>26</td></tr><tr><td><a href="#cau-9">Câu 9</a></td><td>42,14</td></tr><tr><td><a href="#cau-10">Câu 10</a></td><td>24</td></tr></tbody></table></div>
 <h2>Đề thi khác</h2>
 <p><b>Cùng cuộc thi PIMSO, lớp khác:</b> <a href="/de-thi-pimso/mam-non/">Mầm non</a> · <a href="/de-thi-pimso/lop-1/">Lớp 1</a> · <a href="/de-thi-pimso/lop-2/">Lớp 2</a> · <a href="/de-thi-pimso/lop-3/">Lớp 3</a> · <a href="/de-thi-pimso/lop-4/">Lớp 4</a> · <a href="/de-thi-pimso/lop-5/">Lớp 5</a> · <a href="/de-thi-pimso/lop-6/">Lớp 6</a> · <a href="/de-thi-pimso/lop-7/">Lớp 7</a> · <a href="/de-thi-pimso/lop-8/">Lớp 8</a></p>
 
@@ -445,7 +445,7 @@
       <article class="learn-card">
         <a href="/toan-tu-duy/">
           <h3>Toán tư duy là gì?</h3>
-          <p>1180 dạng toán từ mầm non đến lớp 9 và cách cho con học hiệu quả.</p>
+          <p>1251 dạng toán từ mầm non đến lớp 9 và cách cho con học hiệu quả.</p>
         </a>
       </article>
       <article class="learn-card">
