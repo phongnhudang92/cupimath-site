@@ -191,6 +191,16 @@
     {
      "@type": "Question",
      "name": "Câu 6",
+     "text": "Hộp có 7 viên bi đỏ, 2 viên bi xanh, 5 viên bi đen. Có bao nhiêu cách lấy ra cùng lúc 2 viên bi cùng màu?",
+     "eduQuestionType": "Flashcard",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Đáp án: 32. Nhận dạng: quy tắc nhân và cộng, chọn 2 viên bi cùng màu. Ý tưởng: chia theo màu; mỗi màu chọn 2 viên bi (không kể thứ tự), các màu cộng lại. Bước 1 (từng màu): đỏ có 7, xanh có 2, đen có 5. Bước 2 (chọn 2 trong mỗi màu): đỏ: (7 × 6) : (2 × 1) = 21, xanh: (2 × 1) : (2 × 1) = 1, đen: (5 × 4) : (2 × 1) = 10. Bước 3 (cộng): 21 + 1 + 10 = 32. Vậy có 32 cách. Mẹo: chọn 2 trong c vật: (c × (c − 1)) : 2, không kể thứ tự."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Câu 7",
      "text": "Có bao nhiêu số có ba chữ số chia hết cho 5 mà mọi chữ số đều lẻ?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
@@ -200,22 +210,12 @@
     },
     {
      "@type": "Question",
-     "name": "Câu 7",
+     "name": "Câu 8",
      "text": "Có bao nhiêu số có bốn chữ số dạng abab (a là chữ số hàng nghìn và hàng chục, b là chữ số hàng trăm và hàng đơn vị) chia hết cho 8?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Đáp án: 11. Nhận dạng: đếm số dạng abab chia hết cho một số. Ý tưởng: abab = 1000a + 100b + 10a + b = 1010a + 101b = 101 × (10a + b), tức 101 × ab. Bước 1: 101 là số nguyên tố, không chia hết cho 8 và không có ước chung khác 1 với 8, nên abab chia hết cho 8 khi số ab chia hết cho 8. Bước 2: ab là số có hai chữ số (a khác 0), từ 10 đến 99. Bước 3: Bội của 8 có hai chữ số: từ 8 × 2 = 16 đến 8 × 12 = 96, có 12 − 2 + 1 = 11 số. Vậy có 11 số."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Câu 8",
-     "text": "Hộp có 7 viên bi đỏ, 2 viên bi xanh, 5 viên bi đen. Có bao nhiêu cách lấy ra cùng lúc 2 viên bi cùng màu?",
-     "eduQuestionType": "Flashcard",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Đáp án: 32. Nhận dạng: quy tắc nhân và cộng, chọn 2 viên bi cùng màu. Ý tưởng: chia theo màu; mỗi màu chọn 2 viên bi (không kể thứ tự), các màu cộng lại. Bước 1 (từng màu): đỏ có 7, xanh có 2, đen có 5. Bước 2 (chọn 2 trong mỗi màu): đỏ: (7 × 6) : (2 × 1) = 21, xanh: (2 × 1) : (2 × 1) = 1, đen: (5 × 4) : (2 × 1) = 10. Bước 3 (cộng): 21 + 1 + 10 = 32. Vậy có 32 cách. Mẹo: chọn 2 trong c vật: (c × (c − 1)) : 2, không kể thứ tự."
      }
     },
     {
@@ -519,26 +519,26 @@
 </li>
 <li class="q" id="cau-6">
   <div class="q-head"><span class="q-n">Câu 6</span><span class="q-pts">3 điểm</span></div>
-  <p class="q-stem">Có bao nhiêu số có ba chữ số chia hết cho 5 mà mọi chữ số đều lẻ?</p><p class="q-en" lang="en">How many three-digit numbers divisible by 5 have only odd digits?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem">Hộp có 7 viên bi đỏ, 2 viên bi xanh, 5 viên bi đen. Có bao nhiêu cách lấy ra cùng lúc 2 viên bi cùng màu?</p><p class="q-en" lang="en">A box has 7 red, 2 blue, 5 black marbles. In how many ways can 2 marbles of the same colour be taken out at the same time?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 6</summary>
-    <p><b>Đáp án: 25</b></p>
-    <p>Nhận dạng: đếm số có 3 chữ số, mọi chữ số lẻ, chia hết cho 5.<br>Ý tưởng: chia hết cho 5 thì tận cùng 0 hoặc 5;<br>0 chẵn nên tận cùng phải là 5.<br>Bước 1: Hàng đơn vị: 1 cách (chữ số 5).<br>Bước 2: 2 hàng còn lại mỗi hàng 5 cách (1, 3, 5, 7, 9): 5 × 5 = 25.<br>Vậy có 25 số.</p>
+    <p><b>Đáp án: 32</b></p>
+    <p>Nhận dạng: quy tắc nhân và cộng, chọn 2 viên bi cùng màu.<br>Ý tưởng: chia theo màu;<br>mỗi màu chọn 2 viên bi (không kể thứ tự), các màu cộng lại.<br>Bước 1 (từng màu): đỏ có 7, xanh có 2, đen có 5.<br>Bước 2 (chọn 2 trong mỗi màu): đỏ: (7 × 6) : (2 × 1) = 21, xanh: (2 × 1) : (2 × 1) = 1, đen: (5 × 4) : (2 × 1) = 10.<br>Bước 3 (cộng): 21 + 1 + 10 = 32.<br>Vậy có 32 cách.<br>Mẹo: chọn 2 trong c vật: (c × (c − 1)) : 2, không kể thứ tự.</p>
   </details>
 </li>
 <li class="q" id="cau-7">
   <div class="q-head"><span class="q-n">Câu 7</span><span class="q-pts">3 điểm</span></div>
-  <p class="q-stem">Có bao nhiêu số có bốn chữ số dạng abab (a là chữ số hàng nghìn và hàng chục, b là chữ số hàng trăm và hàng đơn vị) chia hết cho 8?</p><p class="q-en" lang="en">How many four-digit numbers of the form abab (a is the thousands and tens digit, b the hundreds and units digit) are divisible by 8?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem">Có bao nhiêu số có ba chữ số chia hết cho 5 mà mọi chữ số đều lẻ?</p><p class="q-en" lang="en">How many three-digit numbers divisible by 5 have only odd digits?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 7</summary>
-    <p><b>Đáp án: 11</b></p>
-    <p>Nhận dạng: đếm số dạng abab chia hết cho một số.<br>Ý tưởng: abab = 1000a + 100b + 10a + b = 1010a + 101b = 101 × (10a + b), tức 101 × ab.<br>Bước 1: 101 là số nguyên tố, không chia hết cho 8 và không có ước chung khác 1 với 8, nên abab chia hết cho 8 khi số ab chia hết cho 8.<br>Bước 2: ab là số có hai chữ số (a khác 0), từ 10 đến 99.<br>Bước 3: Bội của 8 có hai chữ số: từ 8 × 2 = 16 đến 8 × 12 = 96, có 12 − 2 + 1 = 11 số.<br>Vậy có 11 số.</p>
+    <p><b>Đáp án: 25</b></p>
+    <p>Nhận dạng: đếm số có 3 chữ số, mọi chữ số lẻ, chia hết cho 5.<br>Ý tưởng: chia hết cho 5 thì tận cùng 0 hoặc 5;<br>0 chẵn nên tận cùng phải là 5.<br>Bước 1: Hàng đơn vị: 1 cách (chữ số 5).<br>Bước 2: 2 hàng còn lại mỗi hàng 5 cách (1, 3, 5, 7, 9): 5 × 5 = 25.<br>Vậy có 25 số.</p>
   </details>
 </li>
 <li class="q" id="cau-8">
   <div class="q-head"><span class="q-n">Câu 8</span><span class="q-pts">3 điểm</span></div>
-  <p class="q-stem">Hộp có 7 viên bi đỏ, 2 viên bi xanh, 5 viên bi đen. Có bao nhiêu cách lấy ra cùng lúc 2 viên bi cùng màu?</p><p class="q-en" lang="en">A box has 7 red, 2 blue, 5 black marbles. In how many ways can 2 marbles of the same colour be taken out at the same time?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem">Có bao nhiêu số có bốn chữ số dạng abab (a là chữ số hàng nghìn và hàng chục, b là chữ số hàng trăm và hàng đơn vị) chia hết cho 8?</p><p class="q-en" lang="en">How many four-digit numbers of the form abab (a is the thousands and tens digit, b the hundreds and units digit) are divisible by 8?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 8</summary>
-    <p><b>Đáp án: 32</b></p>
-    <p>Nhận dạng: quy tắc nhân và cộng, chọn 2 viên bi cùng màu.<br>Ý tưởng: chia theo màu;<br>mỗi màu chọn 2 viên bi (không kể thứ tự), các màu cộng lại.<br>Bước 1 (từng màu): đỏ có 7, xanh có 2, đen có 5.<br>Bước 2 (chọn 2 trong mỗi màu): đỏ: (7 × 6) : (2 × 1) = 21, xanh: (2 × 1) : (2 × 1) = 1, đen: (5 × 4) : (2 × 1) = 10.<br>Bước 3 (cộng): 21 + 1 + 10 = 32.<br>Vậy có 32 cách.<br>Mẹo: chọn 2 trong c vật: (c × (c − 1)) : 2, không kể thứ tự.</p>
+    <p><b>Đáp án: 11</b></p>
+    <p>Nhận dạng: đếm số dạng abab chia hết cho một số.<br>Ý tưởng: abab = 1000a + 100b + 10a + b = 1010a + 101b = 101 × (10a + b), tức 101 × ab.<br>Bước 1: 101 là số nguyên tố, không chia hết cho 8 và không có ước chung khác 1 với 8, nên abab chia hết cho 8 khi số ab chia hết cho 8.<br>Bước 2: ab là số có hai chữ số (a khác 0), từ 10 đến 99.<br>Bước 3: Bội của 8 có hai chữ số: từ 8 × 2 = 16 đến 8 × 12 = 96, có 12 − 2 + 1 = 11 số.<br>Vậy có 11 số.</p>
   </details>
 </li>
 <li class="q" id="cau-9">
@@ -683,7 +683,7 @@
 </li>
 </ol>
 <h2 id="dap-an">Đáp án đề thi ASMO lớp 8</h2>
-<div class="table-wrap"><table class="answer-key"><thead><tr><th scope="col">Câu</th><th scope="col">Đáp án</th></tr></thead><tbody><tr><td><a href="#cau-1">Câu 1</a></td><td>22</td></tr><tr><td><a href="#cau-2">Câu 2</a></td><td>48</td></tr><tr><td><a href="#cau-3">Câu 3</a></td><td>5,6448</td></tr><tr><td><a href="#cau-4">Câu 4</a></td><td>39</td></tr><tr><td><a href="#cau-5">Câu 5</a></td><td>2</td></tr><tr><td><a href="#cau-6">Câu 6</a></td><td>25</td></tr><tr><td><a href="#cau-7">Câu 7</a></td><td>11</td></tr><tr><td><a href="#cau-8">Câu 8</a></td><td>32</td></tr><tr><td><a href="#cau-9">Câu 9</a></td><td>22</td></tr><tr><td><a href="#cau-10">Câu 10</a></td><td>54</td></tr><tr><td><a href="#cau-11">Câu 11</a></td><td>36</td></tr><tr><td><a href="#cau-12">Câu 12</a></td><td>74</td></tr><tr><td><a href="#cau-13">Câu 13</a></td><td>25</td></tr><tr><td><a href="#cau-14">Câu 14</a></td><td>15 giờ</td></tr><tr><td><a href="#cau-15">Câu 15</a></td><td>546</td></tr><tr><td><a href="#cau-16">Câu 16</a></td><td>6720</td></tr><tr><td><a href="#cau-17">Câu 17</a></td><td>198</td></tr><tr><td><a href="#cau-18">Câu 18</a></td><td>60</td></tr><tr><td><a href="#cau-19">Câu 19</a></td><td>57</td></tr><tr><td><a href="#cau-20">Câu 20</a></td><td>36</td></tr><tr><td><a href="#cau-21">Câu 21</a></td><td>4</td></tr><tr><td><a href="#cau-22">Câu 22</a></td><td>5</td></tr><tr><td><a href="#cau-23">Câu 23</a></td><td>253</td></tr><tr><td><a href="#cau-24">Câu 24</a></td><td>156</td></tr><tr><td><a href="#cau-25">Câu 25</a></td><td>395</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="answer-key"><thead><tr><th scope="col">Câu</th><th scope="col">Đáp án</th></tr></thead><tbody><tr><td><a href="#cau-1">Câu 1</a></td><td>22</td></tr><tr><td><a href="#cau-2">Câu 2</a></td><td>48</td></tr><tr><td><a href="#cau-3">Câu 3</a></td><td>5,6448</td></tr><tr><td><a href="#cau-4">Câu 4</a></td><td>39</td></tr><tr><td><a href="#cau-5">Câu 5</a></td><td>2</td></tr><tr><td><a href="#cau-6">Câu 6</a></td><td>32</td></tr><tr><td><a href="#cau-7">Câu 7</a></td><td>25</td></tr><tr><td><a href="#cau-8">Câu 8</a></td><td>11</td></tr><tr><td><a href="#cau-9">Câu 9</a></td><td>22</td></tr><tr><td><a href="#cau-10">Câu 10</a></td><td>54</td></tr><tr><td><a href="#cau-11">Câu 11</a></td><td>36</td></tr><tr><td><a href="#cau-12">Câu 12</a></td><td>74</td></tr><tr><td><a href="#cau-13">Câu 13</a></td><td>25</td></tr><tr><td><a href="#cau-14">Câu 14</a></td><td>15 giờ</td></tr><tr><td><a href="#cau-15">Câu 15</a></td><td>546</td></tr><tr><td><a href="#cau-16">Câu 16</a></td><td>6720</td></tr><tr><td><a href="#cau-17">Câu 17</a></td><td>198</td></tr><tr><td><a href="#cau-18">Câu 18</a></td><td>60</td></tr><tr><td><a href="#cau-19">Câu 19</a></td><td>57</td></tr><tr><td><a href="#cau-20">Câu 20</a></td><td>36</td></tr><tr><td><a href="#cau-21">Câu 21</a></td><td>4</td></tr><tr><td><a href="#cau-22">Câu 22</a></td><td>5</td></tr><tr><td><a href="#cau-23">Câu 23</a></td><td>253</td></tr><tr><td><a href="#cau-24">Câu 24</a></td><td>156</td></tr><tr><td><a href="#cau-25">Câu 25</a></td><td>395</td></tr></tbody></table></div>
 <h2>Đề thi khác</h2>
 <p><b>Cùng cuộc thi ASMO, lớp khác:</b> <a href="/de-thi-asmo/lop-1/">Lớp 1</a> · <a href="/de-thi-asmo/lop-2/">Lớp 2</a> · <a href="/de-thi-asmo/lop-3/">Lớp 3</a> · <a href="/de-thi-asmo/lop-4/">Lớp 4</a> · <a href="/de-thi-asmo/lop-5/">Lớp 5</a> · <a href="/de-thi-asmo/lop-6/">Lớp 6</a> · <a href="/de-thi-asmo/lop-7/">Lớp 7</a> · <a href="/de-thi-asmo/lop-9/">Lớp 9</a></p>
 
