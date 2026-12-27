@@ -28,7 +28,7 @@
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="preload" href="/fonts/be-vietnam-pro-800-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=28">
+<link rel="stylesheet" href="/style.css?v=29">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -85,7 +85,7 @@
    "headline": "Đề TIMO vòng quốc gia 2026 lớp 9 có đáp án",
    "description": "Đề thi thử TIMO vòng quốc gia lớp 9 2026 có đáp án và lời giải: 25 câu, 90 phút, theo cấu trúc đã công bố. Vòng quốc gia thi ngày 06/12/2026.",
    "inLanguage": "vi",
-   "dateModified": "2026-12-24",
+   "dateModified": "2026-12-27",
    "datePublished": "2026-10-02",
    "mainEntityOfPage": "https://cupimath.com/de-thi-timo/vong-quoc-gia/lop-9/",
    "image": "https://cupimath.com/img/og-thcs.png?v=5",
@@ -151,251 +151,251 @@
     {
      "@type": "Question",
      "name": "Câu 1",
-     "text": "There are 21 cards numbered 1, 2, …, 21. What is the least (ít nhất) number of cards to draw to be sure of two cards whose numbers differ by 2?",
+     "text": "There are 10 two-digit (có hai chữ số) natural numbers (số tự nhiên) in a row (hàng), increasing by 1. The first and the last are perfect squares (số chính phương). Find their sum (tổng).",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 12. Nhận dạng: chắc chắn có hai số hơn kém nhau 2; tìm tập lớn nhất không có cặp nào như vậy. Ý tưởng: chia các số theo số dư khi chia cho 2; mỗi dãy r, r + 2, r + 4, … chỉ được chọn các số không đứng cạnh nhau. Bước 1: Có 2 dãy (số dư 0 tới 1); hai số hơn kém 2 luôn cùng dãy và đứng cạnh nhau trong dãy. Bước 2: Dãy L số chọn nhiều nhất (L + 1) : 2 số (bỏ phần lẻ), lấy cách một số: 1 dãy dài 11 số chọn được 6; 1 dãy dài 10 số chọn được 5. Bước 3: Nhiều nhất chọn được 6 + 5 = 11 số mà không có cặp hơn kém 2. Bước 4: Bốc thêm 1 thẻ thì chắc chắn có cặp: 11 + 1 = 12. Vậy cần bốc ít nhất 12 thẻ."
+      "text": "Đáp án: 205. Nhận dạng: dãy số tự nhiên liên tiếp, số đầu và số cuối là chính phương, số chữ số cho trước. Ý tưởng: hiệu hai số chính phương bằng số số hạng trừ 1, phân tích thành hai thừa số cùng chẵn lẻ. Bước 1: Gọi a × a là số đầu, b × b là số cuối (a, b nguyên dương, b > a). 10 số liên tiếp nên b × b − a × a = 10 − 1 = 9. Bước 2: Phân tích (b − a) × (b + a) = 9; hai thừa số cùng chẵn lẻ. Các cặp: 1 × 9: a = (9 − 1) : 2 = 4, b = (9 + 1) : 2 = 5, hai số 16 và 25 (hai chữ số, nhận); 3 × 3: a = 0, loại (a phải nguyên dương). Bước 3: Chỉ cặp a = 4, b = 5 thoả: số đầu 16, số cuối 25. Bước 4: Tổng 10 số cách đều: 10 × (16 + 25) : 2 = 205. Vậy tổng bằng 205. Mẹo: hai thừa số b − a và b + a luôn cùng chẵn lẻ."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 2",
-     "text": "The numbers 1, 2, …, n are written on a board and one of them is erased. The mean (trung bình cộng) of the remaining (còn lại) numbers is 58 111/116. Which number was erased?",
+     "text": "There are 80 integers (số nguyên) whose mean (trung bình cộng), median (trung vị) and (unique) mode all equal (bằng nhau) 76, and whose range (largest minus smallest) is 11. Find the largest (lớn nhất) possible value (giá trị) of the largest of these 80 numbers.",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 64. Nhận dạng: các số liên tiếp từ 1 đến n bị xoá một số, cho trung bình các số còn lại, tìm số bị xoá. Ý tưởng: chặn n bằng hai trường hợp xoá số lớn nhất và nhỏ nhất, dùng mẫu số của trung bình để chọn n, rồi lấy tổng trừ đi. Bước 1: Xoá số k thì còn n − 1 số có trung bình 58 111/116 = 6839/116. Xoá n thì trung bình nhỏ nhất là n : 2; xoá 1 thì lớn nhất là (n + 2) : 2. Bước 2: Nên n : 2 ≤ 6839/116 ≤ (n + 2) : 2, tức 6723/58 ≤ n ≤ 6839/58, n là một trong 116, 117. Bước 3: Trung bình có mẫu số 116 (đã tối giản) nên n − 1 chia hết cho 116: 116 − 1 = 115 (không), 117 − 1 = 116 (chia hết). Vậy n = 117. Bước 4: Tổng còn lại: 6839/116 × 116 = 6839; tổng cả dãy 1 + … + 117 = 117 × 118 : 2 = 6903. Bước 5: Số bị xoá: 6903 − 6839 = 64. Vậy số bị xoá là 64. Mẹo: tổng 1 + 2 + … + n = n × (n + 1) : 2."
+      "text": "Đáp án: 86. Nhận dạng: cho trung bình, trung vị, mốt và khoảng giá trị của một dãy số nguyên, hỏi giá trị lớn nhất có thể của số lớn nhất. Ý tưởng: dùng trung bình để chặn một đầu của khoảng, rồi dựng một ví dụ thoả cả bốn điều kiện để chứng tỏ giá trị đó đạt được. Bước 1: Gọi a là số nhỏ nhất, b là số lớn nhất: b = a + 11. Trung bình 76 mà các số không đều bằng nhau nên a < 76, a ≤ 75. Bước 2: Do đó b = a + 11 ≤ 75 + 11 = 86. Vậy b không lớn hơn 86. Bước 3: Dựng ví dụ cho b = 86: 86 cao hơn trung bình 76 là 10, mỗi số 75 thấp hơn trung bình 1 nên cần 10 số 75 để bù. Vậy dãy gồm một số 86, 10 số 75 (= 86 − 11) và 69 số 76. Bước 4: Kiểm: tổng = 86 + 10 × 75 + 69 × 76 = 6080 = 80 × 76, trung bình 76; số 76 xuất hiện 69 lần, nhiều nhất nên là mốt duy nhất; hai số giữa (thứ 40 và 41) đều là 76 nên trung vị 76. Vậy đáp án là 86. Mẹo: chặn số nhỏ nhất nhờ trung bình, suy ra số lớn nhất nhờ khoảng giá trị, rồi dựng ví dụ để chứng tỏ giá trị chặn đạt được."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 3",
-     "text": "Three different non-zero (khác 0) digits (chữ số) form 6 different three-digit (có ba chữ số) numbers (each uses all three digits). The sum (tổng) of these 6 numbers is 3996. Find the sum of the three digits.",
+     "text": "A two-digit (có hai chữ số) number is changed by swapping its two digits (chữ số); the new number is 18 less than (ít hơn) the old one, and the product (tích) of its digits is 35. Find the old number.",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 18. Nhận dạng: tổng mọi số lập từ ba chữ số khác nhau, tìm tổng chữ số hay chữ số còn lại. Ý tưởng: mỗi chữ số đứng mỗi hàng đúng 2 lần nên tổng bằng 222 nhân tổng ba chữ số. Bước 1: Gọi ba chữ số là x, y, z. Mỗi chữ số đứng ở hàng trăm 2 lần, hàng chục 2 lần, hàng đơn vị 2 lần trong 6 số. Bước 2: Nên tổng bằng 2 × (100 + 10 + 1) × (x + y + z) = 222 × (x + y + z) = 3996. Bước 3: x + y + z = 3996 : 222 = 18. Vậy tổng ba chữ số là 18. Mẹo: ba chữ số khác nhau, khác 0 có tổng từ 6 đến 24."
+      "text": "Đáp án: 75. Nhận dạng: số hai chữ số, đổi chỗ chữ số, cho hiệu hai số và một điều kiện về tích hay bình phương. Ý tưởng: hiệu hai số bằng 9 nhân hiệu hai chữ số, rồi giải phương trình bậc hai cho chữ số nhỏ. Bước 1: Gọi x là chữ số hàng chục, y là chữ số hàng đơn vị: số cũ 10 × x + y, số mới 10 × y + x. Bước 2: Hiệu hai số: (10 × x + y) − (10 × y + x) = 9 × (x − y) = 18, nên x − y = 18 : 9 = 2, tức x = y + 2. Bước 3: Tích hai chữ số x × y = 35. Bước 4: Thế x = y + 2: y × (y + 2) = 35, tức y × y + 2 × y − 35 = 0. Bước 5: Biệt thức 2 × 2 + 4 × 35 = 144, căn bằng 12: y = (−2 + 12) : 2 = 5 (nghiệm âm loại). Bước 6: x = 5 + 2 = 7. Số cũ: x = 7, y = 5. Vậy số cũ là 75. Mẹo: chữ số phải từ 0 đến 9, nghiệm âm bị loại."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 4",
-     "text": "Three numbers A, B, C satisfy (thoả mãn): A is 30% of B, A is 60% of C and A + B + C = 684. Find A.",
+     "text": "A box contains 40 red balls, 29 orange balls and 49 blue balls. Blindfolded, what is the least (ít nhất) number of balls to take out to be sure of having 34 of the same colour?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 114. Nhận dạng: các số liên hệ với nhau bằng phần trăm và biết tổng, tìm một số. Ý tưởng: chọn A làm chuẩn, viết B và C theo A bằng cách đổi phần trăm ra phân số, rồi dùng tổng. Bước 1: Đổi phần trăm ra phân số của A: A = 30/100 × B nên B = A × 100/30 = 10/3 × A; A = 60/100 × C nên C = 5/3 × A. Bước 2: Tổng: A + B + C = A × (1 + 10/3 + 5/3) = A × 6 = 684. Bước 3: A = 684 : 6 = 114. Bước 4: B = 10/3 × 114 = 380; C = 5/3 × 114 = 190. Kiểm: 114 + 380 + 190 = 684. Vậy số A là 114. Mẹo: p% của B nghĩa là p/100 × B, nên đừng nhầm số nào là chuẩn."
+      "text": "Đáp án: 96. Nhận dạng: lấy để chắc chắn có 34 quả bóng cùng màu, các màu có số lượng khác nhau. Ý tưởng: xấu nhất là mỗi màu lấy được nhiều nhất mà chưa tới 34; màu có ít hơn 34 thì lấy hết. Bước 1: Màu có ít hơn 34 quả bóng: 29 cam, lấy hết. Bước 2: Màu đỏ và xanh lấy mỗi màu 34 − 1 = 33. Bước 3: Cộng: 33 + 29 + 33 = 95; vẫn chưa có 34 quả bóng cùng màu. Bước 4: Quả bóng tiếp theo thuộc một màu đã có 33: 95 + 1 = 96. Vậy cần lấy ít nhất 96 quả bóng. Mẹo: đừng lấy 3 × 33 + 1, vì có màu không đủ 33 quả bóng."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 5",
-     "text": "A box contains 22 purple balls, 31 pink balls, 42 orange balls, 33 red balls and 45 black balls. Blindfolded, what is the least (ít nhất) number of balls to take out to be sure there is at least one purple one?",
+     "text": "At most (nhiều nhất) how many intersection (giao điểm) points (điểm) can 9 distinct (khác nhau) circles (hình tròn) have?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 152. Nhận dạng: lấy ít nhất bao nhiêu để chắc chắn có ít nhất một quả bóng tím. Ý tưởng: xấu nhất là lấy hết các vật màu khác trước. Bước 1: Số quả bóng không phải màu tím: 31 + 42 + 33 + 45 = 151. Bước 2: Lấy hết số đó vẫn chưa có màu tím; thêm 1: 151 + 1 = 152. Vậy cần lấy ít nhất 152 quả bóng."
+      "text": "Đáp án: 72. Nhận dạng: số giao điểm nhiều nhất của nhiều đường. Ý tưởng: giao điểm sinh ra từ từng cặp đường; đếm số cặp mỗi loại nhân số giao điểm nhiều nhất của cặp đó, các giao điểm đều khác nhau. Bước 1: Hai đường tròn cắt nhau nhiều nhất 2 điểm. Bước 2: Số cặp đường tròn: (9 × 8) : (2 × 1) = 36. Bước 3: Số giao điểm nhiều nhất: 36 × 2 = 72. Vậy có nhiều nhất 72 giao điểm."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 6",
-     "text": "Evaluate (tính) A = ∛(9 + 4√5) + ∛(9 − 4√5).",
+     "text": "Evaluate (tính) A = ∛(16 + 8√5) + ∛(16 − 8√5).",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 3. Nhận dạng: tổng hai căn bậc ba liên hợp ∛(a + √b) + ∛(a − √b). Ý tưởng: lập phương hai vế bằng (u + v)³ = u³ + v³ + 3uv(u + v); tích uv tính được vì (a + √b)(a − √b) = a² − b. Bước 1: Tích hai căn: ∛((9 + 4√5)(9 − 4√5)) = ∛(9² − (4√5)²) = ∛(81 − 80) = ∛(1) = 1. Bước 2: Lập phương: A³ = (9 + 4√5) + (9 − 4√5) + 3 × 1 × A = 18 + 3A. Bước 3: A³ − 3A − 18 = 0; thử lần lượt A = 1, 2, 3: A = 3 thoả vì 3³ − 3 × 3 − 18 = 27 − 9 − 18 = 0. Phân tích: (A − 3)(A² + 3A + 6) = 0; A² + 3A + 6 có Δ = 3² − 4 × 6 = −15 < 0 nên luôn dương. Vậy A = 3."
+      "text": "Đáp án: 2. Nhận dạng: tổng hai căn bậc ba liên hợp ∛(a + √b) + ∛(a − √b). Ý tưởng: lập phương hai vế bằng (u + v)³ = u³ + v³ + 3uv(u + v); tích uv tính được vì (a + √b)(a − √b) = a² − b. Bước 1: Tích hai căn: ∛((16 + 8√5)(16 − 8√5)) = ∛(16² − (8√5)²) = ∛(256 − 320) = ∛(−64) = −4. Bước 2: Lập phương: A³ = (16 + 8√5) + (16 − 8√5) + 3 × (−4) × A = 32 − 12A. Bước 3: A³ + 12A − 32 = 0; thử lần lượt A = 1, 2: A = 2 thoả vì 2³ + 12 × 2 − 32 = 8 + 24 − 32 = 0. Phân tích: (A − 2)(A² + 2A + 16) = 0; A² + 2A + 16 có Δ = 2² − 4 × 16 = −60 < 0 nên luôn dương. Vậy A = 2."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 7",
-     "text": "α and β are the two roots (nghiệm) of x² − 7x + 3 = 0. Find α⁴ + β⁴.",
+     "text": "Given that (x + 1) is a factor (thừa số) of 28x²⁰²³ + 2024x⁹ + a, find a.",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 1831. Nhận dạng: biểu thức đối xứng của hai nghiệm phương trình bậc hai. Ý tưởng: không giải; theo Viète, tổng S = −b/a, tích P = c/a, rồi viết biểu thức qua S và P. Bước 1: Δ = (−7)² − 4 × 3 = 37 > 0 nên phương trình có hai nghiệm phân biệt. Bước 2: S = α + β = 7, P = αβ = 3. Bước 3: α⁴ + β⁴ = (α² + β²)² − 2P² = (S² − 2P)² − 2P². Bước 4: α⁴ + β⁴ = (43)² − 2 × 3² = 1849 − 18 = 1831. Vậy α⁴ + β⁴ = 1831."
+      "text": "Đáp án: 2052. Nhận dạng: biết một nhân tử bậc nhất của đa thức, tìm hệ số. Ý tưởng: định lí nhân tử: (x − r) là nhân tử khi và chỉ khi giá trị của đa thức tại x = r bằng 0. Bước 1: Nhân tử (x + 1) ứng với x = −1. Bước 2: (−1)²⁰²³ = −1 (mũ lẻ), (−1)⁹ = −1 (mũ lẻ). Bước 3: Thay x = −1: 28 × (−1) + 2024 × (−1) + a = −28 − 2024 + a = 0, nên a = 2052. Vậy a = 2052."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 8",
-     "text": "The polynomial (đa thức) x⁴ + mx³ − 14x² + nx + 60 is divisible (chia hết) by x² − 5x + 6. Find m − n.",
+     "text": "Find the minimum (nhỏ nhất) value (giá trị) of B = (x + 6)(x + 7)(x + 8)(x + 9) + 1501.",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 15. Nhận dạng: đa thức chia hết cho một đa thức bậc hai phân tích được thành hai nhân tử bậc nhất. Ý tưởng: chia hết cho (x − r₁)(x − r₂) thì giá trị tại x = r₁ và x = r₂ đều bằng 0: được hệ hai ẩn m, n. Bước 1: x² − 5x + 6 = (x − 2)(x − 3), nên giá trị tại x = 2 và x = 3 bằng 0. Bước 2: Thay x = 2: 2⁴ + m × 2³ − 14 × 2² + n × 2 + 60 = 16 + 8m − 56 + 2n + 60 = 0; tức là 8m + 2n = −20, chia cho 2: 4m + n = −10 (1). Bước 3: Thay x = 3: 3⁴ + m × 3³ − 14 × 3² + n × 3 + 60 = 81 + 27m − 126 + 3n + 60 = 0; tức là 27m + 3n = −15, chia cho 3: 9m + n = −5 (2). Bước 4: Hệ số của n là 1 và 1, đã bằng nhau; trừ hai phương trình: −5m = −5, nên m = (−5) : (−5) = 1; thế vào (1): 4 × 1 + n = −10, nên n = −10 − 4 = −14. Bước 5: m − n = 1 − (−14) = 15. Vậy m − n = 15."
+      "text": "Đáp án: 1500. Nhận dạng: tích bốn thừa số mà các số cộng thêm cách đều nhau, hỏi giá trị nhỏ nhất. Ý tưởng: ghép thừa số đầu với cuối, hai thừa số giữa với nhau, hai tích chỉ khác nhau một hằng số. Bước 1: 6 + 9 = 7 + 8 = 15. (x + 6)(x + 9) = x² + 15x + 54, (x + 7)(x + 8) = x² + 15x + 56. Bước 2: Đặt t = x² + 15x + 54: B = t(t + 2) + 1501 = t² + 2t + 1 − 1 + 1501 = (t + 1)² + 1500. Bước 3: (t + 1)² ≥ 0, bằng 0 khi t = −1, tức là x² + 15x + 55 = 0 (có nghiệm vì 15² − 4 × 55 = 5 > 0). Bước 4: B ≥ 1500. Vậy giá trị nhỏ nhất của B là 1500."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 9",
-     "text": "Find the maximum (lớn nhất) value (giá trị) of A = −9 + 18x − x².",
+     "text": "Given x² − y² + 10x − 12y − 11 = (x − py + c)(x + py + d) with p > 0, find p + c + d.",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 72. Nhận dạng: tam thức bậc hai có hệ số của x² là −1 < 0, hỏi giá trị lớn nhất. Ý tưởng: gom A thành một bình phương nhân hệ số rồi cộng hằng số, vì bình phương luôn ≥ 0, từ đó đọc ra giá trị cực trị và chỗ đạt được. Bước 1: Đặt −1 làm thừa số chung của hai hạng tử chứa x: A = −(x² − 18x) − 9. Bước 2: x² − 18x = (x − 9)² − 81 (nửa hệ số của x là 18 : 2 = 9). Nên A = −[(x − 9)² − 81] − 9 = −(x − 9)² + 81 − 9 = 72 − (x − 9)². Bước 3: (x − 9)² ≥ 0, bằng 0 khi x − 9 = 0, tức là x = 9. Bước 4: Nhân (x − 9)² ≥ 0 với số âm thì đổi chiều: −(x − 9)² ≤ 0, nên A ≤ 72. Vậy giá trị lớn nhất của A là 72."
+      "text": "Đáp án: 11. Nhận dạng: đa thức hai biến có x², −y² (hệ số chính phương): đưa về hiệu hai bình phương. Ý tưởng: hoàn thành bình phương riêng phần x và phần y, phần hằng số vừa khớp, rồi dùng A² − B² = (A − B)(A + B). Bước 1: x² + 10x = (x + 5)² − 25; y² + 12y = (y + 6)² − 36. Bước 2: Biểu thức = (x + 5)² − 25 − [(y + 6)² − 36] − 11 = (x + 5)² − (y + 6)² (vì −25 + 36 − 11 = 0). Bước 3: (x + 5)² − (y + 6)² = [x + 5 − (y + 6)][x + 5 + y + 6] = (x − y − 1)(x + y + 11). So sánh: p = 1, c = −1, d = 11; p + c + d = 1 + (−1) + 11 = 11. Vậy p + c + d = 11."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 10",
-     "text": "Given x > 0 and x = 2 + 32/(4 + 32/(4 + 32/(4 + …))), find x.",
+     "text": "The numbers a, b, c satisfy (thoả mãn) the system: 5a + 6b + 4c = 43; 6a + 4b + 5c = 40; 4a + 5b + 6c = 52. Find a + b + c.",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 6. Nhận dạng: phân số liên tục vô hạn, phần mẫu lặp lại. Ý tưởng: thay phần lặp bằng ẩn, quy đồng ra phương trình bậc hai, chỉ lấy nghiệm dương. Bước 1: Số đứng đầu (2) khác số trong mẫu (4), nên đặt y = x − 2 = 32/(4 + 32/(4 + …)); mẫu lặp lại 4 + y, nên y = 32/(4 + y) với y > 0. Bước 2: Nhân chéo: y² + 4y − 32 = 0. Bước 3: Phân tích: 32 = 4 × 8 và 8 − 4 = 4, nên (y − 4)(y + 8) = 0. Bước 4: y > 0 nên y = 4; x = 2 + 4 = 6. Vậy x = 6."
+      "text": "Đáp án: 9. Nhận dạng: các phương trình dùng cùng một bộ hệ số, chỉ đổi chỗ. Ý tưởng: cộng tất cả các phương trình; mỗi ẩn gặp đủ các hệ số đúng một lần nên có cùng tổng hệ số. Bước 1: Hệ số của mỗi ẩn qua các phương trình là 4 + 5 + 6 = 15. Bước 2: Cộng vế: 15(a + b + c) = 43 + 40 + 52 = 135. Bước 3: a + b + c = 135 : 15 = 9. Vậy a + b + c = 9."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 11",
-     "text": "How many irreducible fractions (phân số tối giản) greater than (lớn hơn) 0 and less than (ít hơn) 1 have denominator (mẫu số) 643?",
+     "text": "Given x > 0 and x − 7 = 1/x, find x⁴ + 1/x⁴.",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 642. Nhận dạng: đếm phân số tối giản có mẫu cho trước. Ý tưởng: phân số a/643 (0 < a < 643) tối giản khi a và 643 không có ước chung nào lớn hơn 1. Bước 1: 643 là số nguyên tố, vì 643 không chia hết cho số nguyên tố nào không vượt quá 25 (25² = 625 ≤ 643 < 676). Bước 2: Mọi tử a từ 1 đến 642 đều không chia hết cho 643, nên nguyên tố cùng nhau với 643. Vậy có 642 phân số."
+      "text": "Đáp án: 2599. Nhận dạng: biết x − 1/x, hỏi x⁴ + 1/x⁴. Ý tưởng: bình phương hai vế; vì x × 1/x = 1 nên hạng tử ở giữa là một hằng số. Bước 1: Chuyển 7 sang phải, 1/x sang trái: x − 1/x = 7. Bước 2: (x − 1/x)² = x² − 2 × x × 1/x + 1/x² = x² + 1/x² − 2. Bước 3: x² + 1/x² − 2 = 7² = 49, nên x² + 1/x² = 49 + 2 = 51. Bước 4: Bình phương lần nữa: (x² + 1/x²)² = x⁴ + 1/x⁴ + 2, nên x⁴ + 1/x⁴ = 51² − 2 = 2601 − 2 = 2599. Vậy x⁴ + 1/x⁴ = 2599."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 12",
-     "text": "Given x > 0 and x² − 5x + 1 = 0, find x⁵ + 1/x⁵.",
+     "text": "Find the smallest (nhỏ nhất) number not less than (ít hơn) 7000 with exactly (đúng) 4 positive (dương) divisors (số chia).",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 2525. Nhận dạng: biết x + 1/x, hỏi x⁵ + 1/x⁵. Ý tưởng: lập phương hai vế; hạng tử giữa là 3 × x × 1/x × (x + 1/x), tính được. Bước 1: x ≠ 0 (thay x = 0 không thoả), chia hai vế cho x: x − 5 + 1/x = 0, tức là x + 1/x = 5. Bước 2: (x + 1/x)³ = x³ + 1/x³ + 3 × x × 1/x × (x + 1/x) = x³ + 1/x³ + 3(x + 1/x). Bước 3: 5³ = x³ + 1/x³ + 3 × 5, nên x³ + 1/x³ = 125 − 15 = 110. Bước 4: x² + 1/x² = 5² − 2 = 23; (x² + 1/x²)(x³ + 1/x³) = x⁵ + 1/x⁵ + x + 1/x, nên x⁵ + 1/x⁵ = 23 × 110 − 5 = 2525. Vậy x⁵ + 1/x⁵ = 2525."
+      "text": "Đáp án: 7003. Nhận dạng: tìm số có đúng 4 ước gần một mốc. Ý tưởng: số ước bằng tích các (số mũ + 1), mà 4 = 4 = 2 × 2 nên số đó có dạng p³ hoặc p × q. Bước 1: Dạng số có đúng 4 ước: p³ hoặc p × q (p, q là các số nguyên tố khác nhau). Bước 2: Bắt đầu từ 7000 đi lên. 7000 = 2³ × 5³ × 7 (32 ước); 7001 là số nguyên tố (2 ước); 7002 = 2 × 3² × 389 (12 ước). Bước 3: 7003 = 47 × 149, dạng p × q, có đúng 4 ước. Vậy số cần tìm là 7003."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 13",
-     "text": "Find the smallest (nhỏ nhất) number not less than (ít hơn) 2000 with exactly (đúng) 4 positive (dương) divisors (số chia).",
+     "text": "Find the smallest (nhỏ nhất) three-digit (có ba chữ số) number that leaves remainder (số dư) 2 when divided (chia) by 7 and remainder 8 when divided by 11.",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 2005. Nhận dạng: tìm số có đúng 4 ước gần một mốc. Ý tưởng: số ước bằng tích các (số mũ + 1), mà 4 = 4 = 2 × 2 nên số đó có dạng p³ hoặc p × q. Bước 1: Dạng số có đúng 4 ước: p³ hoặc p × q (p, q là các số nguyên tố khác nhau). Bước 2: Bắt đầu từ 2000 đi lên. 2000 = 2⁴ × 5³ (20 ước); 2001 = 3 × 23 × 29 (8 ước); 2002 = 2 × 7 × 11 × 13 (16 ước); 2003 là số nguyên tố (2 ước); 2004 = 2² × 3 × 167 (12 ước). Bước 3: 2005 = 5 × 401, dạng p × q, có đúng 4 ước. Vậy số cần tìm là 2005."
+      "text": "Đáp án: 107. Nhận dạng: một số chia cho hai số nguyên tố cùng nhau, biết hai số dư. Ý tưởng: thử các số chia 7 dư 2 tới khi gặp số chia 11 dư 8, rồi cộng thêm bội của 7 × 11. Bước 1: Các số chia 7 dư 2 (cộng dần 7): 2, 9, 16, 23, 30. Chia cho 11 lần lượt dư 2, 9, 5, 1, 8. Số 30 thoả mãn. Bước 2: 7 và 11 nguyên tố cùng nhau, BCNN là 7 × 11 = 77, nên mọi số như vậy có dạng 77 × t + 30. Bước 3: n ≥ 100 nên 77 × t ≥ 100 − 30 = 70; 70 : 77 = 0 (dư 70), t nhỏ nhất là 1 (n = 77 × 1 + 30 = 107). Vậy số cần tìm là 107."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 14",
-     "text": "48 buffaloes eat exactly (đúng) 48 bundles of hay: each standing buffalo eats 3, each lying one eats 2, and every 4 old buffaloes share 1 bundle; there is at least (ít nhất) one of each kind. How many possible distributions of the three kinds are there?",
+     "text": "Given 1/(a + 1/(b + 1/c)) = 15/22 where a, b, c are positive integers (số nguyên dương), find a + b + c.",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 2. Nhận dạng: bài toán ba ẩn, hai phương trình (tổng số con và tổng số bó / tiền), nghiệm nguyên dương. Ý tưởng: khử ẩn thứ ba được một phương trình hai ẩn, rồi thử các giá trị nguyên dương. Bước 1: Gọi số trâu đứng, trâu nằm, trâu già là a, b, c: a + b + c = 48 (1) và 3a + 2b + c/4 = 48 (2). Bước 2: Nhân (2) với 4: 12a + 8b + c = 192; trừ (1): 11a + 7b = 144. Bước 3: b = (144 − 11a)/7; b nguyên khi a chia 7 dư 1 (thử a = 1, 2, … tới a = 1: 144 − 11 = 133 = 7 × 19; a tăng thêm 7 thì 11a tăng thêm 77 = 7 × 11, vẫn chia hết cho 7); b ≥ 1 nên 11a ≤ 137, a ≤ 137/11: a = 1, 8. Bước 4: Giữ các bộ có c = 48 − a − b > 0 (c = 4 × (48 − 3a − 2b) nên tự chia hết cho 4): (a, b, c) = (1, 19, 28), (8, 8, 32). Bước 5: Có 2 cách. Vậy có 2 cách."
+      "text": "Đáp án: 10. Nhận dạng: phân số nhiều tầng, biết giá trị, tìm các số nguyên. Ý tưởng: nghịch đảo rồi tách phần nguyên, mỗi tầng lấy ra một số; phần còn lại luôn nhỏ hơn 1. Bước 1: Nghịch đảo: a + 1/(b + 1/c) = 22/15 = 1 + 7/15, mà 1/(b + 1/c) < 1, nên a = 1. Bước 2: 1/(b + 1/c) = 7/15, nghịch đảo: b + 1/c = 15/7 = 2 + 1/7, nên b = 2, c = 7. Bước 3: a + b + c = 1 + 2 + 7 = 10. Vậy a + b + c = 10."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 15",
-     "text": "Find the smallest (nhỏ nhất) three-digit (có ba chữ số) number x such that 9x − 59 is divisible (chia hết) by 23.",
+     "text": "Phuc has more than (nhiều hơn) 300 and fewer than (ít hơn) 400 students, an odd number (số lẻ). Putting 7 students in each of the rows (hàng) leaves 3 students over. What is the smallest (nhỏ nhất) possible number of students?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 119. Nhận dạng: tìm x biết 9x − 59 chia hết cho 23. Ý tưởng: tìm số dư của x khi chia cho 23 trước (thử các số chia 23 dư 13 tới số chia hết cho 9), rồi viết x = 23 × t + số dư. Bước 1: 59 chia 23 dư 13 (59 = 23 × 2 + 13), nên 9x chia 23 dư 13. Số 9x có dạng 23 × k + 13: thử 13, 36; 36 = 9 × 4 chia hết cho 9. Bước 2: Do đó x chia 23 dư 4 (từ x = 4), nên x = 23 × t + 4. Bước 3: 23 × t + 4 ≥ 100 nên 23 × t ≥ 96; 96 : 23 = 4 (dư 4), t nhỏ nhất là 5: x = 23 × 5 + 4 = 119. Vậy x = 119."
+      "text": "Đáp án: 311. Nhận dạng: số đồ chia cho 7 dư 3, là số lẻ trong một khoảng. Ý tưởng: gọi N là số cần tìm, viết N = 7 × t + 3, tìm t ở đầu khoảng nếu hỏi ít nhất, ở cuối khoảng nếu hỏi nhiều nhất, rồi chỉnh tính chẵn lẻ. Bước 1: Mỗi hàng 7 học sinh, thừa 3, nên N = 7 × t + 3 (t là số hàng). Bước 2: 300 < N < 400, tức là 301 ≤ N ≤ 399. 7 × t + 3 ≥ 301 nên 7 × t ≥ 298; 298 : 7 = 42 (dư 4), t nhỏ nhất là 43: N = 7 × 43 + 3 = 304. Bước 3: 304 là số chẵn; tiến thêm 7 (số lẻ) thì đổi tính chẵn lẻ: 304 + 7 = 311, là số lẻ. Vậy Phúc có ít nhất 311 học sinh."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 16",
-     "text": "Find the measure of one interior angle (góc trong) of a regular (đều) polygon (đa giác) with 24 sides (cạnh).",
+     "text": "Exactly (đúng) 350 diagonals (đường chéo) can be drawn in a convex (lồi) polygon (đa giác). Find the number of sides.",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 165. Nhận dạng: đa giác đều biết số cạnh, hỏi một góc trong. Ý tưởng: đổi sang góc ngoài, vì các góc ngoài của đa giác đều bằng nhau và có tổng 360°. Bước 1: Mỗi góc ngoài = 360° : 24 = 15°. Bước 2: Góc trong kề bù với góc ngoài: 180° − 15° = 165°. Vậy mỗi góc trong bằng 165°. Mẹo: thử lại bằng tổng góc trong (24 − 2) × 180° : 24 = 165°."
+      "text": "Đáp án: 28. Nhận dạng: biết số đường chéo, tìm số cạnh. Ý tưởng: đếm đường chéo đi ra từ mỗi đỉnh rồi chia 2, vì mỗi đường chéo có hai đầu. Bước 1: Gọi n là số cạnh; số đường chéo là n × (n − 3) : 2 = 350. Bước 2: Nhân hai vế với 2: n × (n − 3) = 350 × 2 = 700. Bước 3: Tìm hai số tự nhiên hơn kém nhau 3 có tích 700: 28 × 25 = 700, nên n = 28. Vậy đa giác có 28 cạnh. Mẹo: ước lượng n gần bằng căn bậc hai của 2 lần số đường chéo, rồi thử số lớn hơn một chút."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 17",
-     "text": "Line d passes through A(11; −14) and has slope (hệ số góc) 2/5. Find the x-coordinate (hoành độ) of its intersection (giao điểm) with the x-axis (trục hoành).",
+     "text": "Find the area (diện tích) of the region bounded by the y-axis (trục tung), the line 2x + 4y + 4 = 0 and the line y = 8.",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 46. Nhận dạng: biết một điểm và hệ số góc của đường thẳng. Ý tưởng: d có dạng y = ax + b với a là hệ số góc, thay toạ độ A để tìm b. Bước 1: d có dạng y = 2/5 × x + b. Bước 2: Thay A: −14 = 2/5 × 11 + b = 22/5 + b, nên b = −92/5. Bước 3: Giao với Ox khi y = 0: 2/5 × x = 92/5, x = 92/5 : 2/5 = 46. Vậy hoành độ giao điểm là 46."
+      "text": "Đáp án: 81. Nhận dạng: tam giác có hai cạnh nằm trên trục toạ độ (hoặc đường nằm ngang), cạnh còn lại là đường thẳng. Ý tưởng: tìm ba đỉnh: hai đỉnh trên Oy, một đỉnh là giao của hai đường thẳng, tam giác vuông tại giao điểm của Oy với đường thẳng song song Ox. Bước 1: Giao với Oy (x = 0): 4y = −4, y = −1; điểm (0; −1). Bước 2: Giao với y = 8: 2x = −4 − 32 = −36, x = −18. Bước 3: Cạnh trên Oy dài |−1 − 8| = 9, cạnh nằm ngang dài 18; diện tích = 9 × 18 : 2 = 81. Vậy diện tích là 81."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 18",
-     "text": "Quadrilateral (tứ giác) ABCD has diagonals (đường chéo) AC and BD perpendicular (vuông góc) at P. Given AB = 19, BC = 23, CD = 17, find DA.",
+     "text": "On the same segment (đoạn thẳng) AB and on the same side of it, a regular (đều) hexagon (hình lục giác), a regular pentagon (hình ngũ giác), a square (hình vuông), an equilateral triangle (hình tam giác đều) are drawn. At vertex (đỉnh) A: ∠1 is between the sides (cạnh) of the hexagon and the pentagon; ∠2 is between the sides of the pentagon and the square; ∠3 is between the sides of the square and the triangle (see the figure). Find ∠1 + ∠2 + ∠3 in degrees (độ).",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 11. Nhận dạng: tứ giác có hai đường chéo vuông góc, biết ba cạnh, hỏi cạnh thứ tư. Ý tưởng: quanh P có bốn tam giác vuông, Pytago cho AB² + CD² = BC² + DA² (cùng bằng PA² + PB² + PC² + PD²). Bước 1: AB² + CD² = 361 + 289 = 650. Bước 2: DA² = 650 − BC² = 650 − 529 = 121. Bước 3: DA = √121 = 11. Vậy DA = 11."
+      "text": "Đáp án: 60. Nhận dạng: các đa giác đều chung cạnh AB, góc tại A giữa cạnh của hai hình. Ý tưởng: cạnh của mỗi hình tạo với AB đúng một góc trong, nên góc giữa hai cạnh là hiệu hai góc trong. Bước 1: Góc trong = 180° − 360° : số cạnh: lục giác đều 120°; ngũ giác đều 108°; hình vuông 90°; tam giác đều 60°. Bước 2: ∠1 = 120° − 108° = 12°; ∠2 = 108° − 90° = 18°; ∠3 = 90° − 60° = 30°. Bước 3: ∠1 + ∠2 + ∠3 = 12° + 18° + 30° = 60°. Vậy ∠1 + ∠2 + ∠3 = 60°."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 19",
-     "text": "Triangle (hình tam giác) ABC has AB = 37, BC = 27, CA = 25. Given sin B : sin A = m/n in lowest terms (tối giản), find m + n.",
+     "text": "A triangle (hình tam giác) with sides 16, 19, 21 has area (diện tích) n√3. Find n.",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 52. Nhận dạng: biết ba cạnh, hỏi tỉ số sin của hai góc nhọn. Ý tưởng: hạ đường cao từ đỉnh còn lại xuống cạnh nối hai đỉnh của hai góc cần so sánh, đường cao là cạnh góc vuông của hai tam giác vuông chứa hai góc đó. Bước 1: Tam giác vuông CHB: sin B = CH : CB; tam giác vuông CHA: sin A = CH : CA. Bước 2: sin B : sin A = CA : CB = CA : BC = 25 : 27, tức m/n = 25/27. Bước 3: m = 25, n = 27; m + n = 25 + 27 = 52. Vậy kết quả là 52."
+      "text": "Đáp án: 84. Nhận dạng: biết ba cạnh, không có góc vuông, diện tích ra căn. Ý tưởng: hạ đường cao chia tam giác thành hai tam giác vuông chung đường cao, đặt ẩn cho một đoạn trên đáy rồi dùng Pytago hai lần. Bước 1: Gọi tam giác ABC có BC = 21, AB = 16, CA = 19. Hạ đường cao AH xuống BC, đặt BH = x thì CH = 21 − x. Bước 2: Pytago trong hai tam giác vuông ABH và ACH: AH² = 16² − x² và AH² = 19² − (21 − x)². Bước 3: 256 − x² = 361 − (441 − 42x + x²) = 361 − 441 + 42x − x². Hai vế cùng có − x², bỏ đi: 42x = 256 + 441 − 361 = 336, nên x = 336 : 42 = 8. Bước 4: AH² = 256 − 8² = 256 − 64 = 192 = 64 × 3, nên AH = 8√3. Bước 5: Diện tích S = BC × AH : 2 = 21 × 8√3 : 2 = 84√3. Bước 6: So với n√3: n = 84. Vậy n = 84."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 20",
-     "text": "Find the area (diện tích) of quadrilateral (tứ giác) ABCD with A(−6; −4), B(6; 7), C(7; 6), D(−5; −9).",
+     "text": "Triangle (hình tam giác) ABC has angle (góc) A = 45°, angle B = 105° and BC = 4√2 cm. Find the length (chiều dài) of AB.",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 49. Nhận dạng: tứ giác lồi cho bằng toạ độ bốn đỉnh, mỗi đỉnh nằm trên một cạnh của hình chữ nhật bao quanh. Ý tưởng: vẽ hình chữ nhật có cạnh song song hai trục bao quanh hình, rồi trừ các tam giác vuông ở góc (phần thừa). Bước 1: Hình chữ nhật bao quanh: x từ −6 đến 7 (rộng 13), y từ −9 đến 7 (cao 16); diện tích 13 × 16 = 208. Bước 2: Phần thừa là các tam giác vuông dựng trên từng cạnh: cạnh AB: 12 × 11 : 2 = 66, cạnh BC: 1 × 1 : 2 = 0,5, cạnh CD: 12 × 15 : 2 = 90, cạnh DA: 1 × 5 : 2 = 2,5. Bước 3: Diện tích = 208 − (66 + 0,5 + 90 + 2,5) = 208 − 159 = 49. Vậy diện tích là 49."
+      "text": "Đáp án: 4. Nhận dạng: biết hai góc và một cạnh của tam giác, cần một cạnh khác. Ý tưởng: hạ đường cao BH xuống AC để có hai tam giác vuông chung cạnh BH, rồi dùng sin của góc nhọn. Bước 1: Góc C = 180° − 45° − 105° = 30°. Bước 2: Góc A, góc C nhọn nên H nằm giữa A và C. Tam giác vuông BHC: BH = BC × sin C = 4√2 × 1/2 = 2√2 (sin 30° = 1/2). Bước 3: Tam giác vuông BHA: BH = AB × sin A, nên AB = BH : sin A = 2√2 : √2/2 = 4 (cm) (sin 45° = √2/2). Vậy AB = 4 cm."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 21",
-     "text": "Real numbers x, y satisfy (thoả mãn) y² + x² + 18y = −2x − 82. Find x − y.",
+     "text": "How many integer (số nguyên) values (giá trị) of x satisfy (thoả mãn) x² − 13 < 12x?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 8. Nhận dạng: phương trình có hai ẩn, có x² và y², gom được thành tổng hai bình phương bằng 0. Ý tưởng: tổng các số không âm bằng 0 thì từng số bằng 0. Bước 1: Chuyển hết sang vế trái: x² + 2x + y² + 18y + 82 = 0. Bước 2: Nửa hệ số của x là 2 : 2 = 1, nửa hệ số của y là 18 : 2 = 9; tách 82 = 1² + 9² = 1 + 81. Gom: (x² + 2x + 1) + (y² + 18y + 81) = 0, tức là (x + 1)² + (y + 9)² = 0. Bước 3: Hai bình phương đều ≥ 0, tổng bằng 0 nên x + 1 = 0 và y + 9 = 0: x = −1, y = −9. Bước 4: x − y = −1 − (−9) = 8. Vậy x − y = 8."
+      "text": "Đáp án: 13. Nhận dạng: bất phương trình bậc hai, đếm nghiệm nguyên. Ý tưởng: đưa về dạng x² + bx + c < 0, phân tích (x − r₁)(x − r₂); tích âm khi hai thừa số trái dấu, tức là x nằm giữa hai nghiệm. Bước 1: Chuyển vế: x² − 12x − 13 < 0. Bước 2: Phân tích: (x + 1)(x − 13) < 0, nên −1 < x < 13. Bước 3: Các số nguyên thoả mãn: 0, 1, …, 12. Bước 4: Đếm: 12 − 0 + 1 = 13 số. Vậy có 13 số."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 22",
-     "text": "There are 4 orange flags, 3 purple flags and 4 white flags; items of the same colour are identical. In how many ways (cách) can all of them be put in a row (hàng)?",
+     "text": "There are 2 white hats, 4 red hats and 6 pink hats; items of the same colour are identical. In how many ways (cách) can all of them be put in a row (hàng)?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 11550. Nhận dạng: xếp hàng các vật, vật cùng màu giống nhau. Ý tưởng: chọn chỗ cho từng màu (màu ít trước), chỗ còn lại cho màu cuối, rồi nhân. Bước 1: Có 4 + 3 + 4 = 11 chỗ trong hàng. Bước 2: Chọn 3 chỗ trong 11 chỗ cho lá cờ tím: (11 × 10 × 9) : (3 × 2 × 1) = 165 cách. 11 × 10 × 9 là chọn lần lượt 3 chỗ có thứ tự; thứ tự chọn không quan trọng nên chia cho 3 × 2 × 1. Bước 3: Chọn 4 chỗ trong 8 chỗ còn lại cho lá cờ cam: (8 × 7 × 6 × 5) : (4 × 3 × 2 × 1) = 70 cách. Bước 4: 4 chỗ còn lại cho lá cờ trắng: 1 cách. Nhân: 165 × 70 = 11550. Vậy có 11550 cách. Mẹo: cũng bằng 11! : (4! × 3! × 4!), chia cho số cách đổi chỗ các vật cùng màu."
+      "text": "Đáp án: 13860. Nhận dạng: xếp hàng các vật, vật cùng màu giống nhau. Ý tưởng: chọn chỗ cho từng màu (màu ít trước), chỗ còn lại cho màu cuối, rồi nhân. Bước 1: Có 2 + 4 + 6 = 12 chỗ trong hàng. Bước 2: Chọn 2 chỗ trong 12 chỗ cho chiếc mũ trắng: (12 × 11) : (2 × 1) = 66 cách. 12 × 11 là chọn lần lượt 2 chỗ có thứ tự; thứ tự chọn không quan trọng nên chia cho 2 × 1. Bước 3: Chọn 4 chỗ trong 10 chỗ còn lại cho chiếc mũ đỏ: (10 × 9 × 8 × 7) : (4 × 3 × 2 × 1) = 210 cách. Bước 4: 6 chỗ còn lại cho chiếc mũ hồng: 1 cách. Nhân: 66 × 210 = 13860. Vậy có 13860 cách. Mẹo: cũng bằng 12! : (2! × 4! × 6!), chia cho số cách đổi chỗ các vật cùng màu."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 23",
-     "text": "Count the 4-digit (có bốn chữ số) numbers that have digit (chữ số) sum (tổng) 3. How many are there?",
+     "text": "Count the 3-digit (có ba chữ số) numbers that have at least (ít nhất) one even (chẵn) digit (chữ số). How many are there?",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 10. Nhận dạng: đếm số có 4 chữ số mà tổng các chữ số bằng 3. Ý tưởng: hạ hàng đầu đi 1 để mọi chữ số đều ≥ 0, rồi coi như chia bi: xếp bi và vách ngăn thành hàng. Bước 1: Gọi các chữ số là a, b, c, d (a ≥ 1): a + b + c + d = 3. Đặt a = 1 + f (f ≥ 0): f + b + c + d = 3 − 1 = 2. Bước 2: Mỗi bộ số ứng với một cách xếp 2 viên bi và 3 vách thành hàng 2 + 3 = 5 chỗ (số bi giữa hai vách là một chữ số). Mọi chữ số đều không quá 3 < 10 nên bộ nào cũng hợp lệ. Bước 3: Chọn 3 chỗ đặt vách trong 5 chỗ: (5 × 4) : (2 × 1) = 10. Vậy có 10 số."
+      "text": "Đáp án: 775. Nhận dạng: đếm số có 3 chữ số có ít nhất một chữ số chẵn. Ý tưởng: đếm phần bù: lấy tất cả các số trừ đi các số không thoả. Bước 1: Số có 3 chữ số đi từ 100 đến 999: 999 − 100 + 1 = 900 số. Bước 2: Số mọi chữ số đều lẻ: mọi hàng là chữ số lẻ (1, 3, 5, 7, 9): mỗi hàng 5 cách. Có 5 × 5 × 5 = 125 số. Bước 3: Trừ: 900 − 125 = 775. Vậy có 775 số. Mẹo: \"ít nhất một\" có nhiều trường hợp, còn phần bù chỉ có một trường hợp."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 24",
-     "text": "How many ordered 4-tuples of integers (a, b, c, d), each greater than (lớn hơn) 2, satisfy (thoả mãn) a + b + c + d = 15?",
+     "text": "There are 12 cards numbered 1, 2, …, 12. Two cards are drawn one after another without replacement. Find the probability (xác suất) that the product (tích) of the two numbers is even (chẵn). Write this probability as a fraction (phân số) a/b in lowest terms (tối giản). Find a + b.",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 20. Nhận dạng: đếm bộ 4 số (có thứ tự) có tổng cho trước, mỗi số lớn hơn một số cho trước. Ý tưởng: bớt trước phần bắt buộc để đưa về bộ 4 số nguyên dương, rồi đặt vách vào khe. Bước 1: Mỗi số lớn hơn 2 nghĩa là mỗi số ≥ 3. Đặt số mới bằng số cũ trừ 2 (vd a' = a − 2), số mới nào cũng ≥ 1. Bước 2: Tổng các số mới: 15 − 4 × 2 = 7. Coi mỗi đơn vị là một viên bi. Bước 3: Xếp 7 viên bi thành hàng: có 7 − 1 = 6 khe giữa hai viên bi liền nhau. Đặt 4 − 1 = 3 vách vào 3 khe khác nhau thì được 4 phần, phần nào cũng có ít nhất 1. Bước 4: Chọn 3 khe trong 6 khe: (6 × 5 × 4) : (3 × 2 × 1) = 20 cách. Vậy có 20 bộ."
+      "text": "Đáp án: 39. Nhận dạng: rút lần lượt hai thẻ, xét tích chẵn. Ý tưởng: tích lẻ chỉ khi cả hai số đều lẻ nên đếm phần bù. Bước 1: Rút lần lượt có thứ tự: 12 × 11 = 132 kết quả. Có 6 số lẻ, 6 số chẵn. Bước 2: Cả hai lẻ: 6 × 5 = 30. Tích chẵn: 132 − 30 = 102. Bước 3: Xác suất: 102/132 = 17/22. Bước 4: Xác suất là 17/22, nên a = 17, b = 22, a + b = 17 + 22 = 39. Vậy a + b = 39."
      }
     },
     {
      "@type": "Question",
      "name": "Câu 25",
-     "text": "Roll a six-sided die (xúc xắc) 3 times (lần) in a row. How many ordered outcomes (kết quả) are there in which the product (tích) of the three numbers is at least (ít nhất) 150?",
+     "text": "Given x, y are positive integers (số nguyên dương) with 3x + 8y = 862, find the greatest (lớn nhất) value (giá trị) of x − y.",
      "eduQuestionType": "Flashcard",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đáp án: 7. Nhận dạng: đếm kết quả gieo ba xúc xắc có tích lớn. Ý tưởng: liệt kê bộ không kể thứ tự (x ≥ y ≥ z) có tích đủ lớn, rồi đếm số cách đổi thứ tự của mỗi bộ. Bước 1: Có 6 × 6 × 6 = 216 kết quả. Bước 2: Bộ ba số giống nhau có 1 thứ tự, hai số giống nhau có 3, ba số khác nhau có 3 × 2 × 1 = 6. Bước 3: x = 6, y = 6 cần 6 × 6 × z ≥ 150, nên z từ 5 tới 6: (6, 6, 6) có 1 cách, (6, 6, 5) có 3 cách. Bước 4: x = 6, y = 5 cần 6 × 5 × z ≥ 150, nên z = 5: (6, 5, 5) có 3 cách. Bước 5: Cộng lại: 1 + 3 + 3 = 7. Vậy có 7 kết quả."
+      "text": "Đáp án: 280. Nhận dạng: phương trình bậc nhất hai ẩn nghiệm nguyên, tìm cực trị của một biểu thức bậc nhất. Ý tưởng: rút y theo x, điều kiện y nguyên cho x cách đều nhau; biểu thức cần tìm tăng (hoặc giảm) theo x nên đạt cực trị ở x lớn nhất hoặc nhỏ nhất. Bước 1: y = (862 − 3x)/8; y nguyên khi 862 − 3x chia hết cho 8, tức là x chia 8 dư 2 (thử x = 2: 862 − 6 = 856 = 8 × 107). Bước 2: y ≥ 1 nên 3x ≤ 854, x ≤ 854/3; x ≥ 1; x = 2, 10, 18, …, 282. Bước 3: x − y = (8x − (862 − 3x))/8 = (11x − 862)/8, tăng khi x tăng, nên giá trị lớn nhất đạt khi x lớn nhất: x = 282, y = 2. Bước 4: x − y = 282 − 2 = 280. Vậy giá trị lớn nhất là 280."
      }
     }
    ]
@@ -416,7 +416,7 @@
      "name": "Làm đề thi thử TIMO lớp 9 online ở đâu?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Trên Cú Pi Math (cupimath.com/app): mỗi lần thi là một đề TIMO mới theo cấu trúc đã công bố, có bấm giờ, chấm điểm theo luật của cuộc thi và lời giải từng câu sau khi nộp bài."
+      "text": "Bấm “Làm đề này online” ở đầu trang: làm đúng đề này, có bấm giờ, không cần tài khoản. Đăng nhập app Cú Pi Math thì mỗi lần thi là một đề TIMO mới theo cấu trúc đã công bố, có lời giải từng câu sau khi nộp bài."
      }
     },
     {
@@ -448,7 +448,7 @@
      "name": "Ôn dạng bài nào trước khi thi TIMO vòng quốc gia lớp 9?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Đề chia đều 5 mảng nên cần ôn đủ cả 5, không bỏ mảng nào. Mỗi mảng có các dạng như: Chuồng bồ câu; Căn thức; Phân số tối giản; Góc; Hằng đẳng thức."
+      "text": "Đề chia đều 5 mảng nên cần ôn đủ cả 5, không bỏ mảng nào. Mỗi mảng có các dạng như: Dãy liên tiếp; Căn thức; Hằng đẳng thức; Góc; Bất phương trình."
      }
     }
    ]
@@ -489,24 +489,29 @@
     <span class="kicker">Đề thi TIMO vòng quốc gia</span>
     <h1>Đề thi TIMO vòng quốc gia lớp 9 2026 có đáp án và lời giải chi tiết</h1>
     <p>Đề thi thử TIMO vòng quốc gia lớp 9 2026 có đáp án và lời giải: 25 câu, 90 phút, theo cấu trúc đã công bố. Vòng quốc gia thi ngày 06/12/2026.</p>
-    <div class="page-meta"><span>Cập nhật: 24/12/2026</span><span>Biên soạn: đội ngũ Cú Pi Math</span></div>
+    <div class="page-meta"><span>Cập nhật: 27/12/2026</span><span>Biên soạn: đội ngũ Cú Pi Math</span></div>
   </div>
 </section>
 
 <div class="wrap">
 <article class="prose prose-wide">
-<p>Đề thi thử <b>TIMO lớp 9</b> (vòng quốc gia) do Cú Pi Math biên soạn theo cấu trúc đã công bố: 25 câu, làm trong <b>90 phút</b>, ngôn ngữ đề: tiếng Anh (có chú thích tiếng Việt cho từ khoá). Mỗi câu có đáp án và lời giải chi tiết bằng tiếng Việt — bấm “Đáp án và lời giải” dưới từng câu, hoặc xem <a href="#dap-an">bảng đáp án</a> cuối trang.</p>
+<p>Đề thi thử <b>TIMO lớp 9</b> (vòng quốc gia) do Cú Pi Math biên soạn theo cấu trúc và dạng bài của đề thật: 25 câu, làm trong <b>90 phút</b>, ngôn ngữ đề: tiếng Anh (có chú thích tiếng Việt cho từ khoá). Mỗi câu có đáp án và lời giải chi tiết bằng tiếng Việt — bấm “Đáp án và lời giải” dưới từng câu, hoặc xem <a href="#dap-an">bảng đáp án</a> cuối trang.</p>
 <p class="note">Cách tính điểm: 5 câu tư duy logic × 4 điểm; 5 câu số học &amp; đại số × 4 điểm; 5 câu lý thuyết số × 4 điểm; 5 câu hình học × 4 điểm; 5 câu tổ hợp × 4 điểm. Không trừ điểm khi làm sai. Tối đa 100 điểm. Xem chi tiết cấu trúc đề và mức giải tại <a href="/thi-timo/">trang thi TIMO</a>.</p>
+<div class="exam-actions">
+<a class="btn" href="/app/quiz?mode=exam&amp;contest=timo&amp;round=quocgia&amp;grade=9&amp;src=public" data-track="de-timo-quocgia-9">Làm đề này online</a>
+<a class="btn btn-ghost" href="/trial/open/pdf/timo-9-quocgia.pdf" download data-track="de-timo-quocgia-9-pdf">Tải đề PDF</a>
+</div>
+<p class="note">Không cần tài khoản: làm online và file PDF (kèm trang đáp án) đúng đề 25 câu của trang này.</p>
 <p><b>Lịch vòng quốc gia TIMO mùa 2026–2027:</b> thi 06/12/2026, thi tập trung; đăng ký đến 04/11/2026. Lịch có thể đổi, xem <a href="/thi-timo/">trang thi TIMO</a> và <a href="/lich-thi/">lịch thi các cuộc thi</a>.</p>
 <p>Thi xong, xem <a href="/tra-cuu-diem-thi/lich-cong-bo-diem-timo/">lịch công bố điểm TIMO</a> để biết khi nào có kết quả từng vòng.</p>
 <h2 id="tra-loi-nhanh">Trả lời nhanh: đề TIMO vòng quốc gia lớp 9</h2>
 <ul class="quick-answers"><li><b>Đề thi TIMO vòng quốc gia lớp 9 có bao nhiêu câu, làm trong bao lâu?</b> 25 câu, 90 phút, tối đa 100 điểm.</li><li><b>Đề TIMO vòng quốc gia lớp 9 tính điểm thế nào?</b> Đề gồm 25 câu × 4 điểm, tối đa 100 điểm. Làm sai không bị trừ điểm.</li><li><b>Đề TIMO vòng quốc gia lớp 9 bằng tiếng Việt hay tiếng Anh?</b> Tiếng Anh. Trên Cú Pi Math, đề tiếng Anh có chú thích tiếng Việt cho từ khoá.</li><li><b>Xét giải TIMO vòng quốc gia thế nào?</b> Mốc giải trong đề thi thử Cú Pi Math: Huy chương Vàng từ 80 điểm; Huy chương Bạc từ 60 điểm; Huy chương Đồng từ 40 điểm; Giải Khuyến khích từ 20 điểm (đề tối đa 100 điểm).</li><li><b>Khi nào thi TIMO vòng quốc gia?</b> Theo lịch mùa 2026–2027: vòng quốc gia: thi 06/12/2026, đăng ký đến 04/11/2026. Ban tổ chức có thể đổi lịch.</li><li><b>Khi nào có điểm TIMO vòng quốc gia?</b> Theo ban tổ chức: vòng quốc gia (thi 06/12/2026) dự kiến 2–3 tuần sau ngày thi, tức khoảng 20–27/12/2026.</li></ul>
 <h2>Đề TIMO lớp 9 có gì đáng chú ý?</h2>
-<p>Đề gồm 25 câu làm trong 90 phút, trung bình khoảng 3,6 phút cho mỗi câu. Đề trải trên 25 dạng bài khác nhau, không dạng nào lặp lại; mảng chiếm nhiều câu nhất là số học (32%).</p>
+<p>Đề gồm 25 câu làm trong 90 phút, trung bình khoảng 3,6 phút cho mỗi câu. Đề trải trên 25 dạng bài khác nhau, không dạng nào lặp lại; mảng chiếm nhiều câu nhất là số học (36%).</p>
 <p>Mốc giải trong đề thi thử Cú Pi Math: Huy chương Vàng từ 80 điểm; Huy chương Bạc từ 60 điểm; Huy chương Đồng từ 40 điểm; Giải Khuyến khích từ 20 điểm (đề tối đa 100 điểm).</p>
 <p>Ghi chú về đề: 5 mảng × 5 câu, chỉ ghi đáp số. Mốc giải 80/60/40/20 điểm.</p>
 <p>So với <a href="/de-thi-timo/vong-quoc-gia/lop-8/">đề lớp 8</a> có 25 câu, 90 phút: đề lớp 9 cùng số câu và cùng thời gian.</p>
-<p>Trước khi làm đề, bé nên ôn các dạng bài ở <a href="/toan-thcs/lop-9/">Toán lớp 9</a>. Thi xong, bố mẹ tra điểm tại <a href="/tra-cuu-diem-thi/">trang tra cứu điểm thi TIMO</a>. Tài khoản miễn phí được thi thử 1 đề đủ mỗi tuần; các gói khác xem ở <a href="/chinh-sach-gia.html">chính sách về giá</a>.</p><p class="pdf-dl"><a class="btn btn-ghost" href="/de-thi-timo/vong-quoc-gia/lop-9/de-thi-timo-vong-quoc-gia-lop-9.pdf" download data-track="de-timo-quocgia-9-pdf">Tải đề PDF (in được, kèm đáp án)</a></p>
+<p>Trước khi làm đề, bé nên ôn các dạng bài ở <a href="/toan-thcs/lop-9/">Toán lớp 9</a>. Thi xong, bố mẹ tra điểm tại <a href="/tra-cuu-diem-thi/">trang tra cứu điểm thi TIMO</a>. Tài khoản miễn phí được thi thử 1 đề đủ mỗi tuần; các gói khác xem ở <a href="/chinh-sach-gia.html">chính sách về giá</a>.</p>
 <h2>Đề thi thật TIMO vòng quốc gia 2026-2027</h2>
 <p>Cú Pi Math hiện có đề thật TIMO vòng quốc gia 2026-2027 cho mầm non đến lớp 7; lớp 9 chưa có, bé luyện bằng đề thi thử bên dưới.</p>
 <h2>Cấu trúc đề TIMO vòng quốc gia lớp 9</h2>
@@ -514,231 +519,223 @@
 <div class="table-wrap"><table class="wide"><thead><tr><th scope="col">Mảng</th><th scope="col">Vị trí trong đề</th><th scope="col">Số câu</th><th scope="col">Điểm mỗi câu</th><th scope="col">Dạng câu</th></tr></thead><tbody><tr><th scope="row">Tư duy logic</th><td>Câu 1–5</td><td>5</td><td>4</td><td>Điền đáp số</td></tr><tr><th scope="row">Số học &amp; Đại số</th><td>Câu 6–10</td><td>5</td><td>4</td><td>Điền đáp số</td></tr><tr><th scope="row">Lý thuyết số</th><td>Câu 11–15</td><td>5</td><td>4</td><td>Điền đáp số</td></tr><tr><th scope="row">Hình học</th><td>Câu 16–20</td><td>5</td><td>4</td><td>Điền đáp số</td></tr><tr><th scope="row">Tổ hợp</th><td>Câu 21–25</td><td>5</td><td>4</td><td>Điền đáp số</td></tr></tbody></table></div>
 <h2>Các dạng bài hay gặp ở TIMO vòng quốc gia lớp 9</h2>
 <p>Dưới đây là các dạng bài trong đề thi thử TIMO vòng quốc gia lớp 9 của Cú Pi Math, chia theo mảng. Mỗi dạng đều có bài giảng trong <a href="/toan-thcs/lop-9/">Toán lớp 9</a>.</p>
-<ul><li><b>Tư duy logic:</b> Chuồng bồ câu, Trung bình cộng &amp; thống kê, Chữ số đổi chỗ, Tỉ số, Trường hợp xấu nhất</li><li><b>Số học &amp; Đại số:</b> Căn thức, Phương trình bậc hai, Đa thức, Cực trị, Phương trình lặp</li><li><b>Lý thuyết số:</b> Phân số tối giản, Hằng đẳng thức, Ước số, Nghiệm nguyên, Chia có dư</li><li><b>Hình học:</b> Góc, Toạ độ, Tam giác biết ba cạnh, Lượng giác</li><li><b>Tổ hợp:</b> Hằng đẳng thức, Xếp hàng, Lập số, Chia kẹo, Xác suất 1 · Xúc xắc</li></ul>
+<ul><li><b>Tư duy logic:</b> Dãy liên tiếp, Trung bình cộng &amp; thống kê, Chữ số đổi chỗ, Trường hợp xấu nhất, Điểm &amp; đường tròn</li><li><b>Số học &amp; Đại số:</b> Căn thức, Đa thức, Cực trị, Hệ phương trình</li><li><b>Lý thuyết số:</b> Hằng đẳng thức, Ước số, Chia có dư, Phương trình lặp</li><li><b>Hình học:</b> Góc, Toạ độ, Tam giác biết ba cạnh, Lượng giác</li><li><b>Tổ hợp:</b> Bất phương trình, Xếp hàng, Lập số, Xác suất 2 · Rút thẻ &amp; phần bù, Nghiệm nguyên</li></ul>
 <p>Lớp trước: <a href="/de-thi-timo/vong-quoc-gia/lop-8/">đề TIMO vòng quốc gia lớp 8</a>. Xem thêm <a href="/de-thi-timo/vong-quoc-gia/">tổng hợp đề TIMO vòng quốc gia theo lớp</a>, <a href="/de-thi/">đề thi Toán quốc tế có đáp án</a> và <a href="/thi-timo/">cấu trúc, lịch thi TIMO</a>.</p>
-
-<aside class="cta-box">
-  <div>
-    <h2>Làm đề TIMO lớp 9 có bấm giờ</h2>
-    <p>Thi online có đồng hồ đếm ngược, chấm điểm theo luật cuộc thi và ước tính mức giải; mỗi lần thi là một đề mới.</p>
-  </div>
-  <a class="btn" href="/app/quiz?mode=exam&amp;grade=9&amp;round=quocgia&amp;contest=timo&amp;src=seo" data-track="de-timo-quocgia-9">Cho con học thử ngay
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-</aside>
-
 <h2>Phần 1: Tư duy logic <small>(5 câu × 4 điểm)</small></h2>
 <ol class="questions" start="1">
 <li class="q" id="cau-1">
   <div class="q-head"><span class="q-n">Câu 1</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">There are 21 cards numbered 1, 2, …, 21. What is the least (ít nhất) number of cards to draw to be sure of two cards whose numbers differ by 2?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">There are 10 two-digit (có hai chữ số) natural numbers (số tự nhiên) in a row (hàng), increasing by 1. The first and the last are perfect squares (số chính phương). Find their sum (tổng).</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 1</summary>
-    <p><b>Đáp án: 12</b></p>
-    <p>Nhận dạng: chắc chắn có hai số hơn kém nhau 2;<br>tìm tập lớn nhất không có cặp nào như vậy.<br>Ý tưởng: chia các số theo số dư khi chia cho 2;<br>mỗi dãy r, r + 2, r + 4, … chỉ được chọn các số không đứng cạnh nhau.<br>Bước 1: Có 2 dãy (số dư 0 tới 1);<br>hai số hơn kém 2 luôn cùng dãy và đứng cạnh nhau trong dãy.<br>Bước 2: Dãy L số chọn nhiều nhất (L + 1) : 2 số (bỏ phần lẻ), lấy cách một số: 1 dãy dài 11 số chọn được 6;<br>1 dãy dài 10 số chọn được 5.<br>Bước 3: Nhiều nhất chọn được 6 + 5 = 11 số mà không có cặp hơn kém 2.<br>Bước 4: Bốc thêm 1 thẻ thì chắc chắn có cặp: 11 + 1 = 12.<br>Vậy cần bốc ít nhất 12 thẻ.</p>
+    <p><b>Đáp án: 205</b></p>
+    <p>Nhận dạng: dãy số tự nhiên liên tiếp, số đầu và số cuối là chính phương, số chữ số cho trước.<br>Ý tưởng: hiệu hai số chính phương bằng số số hạng trừ 1, phân tích thành hai thừa số cùng chẵn lẻ.<br>Bước 1: Gọi a × a là số đầu, b × b là số cuối (a, b nguyên dương, b &gt; a).<br>10 số liên tiếp nên b × b − a × a = 10 − 1 = 9.<br>Bước 2: Phân tích (b − a) × (b + a) = 9;<br>hai thừa số cùng chẵn lẻ.<br>Các cặp: 1 × 9: a = (9 − 1) : 2 = 4, b = (9 + 1) : 2 = 5, hai số 16 và 25 (hai chữ số, nhận);<br>3 × 3: a = 0, loại (a phải nguyên dương).<br>Bước 3: Chỉ cặp a = 4, b = 5 thoả: số đầu 16, số cuối 25.<br>Bước 4: Tổng 10 số cách đều: 10 × (16 + 25) : 2 = 205.<br>Vậy tổng bằng 205.<br>Mẹo: hai thừa số b − a và b + a luôn cùng chẵn lẻ.</p>
   </details>
 </li>
 <li class="q" id="cau-2">
   <div class="q-head"><span class="q-n">Câu 2</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">The numbers 1, 2, …, n are written on a board and one of them is erased. The mean (trung bình cộng) of the remaining (còn lại) numbers is 58 111/116. Which number was erased?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">There are 80 integers (số nguyên) whose mean (trung bình cộng), median (trung vị) and (unique) mode all equal (bằng nhau) 76, and whose range (largest minus smallest) is 11. Find the largest (lớn nhất) possible value (giá trị) of the largest of these 80 numbers.</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 2</summary>
-    <p><b>Đáp án: 64</b></p>
-    <p>Nhận dạng: các số liên tiếp từ 1 đến n bị xoá một số, cho trung bình các số còn lại, tìm số bị xoá.<br>Ý tưởng: chặn n bằng hai trường hợp xoá số lớn nhất và nhỏ nhất, dùng mẫu số của trung bình để chọn n, rồi lấy tổng trừ đi.<br>Bước 1: Xoá số k thì còn n − 1 số có trung bình 58 111/116 = 6839/116.<br>Xoá n thì trung bình nhỏ nhất là n : 2;<br>xoá 1 thì lớn nhất là (n + 2) : 2.<br>Bước 2: Nên n : 2 ≤ 6839/116 ≤ (n + 2) : 2, tức 6723/58 ≤ n ≤ 6839/58, n là một trong 116, 117.<br>Bước 3: Trung bình có mẫu số 116 (đã tối giản) nên n − 1 chia hết cho 116: 116 − 1 = 115 (không), 117 − 1 = 116 (chia hết).<br>Vậy n = 117.<br>Bước 4: Tổng còn lại: 6839/116 × 116 = 6839;<br>tổng cả dãy 1 + … + 117 = 117 × 118 : 2 = 6903.<br>Bước 5: Số bị xoá: 6903 − 6839 = 64.<br>Vậy số bị xoá là 64.<br>Mẹo: tổng 1 + 2 + … + n = n × (n + 1) : 2.</p>
+    <p><b>Đáp án: 86</b></p>
+    <p>Nhận dạng: cho trung bình, trung vị, mốt và khoảng giá trị của một dãy số nguyên, hỏi giá trị lớn nhất có thể của số lớn nhất.<br>Ý tưởng: dùng trung bình để chặn một đầu của khoảng, rồi dựng một ví dụ thoả cả bốn điều kiện để chứng tỏ giá trị đó đạt được.<br>Bước 1: Gọi a là số nhỏ nhất, b là số lớn nhất: b = a + 11.<br>Trung bình 76 mà các số không đều bằng nhau nên a &lt; 76, a ≤ 75.<br>Bước 2: Do đó b = a + 11 ≤ 75 + 11 = 86.<br>Vậy b không lớn hơn 86.<br>Bước 3: Dựng ví dụ cho b = 86: 86 cao hơn trung bình 76 là 10, mỗi số 75 thấp hơn trung bình 1 nên cần 10 số 75 để bù.<br>Vậy dãy gồm một số 86, 10 số 75 (= 86 − 11) và 69 số 76.<br>Bước 4: Kiểm: tổng = 86 + 10 × 75 + 69 × 76 = 6080 = 80 × 76, trung bình 76;<br>số 76 xuất hiện 69 lần, nhiều nhất nên là mốt duy nhất;<br>hai số giữa (thứ 40 và 41) đều là 76 nên trung vị 76.<br>Vậy đáp án là 86.<br>Mẹo: chặn số nhỏ nhất nhờ trung bình, suy ra số lớn nhất nhờ khoảng giá trị, rồi dựng ví dụ để chứng tỏ giá trị chặn đạt được.</p>
   </details>
 </li>
 <li class="q" id="cau-3">
   <div class="q-head"><span class="q-n">Câu 3</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">Three different non-zero (khác 0) digits (chữ số) form 6 different three-digit (có ba chữ số) numbers (each uses all three digits). The sum (tổng) of these 6 numbers is 3996. Find the sum of the three digits.</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">A two-digit (có hai chữ số) number is changed by swapping its two digits (chữ số); the new number is 18 less than (ít hơn) the old one, and the product (tích) of its digits is 35. Find the old number.</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 3</summary>
-    <p><b>Đáp án: 18</b></p>
-    <p>Nhận dạng: tổng mọi số lập từ ba chữ số khác nhau, tìm tổng chữ số hay chữ số còn lại.<br>Ý tưởng: mỗi chữ số đứng mỗi hàng đúng 2 lần nên tổng bằng 222 nhân tổng ba chữ số.<br>Bước 1: Gọi ba chữ số là x, y, z.<br>Mỗi chữ số đứng ở hàng trăm 2 lần, hàng chục 2 lần, hàng đơn vị 2 lần trong 6 số.<br>Bước 2: Nên tổng bằng 2 × (100 + 10 + 1) × (x + y + z) = 222 × (x + y + z) = 3996.<br>Bước 3: x + y + z = 3996 : 222 = 18.<br>Vậy tổng ba chữ số là 18.<br>Mẹo: ba chữ số khác nhau, khác 0 có tổng từ 6 đến 24.</p>
+    <p><b>Đáp án: 75</b></p>
+    <p>Nhận dạng: số hai chữ số, đổi chỗ chữ số, cho hiệu hai số và một điều kiện về tích hay bình phương.<br>Ý tưởng: hiệu hai số bằng 9 nhân hiệu hai chữ số, rồi giải phương trình bậc hai cho chữ số nhỏ.<br>Bước 1: Gọi x là chữ số hàng chục, y là chữ số hàng đơn vị: số cũ 10 × x + y, số mới 10 × y + x.<br>Bước 2: Hiệu hai số: (10 × x + y) − (10 × y + x) = 9 × (x − y) = 18, nên x − y = 18 : 9 = 2, tức x = y + 2.<br>Bước 3: Tích hai chữ số x × y = 35.<br>Bước 4: Thế x = y + 2: y × (y + 2) = 35, tức y × y + 2 × y − 35 = 0.<br>Bước 5: Biệt thức 2 × 2 + 4 × 35 = 144, căn bằng 12: y = (−2 + 12) : 2 = 5 (nghiệm âm loại).<br>Bước 6: x = 5 + 2 = 7.<br>Số cũ: x = 7, y = 5.<br>Vậy số cũ là 75.<br>Mẹo: chữ số phải từ 0 đến 9, nghiệm âm bị loại.</p>
   </details>
 </li>
 <li class="q" id="cau-4">
   <div class="q-head"><span class="q-n">Câu 4</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">Three numbers A, B, C satisfy (thoả mãn): A is 30% of B, A is 60% of C and A + B + C = 684. Find A.</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">A box contains 40 red balls, 29 orange balls and 49 blue balls. Blindfolded, what is the least (ít nhất) number of balls to take out to be sure of having 34 of the same colour?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 4</summary>
-    <p><b>Đáp án: 114</b></p>
-    <p>Nhận dạng: các số liên hệ với nhau bằng phần trăm và biết tổng, tìm một số.<br>Ý tưởng: chọn A làm chuẩn, viết B và C theo A bằng cách đổi phần trăm ra phân số, rồi dùng tổng.<br>Bước 1: Đổi phần trăm ra phân số của A: A = 30/100 × B nên B = A × 100/30 = 10/3 × A;<br>A = 60/100 × C nên C = 5/3 × A.<br>Bước 2: Tổng: A + B + C = A × (1 + 10/3 + 5/3) = A × 6 = 684.<br>Bước 3: A = 684 : 6 = 114.<br>Bước 4: B = 10/3 × 114 = 380;<br>C = 5/3 × 114 = 190.<br>Kiểm: 114 + 380 + 190 = 684.<br>Vậy số A là 114.<br>Mẹo: p% của B nghĩa là p/100 × B, nên đừng nhầm số nào là chuẩn.</p>
+    <p><b>Đáp án: 96</b></p>
+    <p>Nhận dạng: lấy để chắc chắn có 34 quả bóng cùng màu, các màu có số lượng khác nhau.<br>Ý tưởng: xấu nhất là mỗi màu lấy được nhiều nhất mà chưa tới 34;<br>màu có ít hơn 34 thì lấy hết.<br>Bước 1: Màu có ít hơn 34 quả bóng: 29 cam, lấy hết.<br>Bước 2: Màu đỏ và xanh lấy mỗi màu 34 − 1 = 33.<br>Bước 3: Cộng: 33 + 29 + 33 = 95;<br>vẫn chưa có 34 quả bóng cùng màu.<br>Bước 4: Quả bóng tiếp theo thuộc một màu đã có 33: 95 + 1 = 96.<br>Vậy cần lấy ít nhất 96 quả bóng.<br>Mẹo: đừng lấy 3 × 33 + 1, vì có màu không đủ 33 quả bóng.</p>
   </details>
 </li>
 <li class="q" id="cau-5">
   <div class="q-head"><span class="q-n">Câu 5</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">A box contains 22 purple balls, 31 pink balls, 42 orange balls, 33 red balls and 45 black balls. Blindfolded, what is the least (ít nhất) number of balls to take out to be sure there is at least one purple one?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">At most (nhiều nhất) how many intersection (giao điểm) points (điểm) can 9 distinct (khác nhau) circles (hình tròn) have?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 5</summary>
-    <p><b>Đáp án: 152</b></p>
-    <p>Nhận dạng: lấy ít nhất bao nhiêu để chắc chắn có ít nhất một quả bóng tím.<br>Ý tưởng: xấu nhất là lấy hết các vật màu khác trước.<br>Bước 1: Số quả bóng không phải màu tím: 31 + 42 + 33 + 45 = 151.<br>Bước 2: Lấy hết số đó vẫn chưa có màu tím;<br>thêm 1: 151 + 1 = 152.<br>Vậy cần lấy ít nhất 152 quả bóng.</p>
+    <p><b>Đáp án: 72</b></p>
+    <p>Nhận dạng: số giao điểm nhiều nhất của nhiều đường.<br>Ý tưởng: giao điểm sinh ra từ từng cặp đường;<br>đếm số cặp mỗi loại nhân số giao điểm nhiều nhất của cặp đó, các giao điểm đều khác nhau.<br>Bước 1: Hai đường tròn cắt nhau nhiều nhất 2 điểm.<br>Bước 2: Số cặp đường tròn: (9 × 8) : (2 × 1) = 36.<br>Bước 3: Số giao điểm nhiều nhất: 36 × 2 = 72.<br>Vậy có nhiều nhất 72 giao điểm.</p>
   </details>
 </li>
 </ol><h2>Phần 2: Số học &amp; Đại số <small>(5 câu × 4 điểm)</small></h2>
 <ol class="questions" start="6">
 <li class="q" id="cau-6">
   <div class="q-head"><span class="q-n">Câu 6</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">Evaluate (tính) A = ∛(9 + 4√5) + ∛(9 − 4√5).</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Evaluate (tính) A = ∛(16 + 8√5) + ∛(16 − 8√5).</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 6</summary>
-    <p><b>Đáp án: 3</b></p>
-    <p>Nhận dạng: tổng hai căn bậc ba liên hợp ∛(a + √b) + ∛(a − √b).<br>Ý tưởng: lập phương hai vế bằng (u + v)³ = u³ + v³ + 3uv(u + v);<br>tích uv tính được vì (a + √b)(a − √b) = a² − b.<br>Bước 1: Tích hai căn: ∛((9 + 4√5)(9 − 4√5)) = ∛(9² − (4√5)²) = ∛(81 − 80) = ∛(1) = 1.<br>Bước 2: Lập phương: A³ = (9 + 4√5) + (9 − 4√5) + 3 × 1 × A = 18 + 3A.<br>Bước 3: A³ − 3A − 18 = 0;<br>thử lần lượt A = 1, 2, 3: A = 3 thoả vì 3³ − 3 × 3 − 18 = 27 − 9 − 18 = 0.<br>Phân tích: (A − 3)(A² + 3A + 6) = 0;<br>A² + 3A + 6 có Δ = 3² − 4 × 6 = −15 &lt; 0 nên luôn dương.<br>Vậy A = 3.</p>
+    <p><b>Đáp án: 2</b></p>
+    <p>Nhận dạng: tổng hai căn bậc ba liên hợp ∛(a + √b) + ∛(a − √b).<br>Ý tưởng: lập phương hai vế bằng (u + v)³ = u³ + v³ + 3uv(u + v);<br>tích uv tính được vì (a + √b)(a − √b) = a² − b.<br>Bước 1: Tích hai căn: ∛((16 + 8√5)(16 − 8√5)) = ∛(16² − (8√5)²) = ∛(256 − 320) = ∛(−64) = −4.<br>Bước 2: Lập phương: A³ = (16 + 8√5) + (16 − 8√5) + 3 × (−4) × A = 32 − 12A.<br>Bước 3: A³ + 12A − 32 = 0;<br>thử lần lượt A = 1, 2: A = 2 thoả vì 2³ + 12 × 2 − 32 = 8 + 24 − 32 = 0.<br>Phân tích: (A − 2)(A² + 2A + 16) = 0;<br>A² + 2A + 16 có Δ = 2² − 4 × 16 = −60 &lt; 0 nên luôn dương.<br>Vậy A = 2.</p>
   </details>
 </li>
 <li class="q" id="cau-7">
   <div class="q-head"><span class="q-n">Câu 7</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">α and β are the two roots (nghiệm) of x² − 7x + 3 = 0. Find α⁴ + β⁴.</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Given that (x + 1) is a factor (thừa số) of 28x²⁰²³ + 2024x⁹ + a, find a.</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 7</summary>
-    <p><b>Đáp án: 1831</b></p>
-    <p>Nhận dạng: biểu thức đối xứng của hai nghiệm phương trình bậc hai.<br>Ý tưởng: không giải;<br>theo Viète, tổng S = −b/a, tích P = c/a, rồi viết biểu thức qua S và P.<br>Bước 1: Δ = (−7)² − 4 × 3 = 37 &gt; 0 nên phương trình có hai nghiệm phân biệt.<br>Bước 2: S = α + β = 7, P = αβ = 3.<br>Bước 3: α⁴ + β⁴ = (α² + β²)² − 2P² = (S² − 2P)² − 2P².<br>Bước 4: α⁴ + β⁴ = (43)² − 2 × 3² = 1849 − 18 = 1831.<br>Vậy α⁴ + β⁴ = 1831.</p>
+    <p><b>Đáp án: 2052</b></p>
+    <p>Nhận dạng: biết một nhân tử bậc nhất của đa thức, tìm hệ số.<br>Ý tưởng: định lí nhân tử: (x − r) là nhân tử khi và chỉ khi giá trị của đa thức tại x = r bằng 0.<br>Bước 1: Nhân tử (x + 1) ứng với x = −1.<br>Bước 2: (−1)²⁰²³ = −1 (mũ lẻ), (−1)⁹ = −1 (mũ lẻ).<br>Bước 3: Thay x = −1: 28 × (−1) + 2024 × (−1) + a = −28 − 2024 + a = 0, nên a = 2052.<br>Vậy a = 2052.</p>
   </details>
 </li>
 <li class="q" id="cau-8">
   <div class="q-head"><span class="q-n">Câu 8</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">The polynomial (đa thức) x⁴ + mx³ − 14x² + nx + 60 is divisible (chia hết) by x² − 5x + 6. Find m − n.</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Find the minimum (nhỏ nhất) value (giá trị) of B = (x + 6)(x + 7)(x + 8)(x + 9) + 1501.</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 8</summary>
-    <p><b>Đáp án: 15</b></p>
-    <p>Nhận dạng: đa thức chia hết cho một đa thức bậc hai phân tích được thành hai nhân tử bậc nhất.<br>Ý tưởng: chia hết cho (x − r₁)(x − r₂) thì giá trị tại x = r₁ và x = r₂ đều bằng 0: được hệ hai ẩn m, n.<br>Bước 1: x² − 5x + 6 = (x − 2)(x − 3), nên giá trị tại x = 2 và x = 3 bằng 0.<br>Bước 2: Thay x = 2: 2⁴ + m × 2³ − 14 × 2² + n × 2 + 60 = 16 + 8m − 56 + 2n + 60 = 0;<br>tức là 8m + 2n = −20, chia cho 2: 4m + n = −10 (1).<br>Bước 3: Thay x = 3: 3⁴ + m × 3³ − 14 × 3² + n × 3 + 60 = 81 + 27m − 126 + 3n + 60 = 0;<br>tức là 27m + 3n = −15, chia cho 3: 9m + n = −5 (2).<br>Bước 4: Hệ số của n là 1 và 1, đã bằng nhau;<br>trừ hai phương trình: −5m = −5, nên m = (−5) : (−5) = 1;<br>thế vào (1): 4 × 1 + n = −10, nên n = −10 − 4 = −14.<br>Bước 5: m − n = 1 − (−14) = 15.<br>Vậy m − n = 15.</p>
+    <p><b>Đáp án: 1500</b></p>
+    <p>Nhận dạng: tích bốn thừa số mà các số cộng thêm cách đều nhau, hỏi giá trị nhỏ nhất.<br>Ý tưởng: ghép thừa số đầu với cuối, hai thừa số giữa với nhau, hai tích chỉ khác nhau một hằng số.<br>Bước 1: 6 + 9 = 7 + 8 = 15.<br>(x + 6)(x + 9) = x² + 15x + 54, (x + 7)(x + 8) = x² + 15x + 56.<br>Bước 2: Đặt t = x² + 15x + 54: B = t(t + 2) + 1501 = t² + 2t + 1 − 1 + 1501 = (t + 1)² + 1500.<br>Bước 3: (t + 1)² ≥ 0, bằng 0 khi t = −1, tức là x² + 15x + 55 = 0 (có nghiệm vì 15² − 4 × 55 = 5 &gt; 0).<br>Bước 4: B ≥ 1500.<br>Vậy giá trị nhỏ nhất của B là 1500.</p>
   </details>
 </li>
 <li class="q" id="cau-9">
   <div class="q-head"><span class="q-n">Câu 9</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">Find the maximum (lớn nhất) value (giá trị) of A = −9 + 18x − x².</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Given x² − y² + 10x − 12y − 11 = (x − py + c)(x + py + d) with p &gt; 0, find p + c + d.</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 9</summary>
-    <p><b>Đáp án: 72</b></p>
-    <p>Nhận dạng: tam thức bậc hai có hệ số của x² là −1 &lt; 0, hỏi giá trị lớn nhất.<br>Ý tưởng: gom A thành một bình phương nhân hệ số rồi cộng hằng số, vì bình phương luôn ≥ 0, từ đó đọc ra giá trị cực trị và chỗ đạt được.<br>Bước 1: Đặt −1 làm thừa số chung của hai hạng tử chứa x: A = −(x² − 18x) − 9.<br>Bước 2: x² − 18x = (x − 9)² − 81 (nửa hệ số của x là 18 : 2 = 9).<br>Nên A = −[(x − 9)² − 81] − 9 = −(x − 9)² + 81 − 9 = 72 − (x − 9)².<br>Bước 3: (x − 9)² ≥ 0, bằng 0 khi x − 9 = 0, tức là x = 9.<br>Bước 4: Nhân (x − 9)² ≥ 0 với số âm thì đổi chiều: −(x − 9)² ≤ 0, nên A ≤ 72.<br>Vậy giá trị lớn nhất của A là 72.</p>
+    <p><b>Đáp án: 11</b></p>
+    <p>Nhận dạng: đa thức hai biến có x², −y² (hệ số chính phương): đưa về hiệu hai bình phương.<br>Ý tưởng: hoàn thành bình phương riêng phần x và phần y, phần hằng số vừa khớp, rồi dùng A² − B² = (A − B)(A + B).<br>Bước 1: x² + 10x = (x + 5)² − 25;<br>y² + 12y = (y + 6)² − 36.<br>Bước 2: Biểu thức = (x + 5)² − 25 − [(y + 6)² − 36] − 11 = (x + 5)² − (y + 6)² (vì −25 + 36 − 11 = 0).<br>Bước 3: (x + 5)² − (y + 6)² = [x + 5 − (y + 6)][x + 5 + y + 6] = (x − y − 1)(x + y + 11).<br>So sánh: p = 1, c = −1, d = 11;<br>p + c + d = 1 + (−1) + 11 = 11.<br>Vậy p + c + d = 11.</p>
   </details>
 </li>
 <li class="q" id="cau-10">
   <div class="q-head"><span class="q-n">Câu 10</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">Given x &gt; 0 and x = 2 + 32/(4 + 32/(4 + 32/(4 + …))), find x.</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">The numbers a, b, c satisfy (thoả mãn) the system: 5a + 6b + 4c = 43; 6a + 4b + 5c = 40; 4a + 5b + 6c = 52. Find a + b + c.</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 10</summary>
-    <p><b>Đáp án: 6</b></p>
-    <p>Nhận dạng: phân số liên tục vô hạn, phần mẫu lặp lại.<br>Ý tưởng: thay phần lặp bằng ẩn, quy đồng ra phương trình bậc hai, chỉ lấy nghiệm dương.<br>Bước 1: Số đứng đầu (2) khác số trong mẫu (4), nên đặt y = x − 2 = 32/(4 + 32/(4 + …));<br>mẫu lặp lại 4 + y, nên y = 32/(4 + y) với y &gt; 0.<br>Bước 2: Nhân chéo: y² + 4y − 32 = 0.<br>Bước 3: Phân tích: 32 = 4 × 8 và 8 − 4 = 4, nên (y − 4)(y + 8) = 0.<br>Bước 4: y &gt; 0 nên y = 4;<br>x = 2 + 4 = 6.<br>Vậy x = 6.</p>
+    <p><b>Đáp án: 9</b></p>
+    <p>Nhận dạng: các phương trình dùng cùng một bộ hệ số, chỉ đổi chỗ.<br>Ý tưởng: cộng tất cả các phương trình;<br>mỗi ẩn gặp đủ các hệ số đúng một lần nên có cùng tổng hệ số.<br>Bước 1: Hệ số của mỗi ẩn qua các phương trình là 4 + 5 + 6 = 15.<br>Bước 2: Cộng vế: 15(a + b + c) = 43 + 40 + 52 = 135.<br>Bước 3: a + b + c = 135 : 15 = 9.<br>Vậy a + b + c = 9.</p>
   </details>
 </li>
 </ol><h2>Phần 3: Lý thuyết số <small>(5 câu × 4 điểm)</small></h2>
 <ol class="questions" start="11">
 <li class="q" id="cau-11">
   <div class="q-head"><span class="q-n">Câu 11</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">How many irreducible fractions (phân số tối giản) greater than (lớn hơn) 0 and less than (ít hơn) 1 have denominator (mẫu số) 643?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Given x &gt; 0 and x − 7 = 1/x, find x⁴ + 1/x⁴.</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 11</summary>
-    <p><b>Đáp án: 642</b></p>
-    <p>Nhận dạng: đếm phân số tối giản có mẫu cho trước.<br>Ý tưởng: phân số a/643 (0 &lt; a &lt; 643) tối giản khi a và 643 không có ước chung nào lớn hơn 1.<br>Bước 1: 643 là số nguyên tố, vì 643 không chia hết cho số nguyên tố nào không vượt quá 25 (25² = 625 ≤ 643 &lt; 676).<br>Bước 2: Mọi tử a từ 1 đến 642 đều không chia hết cho 643, nên nguyên tố cùng nhau với 643.<br>Vậy có 642 phân số.</p>
+    <p><b>Đáp án: 2599</b></p>
+    <p>Nhận dạng: biết x − 1/x, hỏi x⁴ + 1/x⁴.<br>Ý tưởng: bình phương hai vế;<br>vì x × 1/x = 1 nên hạng tử ở giữa là một hằng số.<br>Bước 1: Chuyển 7 sang phải, 1/x sang trái: x − 1/x = 7.<br>Bước 2: (x − 1/x)² = x² − 2 × x × 1/x + 1/x² = x² + 1/x² − 2.<br>Bước 3: x² + 1/x² − 2 = 7² = 49, nên x² + 1/x² = 49 + 2 = 51.<br>Bước 4: Bình phương lần nữa: (x² + 1/x²)² = x⁴ + 1/x⁴ + 2, nên x⁴ + 1/x⁴ = 51² − 2 = 2601 − 2 = 2599.<br>Vậy x⁴ + 1/x⁴ = 2599.</p>
   </details>
 </li>
 <li class="q" id="cau-12">
   <div class="q-head"><span class="q-n">Câu 12</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">Given x &gt; 0 and x² − 5x + 1 = 0, find x⁵ + 1/x⁵.</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Find the smallest (nhỏ nhất) number not less than (ít hơn) 7000 with exactly (đúng) 4 positive (dương) divisors (số chia).</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 12</summary>
-    <p><b>Đáp án: 2525</b></p>
-    <p>Nhận dạng: biết x + 1/x, hỏi x⁵ + 1/x⁵.<br>Ý tưởng: lập phương hai vế;<br>hạng tử giữa là 3 × x × 1/x × (x + 1/x), tính được.<br>Bước 1: x ≠ 0 (thay x = 0 không thoả), chia hai vế cho x: x − 5 + 1/x = 0, tức là x + 1/x = 5.<br>Bước 2: (x + 1/x)³ = x³ + 1/x³ + 3 × x × 1/x × (x + 1/x) = x³ + 1/x³ + 3(x + 1/x).<br>Bước 3: 5³ = x³ + 1/x³ + 3 × 5, nên x³ + 1/x³ = 125 − 15 = 110.<br>Bước 4: x² + 1/x² = 5² − 2 = 23;<br>(x² + 1/x²)(x³ + 1/x³) = x⁵ + 1/x⁵ + x + 1/x, nên x⁵ + 1/x⁵ = 23 × 110 − 5 = 2525.<br>Vậy x⁵ + 1/x⁵ = 2525.</p>
+    <p><b>Đáp án: 7003</b></p>
+    <p>Nhận dạng: tìm số có đúng 4 ước gần một mốc.<br>Ý tưởng: số ước bằng tích các (số mũ + 1), mà 4 = 4 = 2 × 2 nên số đó có dạng p³ hoặc p × q.<br>Bước 1: Dạng số có đúng 4 ước: p³ hoặc p × q (p, q là các số nguyên tố khác nhau).<br>Bước 2: Bắt đầu từ 7000 đi lên.<br>7000 = 2³ × 5³ × 7 (32 ước);<br>7001 là số nguyên tố (2 ước);<br>7002 = 2 × 3² × 389 (12 ước).<br>Bước 3: 7003 = 47 × 149, dạng p × q, có đúng 4 ước.<br>Vậy số cần tìm là 7003.</p>
   </details>
 </li>
 <li class="q" id="cau-13">
   <div class="q-head"><span class="q-n">Câu 13</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">Find the smallest (nhỏ nhất) number not less than (ít hơn) 2000 with exactly (đúng) 4 positive (dương) divisors (số chia).</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Find the smallest (nhỏ nhất) three-digit (có ba chữ số) number that leaves remainder (số dư) 2 when divided (chia) by 7 and remainder 8 when divided by 11.</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 13</summary>
-    <p><b>Đáp án: 2005</b></p>
-    <p>Nhận dạng: tìm số có đúng 4 ước gần một mốc.<br>Ý tưởng: số ước bằng tích các (số mũ + 1), mà 4 = 4 = 2 × 2 nên số đó có dạng p³ hoặc p × q.<br>Bước 1: Dạng số có đúng 4 ước: p³ hoặc p × q (p, q là các số nguyên tố khác nhau).<br>Bước 2: Bắt đầu từ 2000 đi lên.<br>2000 = 2⁴ × 5³ (20 ước);<br>2001 = 3 × 23 × 29 (8 ước);<br>2002 = 2 × 7 × 11 × 13 (16 ước);<br>2003 là số nguyên tố (2 ước);<br>2004 = 2² × 3 × 167 (12 ước).<br>Bước 3: 2005 = 5 × 401, dạng p × q, có đúng 4 ước.<br>Vậy số cần tìm là 2005.</p>
+    <p><b>Đáp án: 107</b></p>
+    <p>Nhận dạng: một số chia cho hai số nguyên tố cùng nhau, biết hai số dư.<br>Ý tưởng: thử các số chia 7 dư 2 tới khi gặp số chia 11 dư 8, rồi cộng thêm bội của 7 × 11.<br>Bước 1: Các số chia 7 dư 2 (cộng dần 7): 2, 9, 16, 23, 30.<br>Chia cho 11 lần lượt dư 2, 9, 5, 1, 8.<br>Số 30 thoả mãn.<br>Bước 2: 7 và 11 nguyên tố cùng nhau, BCNN là 7 × 11 = 77, nên mọi số như vậy có dạng 77 × t + 30.<br>Bước 3: n ≥ 100 nên 77 × t ≥ 100 − 30 = 70;<br>70 : 77 = 0 (dư 70), t nhỏ nhất là 1 (n = 77 × 1 + 30 = 107).<br>Vậy số cần tìm là 107.</p>
   </details>
 </li>
 <li class="q" id="cau-14">
   <div class="q-head"><span class="q-n">Câu 14</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">48 buffaloes eat exactly (đúng) 48 bundles of hay: each standing buffalo eats 3, each lying one eats 2, and every 4 old buffaloes share 1 bundle; there is at least (ít nhất) one of each kind. How many possible distributions of the three kinds are there?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Given 1/(a + 1/(b + 1/c)) = 15/22 where a, b, c are positive integers (số nguyên dương), find a + b + c.</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 14</summary>
-    <p><b>Đáp án: 2</b></p>
-    <p>Nhận dạng: bài toán ba ẩn, hai phương trình (tổng số con và tổng số bó / tiền), nghiệm nguyên dương.<br>Ý tưởng: khử ẩn thứ ba được một phương trình hai ẩn, rồi thử các giá trị nguyên dương.<br>Bước 1: Gọi số trâu đứng, trâu nằm, trâu già là a, b, c: a + b + c = 48 (1) và 3a + 2b + c/4 = 48 (2).<br>Bước 2: Nhân (2) với 4: 12a + 8b + c = 192;<br>trừ (1): 11a + 7b = 144.<br>Bước 3: b = (144 − 11a)/7;<br>b nguyên khi a chia 7 dư 1 (thử a = 1, 2, … tới a = 1: 144 − 11 = 133 = 7 × 19; a tăng thêm 7 thì 11a tăng thêm 77 = 7 × 11, vẫn chia hết cho 7);<br>b ≥ 1 nên 11a ≤ 137, a ≤ 137/11: a = 1, 8.<br>Bước 4: Giữ các bộ có c = 48 − a − b &gt; 0 (c = 4 × (48 − 3a − 2b) nên tự chia hết cho 4): (a, b, c) = (1, 19, 28), (8, 8, 32).<br>Bước 5: Có 2 cách.<br>Vậy có 2 cách.</p>
+    <p><b>Đáp án: 10</b></p>
+    <p>Nhận dạng: phân số nhiều tầng, biết giá trị, tìm các số nguyên.<br>Ý tưởng: nghịch đảo rồi tách phần nguyên, mỗi tầng lấy ra một số;<br>phần còn lại luôn nhỏ hơn 1.<br>Bước 1: Nghịch đảo: a + 1/(b + 1/c) = 22/15 = 1 + 7/15, mà 1/(b + 1/c) &lt; 1, nên a = 1.<br>Bước 2: 1/(b + 1/c) = 7/15, nghịch đảo: b + 1/c = 15/7 = 2 + 1/7, nên b = 2, c = 7.<br>Bước 3: a + b + c = 1 + 2 + 7 = 10.<br>Vậy a + b + c = 10.</p>
   </details>
 </li>
 <li class="q" id="cau-15">
   <div class="q-head"><span class="q-n">Câu 15</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">Find the smallest (nhỏ nhất) three-digit (có ba chữ số) number x such that 9x − 59 is divisible (chia hết) by 23.</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Phuc has more than (nhiều hơn) 300 and fewer than (ít hơn) 400 students, an odd number (số lẻ). Putting 7 students in each of the rows (hàng) leaves 3 students over. What is the smallest (nhỏ nhất) possible number of students?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 15</summary>
-    <p><b>Đáp án: 119</b></p>
-    <p>Nhận dạng: tìm x biết 9x − 59 chia hết cho 23.<br>Ý tưởng: tìm số dư của x khi chia cho 23 trước (thử các số chia 23 dư 13 tới số chia hết cho 9), rồi viết x = 23 × t + số dư.<br>Bước 1: 59 chia 23 dư 13 (59 = 23 × 2 + 13), nên 9x chia 23 dư 13.<br>Số 9x có dạng 23 × k + 13: thử 13, 36;<br>36 = 9 × 4 chia hết cho 9.<br>Bước 2: Do đó x chia 23 dư 4 (từ x = 4), nên x = 23 × t + 4.<br>Bước 3: 23 × t + 4 ≥ 100 nên 23 × t ≥ 96;<br>96 : 23 = 4 (dư 4), t nhỏ nhất là 5: x = 23 × 5 + 4 = 119.<br>Vậy x = 119.</p>
+    <p><b>Đáp án: 311</b></p>
+    <p>Nhận dạng: số đồ chia cho 7 dư 3, là số lẻ trong một khoảng.<br>Ý tưởng: gọi N là số cần tìm, viết N = 7 × t + 3, tìm t ở đầu khoảng nếu hỏi ít nhất, ở cuối khoảng nếu hỏi nhiều nhất, rồi chỉnh tính chẵn lẻ.<br>Bước 1: Mỗi hàng 7 học sinh, thừa 3, nên N = 7 × t + 3 (t là số hàng).<br>Bước 2: 300 &lt; N &lt; 400, tức là 301 ≤ N ≤ 399.<br>7 × t + 3 ≥ 301 nên 7 × t ≥ 298;<br>298 : 7 = 42 (dư 4), t nhỏ nhất là 43: N = 7 × 43 + 3 = 304.<br>Bước 3: 304 là số chẵn;<br>tiến thêm 7 (số lẻ) thì đổi tính chẵn lẻ: 304 + 7 = 311, là số lẻ.<br>Vậy Phúc có ít nhất 311 học sinh.</p>
   </details>
 </li>
 </ol><h2>Phần 4: Hình học <small>(5 câu × 4 điểm)</small></h2>
 <ol class="questions" start="16">
 <li class="q" id="cau-16">
   <div class="q-head"><span class="q-n">Câu 16</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">Find the measure of one interior angle (góc trong) of a regular (đều) polygon (đa giác) with 24 sides (cạnh).</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Exactly (đúng) 350 diagonals (đường chéo) can be drawn in a convex (lồi) polygon (đa giác). Find the number of sides.</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 16</summary>
-    <p><b>Đáp án: 165</b></p>
-    <p>Nhận dạng: đa giác đều biết số cạnh, hỏi một góc trong.<br>Ý tưởng: đổi sang góc ngoài, vì các góc ngoài của đa giác đều bằng nhau và có tổng 360°.<br>Bước 1: Mỗi góc ngoài = 360° : 24 = 15°.<br>Bước 2: Góc trong kề bù với góc ngoài: 180° − 15° = 165°.<br>Vậy mỗi góc trong bằng 165°.<br>Mẹo: thử lại bằng tổng góc trong (24 − 2) × 180° : 24 = 165°.</p>
+    <p><b>Đáp án: 28</b></p>
+    <p>Nhận dạng: biết số đường chéo, tìm số cạnh.<br>Ý tưởng: đếm đường chéo đi ra từ mỗi đỉnh rồi chia 2, vì mỗi đường chéo có hai đầu.<br>Bước 1: Gọi n là số cạnh;<br>số đường chéo là n × (n − 3) : 2 = 350.<br>Bước 2: Nhân hai vế với 2: n × (n − 3) = 350 × 2 = 700.<br>Bước 3: Tìm hai số tự nhiên hơn kém nhau 3 có tích 700: 28 × 25 = 700, nên n = 28.<br>Vậy đa giác có 28 cạnh.<br>Mẹo: ước lượng n gần bằng căn bậc hai của 2 lần số đường chéo, rồi thử số lớn hơn một chút.</p>
   </details>
 </li>
 <li class="q" id="cau-17">
   <div class="q-head"><span class="q-n">Câu 17</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">Line d passes through A(11; −14) and has slope (hệ số góc) 2/5. Find the x-coordinate (hoành độ) of its intersection (giao điểm) with the x-axis (trục hoành).</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Find the area (diện tích) of the region bounded by the y-axis (trục tung), the line 2x + 4y + 4 = 0 and the line y = 8.</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 17"><svg width="300" height="159" viewBox="0 0 300 159" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="40" y1="125.5" x2="260" y2="125.5" stroke="#9ca3af" stroke-width="1.4"/><line x1="249" y1="147.5" x2="249" y2="10" stroke="#9ca3af" stroke-width="1.4"/><text x="258" y="139.5" font-size="11" text-anchor="end" stroke="none" fill="#9ca3af">x</text><text x="243" y="20" font-size="11" text-anchor="end" stroke="none" fill="#9ca3af">y</text><text x="243" y="138.5" font-size="11" text-anchor="middle" stroke="none" fill="#9ca3af">O</text><polygon points="249,136.5 249,37.5 51,37.5" stroke="#f97316" stroke-width="2" fill="#f97316" fill-opacity="0.12"/><line x1="260" y1="142" x2="40" y2="32" stroke="#2563eb" stroke-width="1.8"/><line x1="40" y1="37.5" x2="260" y2="37.5" stroke="#9ca3af" stroke-width="1.8"/></svg></div><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 17</summary>
-    <p><b>Đáp án: 46</b></p>
-    <p>Nhận dạng: biết một điểm và hệ số góc của đường thẳng.<br>Ý tưởng: d có dạng y = ax + b với a là hệ số góc, thay toạ độ A để tìm b.<br>Bước 1: d có dạng y = 2/5 × x + b.<br>Bước 2: Thay A: −14 = 2/5 × 11 + b = 22/5 + b, nên b = −92/5.<br>Bước 3: Giao với Ox khi y = 0: 2/5 × x = 92/5, x = 92/5 : 2/5 = 46.<br>Vậy hoành độ giao điểm là 46.</p>
+    <p><b>Đáp án: 81</b></p>
+    <p>Nhận dạng: tam giác có hai cạnh nằm trên trục toạ độ (hoặc đường nằm ngang), cạnh còn lại là đường thẳng.<br>Ý tưởng: tìm ba đỉnh: hai đỉnh trên Oy, một đỉnh là giao của hai đường thẳng, tam giác vuông tại giao điểm của Oy với đường thẳng song song Ox.<br>Bước 1: Giao với Oy (x = 0): 4y = −4, y = −1;<br>điểm (0; −1).<br>Bước 2: Giao với y = 8: 2x = −4 − 32 = −36, x = −18.<br>Bước 3: Cạnh trên Oy dài |−1 − 8| = 9, cạnh nằm ngang dài 18;<br>diện tích = 9 × 18 : 2 = 81.<br>Vậy diện tích là 81.</p>
   </details>
 </li>
 <li class="q" id="cau-18">
   <div class="q-head"><span class="q-n">Câu 18</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">Quadrilateral (tứ giác) ABCD has diagonals (đường chéo) AC and BD perpendicular (vuông góc) at P. Given AB = 19, BC = 23, CD = 17, find DA.</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 18"><svg width="300" height="169" viewBox="0 0 300 169" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="93,102.3 131.7,16 207,102.3 131.7,141" stroke="#2563eb" stroke-width="2.2" fill="#2563eb" fill-opacity="0.05"/><line x1="93" y1="102.3" x2="207" y2="102.3" stroke="#9ca3af" stroke-width="1.4" stroke-dasharray="4 3"/><line x1="131.7" y1="16" x2="131.7" y2="141" stroke="#9ca3af" stroke-width="1.4" stroke-dasharray="4 3"/><polyline points="140.7,102.3 140.7,93.3 131.7,93.3" stroke="#f97316" stroke-width="1.4" fill="none"/><text x="122.7" y="120.3" font-size="11" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">P</text><text x="83" y="110.3" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">A</text><text x="131.7" y="12" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">B</text><text x="217" y="110.3" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">C</text><text x="131.7" y="161" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">D</text><text x="101.4" y="62.2" font-size="11" text-anchor="middle" stroke="none" fill="#2563eb" font-weight="bold">19</text><text x="178.4" y="59.3" font-size="11" text-anchor="middle" stroke="none" fill="#2563eb" font-weight="bold">23</text><text x="174.8" y="140.3" font-size="11" text-anchor="middle" stroke="none" fill="#2563eb" font-weight="bold">17</text><text x="103.9" y="138.1" font-size="11" text-anchor="middle" stroke="none" fill="#f97316" font-weight="bold">?</text></svg></div><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">On the same segment (đoạn thẳng) AB and on the same side of it, a regular (đều) hexagon (hình lục giác), a regular pentagon (hình ngũ giác), a square (hình vuông), an equilateral triangle (hình tam giác đều) are drawn. At vertex (đỉnh) A: ∠1 is between the sides (cạnh) of the hexagon and the pentagon; ∠2 is between the sides of the pentagon and the square; ∠3 is between the sides of the square and the triangle (see the figure). Find ∠1 + ∠2 + ∠3 in degrees (độ).</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 18"><svg width="300" height="219" viewBox="0 0 300 219" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="200.5,191 99.5,191 49,103.5 99.5,16 200.5,16 251,103.5" stroke="#2563eb" stroke-width="1.8" fill="#2563eb" fill-opacity="0.04"/><polygon points="200.5,191 99.5,191 68.3,94.9 150,35.5 231.7,94.9" stroke="#7c3aed" stroke-width="1.8" fill="#7c3aed" fill-opacity="0.04"/><polygon points="200.5,191 99.5,191 99.5,90 200.5,90" stroke="#0891b2" stroke-width="1.8" fill="#0891b2" fill-opacity="0.04"/><polygon points="200.5,191 99.5,191 150,103.5" stroke="#db2777" stroke-width="1.8" fill="#db2777" fill-opacity="0.04"/><path d="M89.5,160.3 A32.3,32.3 0 0 0 83.3,163.0" stroke="#f97316" stroke-width="1.6" fill="none"/><text x="82.2" y="156.2" font-size="11" text-anchor="middle" stroke="none" fill="#f97316" font-weight="bold">1</text><path d="M99.5,134.4 A56.6,56.6 0 0 0 82.0,137.2" stroke="#f97316" stroke-width="1.6" fill="none"/><text x="89.1" y="129.1" font-size="11" text-anchor="middle" stroke="none" fill="#f97316" font-weight="bold">2</text><path d="M139.9,121.0 A80.8,80.8 0 0 0 99.5,110.2" stroke="#f97316" stroke-width="1.6" fill="none"/><text x="123" y="107.2" font-size="11" text-anchor="middle" stroke="none" fill="#f97316" font-weight="bold">3</text><text x="91.5" y="203" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">A</text><text x="208.5" y="203" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">B</text></svg></div><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 18</summary>
-    <p><b>Đáp án: 11</b></p>
-    <p>Nhận dạng: tứ giác có hai đường chéo vuông góc, biết ba cạnh, hỏi cạnh thứ tư.<br>Ý tưởng: quanh P có bốn tam giác vuông, Pytago cho AB² + CD² = BC² + DA² (cùng bằng PA² + PB² + PC² + PD²).<br>Bước 1: AB² + CD² = 361 + 289 = 650.<br>Bước 2: DA² = 650 − BC² = 650 − 529 = 121.<br>Bước 3: DA = √121 = 11.<br>Vậy DA = 11.</p>
+    <p><b>Đáp án: 60</b></p>
+    <p>Nhận dạng: các đa giác đều chung cạnh AB, góc tại A giữa cạnh của hai hình.<br>Ý tưởng: cạnh của mỗi hình tạo với AB đúng một góc trong, nên góc giữa hai cạnh là hiệu hai góc trong.<br>Bước 1: Góc trong = 180° − 360° : số cạnh: lục giác đều 120°;<br>ngũ giác đều 108°;<br>hình vuông 90°;<br>tam giác đều 60°.<br>Bước 2: ∠1 = 120° − 108° = 12°;<br>∠2 = 108° − 90° = 18°;<br>∠3 = 90° − 60° = 30°.<br>Bước 3: ∠1 + ∠2 + ∠3 = 12° + 18° + 30° = 60°.<br>Vậy ∠1 + ∠2 + ∠3 = 60°.</p>
   </details>
 </li>
 <li class="q" id="cau-19">
   <div class="q-head"><span class="q-n">Câu 19</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">Triangle (hình tam giác) ABC has AB = 37, BC = 27, CA = 25. Given sin B : sin A = m/n in lowest terms (tối giản), find m + n.</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 19"><svg width="300" height="164" viewBox="0 0 300 164" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="215.5,16 84.5,136 214.1,136" stroke="#2563eb" stroke-width="2.2" fill="#2563eb" fill-opacity="0.06"/><text x="215.5" y="10" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">A</text><text x="75.5" y="146" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">B</text><text x="223.1" y="146" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">C</text><text x="149.3" y="155" font-size="11" text-anchor="middle" stroke="none" fill="#2563eb" font-weight="bold">27</text><text x="222.8" y="78" font-size="11" text-anchor="start" stroke="none" fill="#2563eb" font-weight="bold">25</text><text x="142" y="78" font-size="11" text-anchor="end" stroke="none" fill="#2563eb" font-weight="bold">37</text></svg></div><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">A triangle (hình tam giác) with sides 16, 19, 21 has area (diện tích) n√3. Find n.</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 19"><svg width="300" height="164" viewBox="0 0 300 164" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="128.3,16 59.1,136 240.9,136" stroke="#2563eb" stroke-width="2.2" fill="#2563eb" fill-opacity="0.06"/><text x="128.3" y="10" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">A</text><text x="50.1" y="146" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">B</text><text x="249.9" y="146" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">C</text><text x="150" y="155" font-size="11" text-anchor="middle" stroke="none" fill="#2563eb" font-weight="bold">21</text><text x="192.6" y="78" font-size="11" text-anchor="start" stroke="none" fill="#2563eb" font-weight="bold">19</text><text x="85.7" y="78" font-size="11" text-anchor="end" stroke="none" fill="#2563eb" font-weight="bold">16</text></svg></div><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 19</summary>
-    <p><b>Đáp án: 52</b></p>
-    <p>Nhận dạng: biết ba cạnh, hỏi tỉ số sin của hai góc nhọn.<br>Ý tưởng: hạ đường cao từ đỉnh còn lại xuống cạnh nối hai đỉnh của hai góc cần so sánh, đường cao là cạnh góc vuông của hai tam giác vuông chứa hai góc đó.<br>Bước 1: Tam giác vuông CHB: sin B = CH : CB;<br>tam giác vuông CHA: sin A = CH : CA.<br>Bước 2: sin B : sin A = CA : CB = CA : BC = 25 : 27, tức m/n = 25/27.<br>Bước 3: m = 25, n = 27;<br>m + n = 25 + 27 = 52.<br>Vậy kết quả là 52.</p>
+    <p><b>Đáp án: 84</b></p>
+    <p>Nhận dạng: biết ba cạnh, không có góc vuông, diện tích ra căn.<br>Ý tưởng: hạ đường cao chia tam giác thành hai tam giác vuông chung đường cao, đặt ẩn cho một đoạn trên đáy rồi dùng Pytago hai lần.<br>Bước 1: Gọi tam giác ABC có BC = 21, AB = 16, CA = 19.<br>Hạ đường cao AH xuống BC, đặt BH = x thì CH = 21 − x.<br>Bước 2: Pytago trong hai tam giác vuông ABH và ACH: AH² = 16² − x² và AH² = 19² − (21 − x)².<br>Bước 3: 256 − x² = 361 − (441 − 42x + x²) = 361 − 441 + 42x − x².<br>Hai vế cùng có − x², bỏ đi: 42x = 256 + 441 − 361 = 336, nên x = 336 : 42 = 8.<br>Bước 4: AH² = 256 − 8² = 256 − 64 = 192 = 64 × 3, nên AH = 8√3.<br>Bước 5: Diện tích S = BC × AH : 2 = 21 × 8√3 : 2 = 84√3.<br>Bước 6: So với n√3: n = 84.<br>Vậy n = 84.</p>
   </details>
 </li>
 <li class="q" id="cau-20">
   <div class="q-head"><span class="q-n">Câu 20</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">Find the area (diện tích) of quadrilateral (tứ giác) ABCD with A(−6; −4), B(6; 7), C(7; 6), D(−5; −9).</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 20"><svg width="300" height="197" viewBox="0 0 300 197" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="77.1" y1="185" x2="77.1" y2="10" stroke="#9ca3af" stroke-width="0.4"/><line x1="86.8" y1="185" x2="86.8" y2="10" stroke="#9ca3af" stroke-width="0.4"/><line x1="96.5" y1="185" x2="96.5" y2="10" stroke="#9ca3af" stroke-width="0.4"/><line x1="106.2" y1="185" x2="106.2" y2="10" stroke="#9ca3af" stroke-width="0.4"/><line x1="116" y1="185" x2="116" y2="10" stroke="#9ca3af" stroke-width="0.4"/><line x1="125.7" y1="185" x2="125.7" y2="10" stroke="#9ca3af" stroke-width="0.4"/><line x1="135.4" y1="185" x2="135.4" y2="10" stroke="#9ca3af" stroke-width="0.4"/><line x1="145.1" y1="185" x2="145.1" y2="10" stroke="#9ca3af" stroke-width="0.4"/><line x1="154.9" y1="185" x2="154.9" y2="10" stroke="#9ca3af" stroke-width="0.4"/><line x1="164.6" y1="185" x2="164.6" y2="10" stroke="#9ca3af" stroke-width="0.4"/><line x1="174.3" y1="185" x2="174.3" y2="10" stroke="#9ca3af" stroke-width="0.4"/><line x1="184" y1="185" x2="184" y2="10" stroke="#9ca3af" stroke-width="0.4"/><line x1="193.8" y1="185" x2="193.8" y2="10" stroke="#9ca3af" stroke-width="0.4"/><line x1="203.5" y1="185" x2="203.5" y2="10" stroke="#9ca3af" stroke-width="0.4"/><line x1="213.2" y1="185" x2="213.2" y2="10" stroke="#9ca3af" stroke-width="0.4"/><line x1="222.9" y1="185" x2="222.9" y2="10" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="185" x2="222.9" y2="185" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="175.3" x2="222.9" y2="175.3" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="165.6" x2="222.9" y2="165.6" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="155.8" x2="222.9" y2="155.8" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="146.1" x2="222.9" y2="146.1" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="136.4" x2="222.9" y2="136.4" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="126.7" x2="222.9" y2="126.7" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="116.9" x2="222.9" y2="116.9" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="107.2" x2="222.9" y2="107.2" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="97.5" x2="222.9" y2="97.5" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="87.8" x2="222.9" y2="87.8" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="78.1" x2="222.9" y2="78.1" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="68.3" x2="222.9" y2="68.3" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="58.6" x2="222.9" y2="58.6" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="48.9" x2="222.9" y2="48.9" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="39.2" x2="222.9" y2="39.2" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="29.4" x2="222.9" y2="29.4" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="19.7" x2="222.9" y2="19.7" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="10" x2="222.9" y2="10" stroke="#9ca3af" stroke-width="0.4"/><line x1="77.1" y1="87.8" x2="222.9" y2="87.8" stroke="#9ca3af" stroke-width="1.4"/><line x1="145.1" y1="185" x2="145.1" y2="10" stroke="#9ca3af" stroke-width="1.4"/><text x="220.9" y="101.8" font-size="11" text-anchor="end" stroke="none" fill="#9ca3af">x</text><text x="139.1" y="20" font-size="11" text-anchor="end" stroke="none" fill="#9ca3af">y</text><text x="139.1" y="100.8" font-size="11" text-anchor="middle" stroke="none" fill="#9ca3af">O</text><polygon points="86.8,126.7 203.5,19.7 213.2,29.4 96.5,175.3" stroke="#2563eb" stroke-width="2" fill="#2563eb" fill-opacity="0.12"/><circle cx="86.8" cy="126.7" r="3.5" stroke="#2563eb" stroke-width="1" fill="#2563eb"/><text x="93.8" y="142.7" font-size="12" text-anchor="start" stroke="none" fill="#2563eb" font-weight="bold">A</text><circle cx="203.5" cy="19.7" r="3.5" stroke="#2563eb" stroke-width="1" fill="#2563eb"/><text x="196.5" y="12.7" font-size="12" text-anchor="end" stroke="none" fill="#2563eb" font-weight="bold">B</text><circle cx="213.2" cy="29.4" r="3.5" stroke="#2563eb" stroke-width="1" fill="#2563eb"/><text x="206.2" y="22.4" font-size="12" text-anchor="end" stroke="none" fill="#2563eb" font-weight="bold">C</text><circle cx="96.5" cy="175.3" r="3.5" stroke="#2563eb" stroke-width="1" fill="#2563eb"/><text x="103.5" y="191.3" font-size="12" text-anchor="start" stroke="none" fill="#2563eb" font-weight="bold">D</text></svg></div><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Triangle (hình tam giác) ABC has angle (góc) A = 45°, angle B = 105° and BC = 4√2 cm. Find the length (chiều dài) of AB.</p><div class="q-viz" role="img" aria-label="Hình minh hoạ câu 20"><svg width="300" height="159" viewBox="0 0 300 159" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="50.4,16 81.2,131 249.6,131" stroke="#2563eb" stroke-width="2.2" fill="#2563eb" fill-opacity="0.05"/><text x="50.4" y="10" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">A</text><text x="72.2" y="141" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">B</text><text x="258.6" y="141" font-size="12" text-anchor="middle" stroke="none" fill="currentColor" font-weight="bold">C</text><path d="M54.5,31.5 A16,16 0 0 0 64.3,24.0" stroke="#2563eb" stroke-width="1.6" fill="none"/><text x="69.9" y="45.4" font-size="11" text-anchor="middle" stroke="none" fill="#2563eb" font-weight="bold">45°</text><path d="M97.2,131.0 A16,16 0 0 0 77.1,115.5" stroke="#2563eb" stroke-width="1.6" fill="none"/><text x="100.7" y="109.6" font-size="11" text-anchor="middle" stroke="none" fill="#2563eb" font-weight="bold">105°</text><text x="165.4" y="150" font-size="11" text-anchor="middle" stroke="none" fill="#2563eb" font-weight="bold">4√2</text><text x="57.8" y="77.5" font-size="11" text-anchor="end" stroke="none" fill="#f97316" font-weight="bold">?</text></svg></div><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 20</summary>
-    <p><b>Đáp án: 49</b></p>
-    <p>Nhận dạng: tứ giác lồi cho bằng toạ độ bốn đỉnh, mỗi đỉnh nằm trên một cạnh của hình chữ nhật bao quanh.<br>Ý tưởng: vẽ hình chữ nhật có cạnh song song hai trục bao quanh hình, rồi trừ các tam giác vuông ở góc (phần thừa).<br>Bước 1: Hình chữ nhật bao quanh: x từ −6 đến 7 (rộng 13), y từ −9 đến 7 (cao 16);<br>diện tích 13 × 16 = 208.<br>Bước 2: Phần thừa là các tam giác vuông dựng trên từng cạnh: cạnh AB: 12 × 11 : 2 = 66, cạnh BC: 1 × 1 : 2 = 0,5, cạnh CD: 12 × 15 : 2 = 90, cạnh DA: 1 × 5 : 2 = 2,5.<br>Bước 3: Diện tích = 208 − (66 + 0,5 + 90 + 2,5) = 208 − 159 = 49.<br>Vậy diện tích là 49.</p>
+    <p><b>Đáp án: 4</b></p>
+    <p>Nhận dạng: biết hai góc và một cạnh của tam giác, cần một cạnh khác.<br>Ý tưởng: hạ đường cao BH xuống AC để có hai tam giác vuông chung cạnh BH, rồi dùng sin của góc nhọn.<br>Bước 1: Góc C = 180° − 45° − 105° = 30°.<br>Bước 2: Góc A, góc C nhọn nên H nằm giữa A và C.<br>Tam giác vuông BHC: BH = BC × sin C = 4√2 × 1/2 = 2√2 (sin 30° = 1/2).<br>Bước 3: Tam giác vuông BHA: BH = AB × sin A, nên AB = BH : sin A = 2√2 : √2/2 = 4 (cm) (sin 45° = √2/2).<br>Vậy AB = 4 cm.</p>
   </details>
 </li>
 </ol><h2>Phần 5: Tổ hợp <small>(5 câu × 4 điểm)</small></h2>
 <ol class="questions" start="21">
 <li class="q" id="cau-21">
   <div class="q-head"><span class="q-n">Câu 21</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">Real numbers x, y satisfy (thoả mãn) y² + x² + 18y = −2x − 82. Find x − y.</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">How many integer (số nguyên) values (giá trị) of x satisfy (thoả mãn) x² − 13 &lt; 12x?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 21</summary>
-    <p><b>Đáp án: 8</b></p>
-    <p>Nhận dạng: phương trình có hai ẩn, có x² và y², gom được thành tổng hai bình phương bằng 0.<br>Ý tưởng: tổng các số không âm bằng 0 thì từng số bằng 0.<br>Bước 1: Chuyển hết sang vế trái: x² + 2x + y² + 18y + 82 = 0.<br>Bước 2: Nửa hệ số của x là 2 : 2 = 1, nửa hệ số của y là 18 : 2 = 9;<br>tách 82 = 1² + 9² = 1 + 81.<br>Gom: (x² + 2x + 1) + (y² + 18y + 81) = 0, tức là (x + 1)² + (y + 9)² = 0.<br>Bước 3: Hai bình phương đều ≥ 0, tổng bằng 0 nên x + 1 = 0 và y + 9 = 0: x = −1, y = −9.<br>Bước 4: x − y = −1 − (−9) = 8.<br>Vậy x − y = 8.</p>
+    <p><b>Đáp án: 13</b></p>
+    <p>Nhận dạng: bất phương trình bậc hai, đếm nghiệm nguyên.<br>Ý tưởng: đưa về dạng x² + bx + c &lt; 0, phân tích (x − r₁)(x − r₂);<br>tích âm khi hai thừa số trái dấu, tức là x nằm giữa hai nghiệm.<br>Bước 1: Chuyển vế: x² − 12x − 13 &lt; 0.<br>Bước 2: Phân tích: (x + 1)(x − 13) &lt; 0, nên −1 &lt; x &lt; 13.<br>Bước 3: Các số nguyên thoả mãn: 0, 1, …, 12.<br>Bước 4: Đếm: 12 − 0 + 1 = 13 số.<br>Vậy có 13 số.</p>
   </details>
 </li>
 <li class="q" id="cau-22">
   <div class="q-head"><span class="q-n">Câu 22</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">There are 4 orange flags, 3 purple flags and 4 white flags; items of the same colour are identical. In how many ways (cách) can all of them be put in a row (hàng)?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">There are 2 white hats, 4 red hats and 6 pink hats; items of the same colour are identical. In how many ways (cách) can all of them be put in a row (hàng)?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 22</summary>
-    <p><b>Đáp án: 11550</b></p>
-    <p>Nhận dạng: xếp hàng các vật, vật cùng màu giống nhau.<br>Ý tưởng: chọn chỗ cho từng màu (màu ít trước), chỗ còn lại cho màu cuối, rồi nhân.<br>Bước 1: Có 4 + 3 + 4 = 11 chỗ trong hàng.<br>Bước 2: Chọn 3 chỗ trong 11 chỗ cho lá cờ tím: (11 × 10 × 9) : (3 × 2 × 1) = 165 cách.<br>11 × 10 × 9 là chọn lần lượt 3 chỗ có thứ tự;<br>thứ tự chọn không quan trọng nên chia cho 3 × 2 × 1.<br>Bước 3: Chọn 4 chỗ trong 8 chỗ còn lại cho lá cờ cam: (8 × 7 × 6 × 5) : (4 × 3 × 2 × 1) = 70 cách.<br>Bước 4: 4 chỗ còn lại cho lá cờ trắng: 1 cách.<br>Nhân: 165 × 70 = 11550.<br>Vậy có 11550 cách.<br>Mẹo: cũng bằng 11! : (4! × 3! × 4!), chia cho số cách đổi chỗ các vật cùng màu.</p>
+    <p><b>Đáp án: 13860</b></p>
+    <p>Nhận dạng: xếp hàng các vật, vật cùng màu giống nhau.<br>Ý tưởng: chọn chỗ cho từng màu (màu ít trước), chỗ còn lại cho màu cuối, rồi nhân.<br>Bước 1: Có 2 + 4 + 6 = 12 chỗ trong hàng.<br>Bước 2: Chọn 2 chỗ trong 12 chỗ cho chiếc mũ trắng: (12 × 11) : (2 × 1) = 66 cách.<br>12 × 11 là chọn lần lượt 2 chỗ có thứ tự;<br>thứ tự chọn không quan trọng nên chia cho 2 × 1.<br>Bước 3: Chọn 4 chỗ trong 10 chỗ còn lại cho chiếc mũ đỏ: (10 × 9 × 8 × 7) : (4 × 3 × 2 × 1) = 210 cách.<br>Bước 4: 6 chỗ còn lại cho chiếc mũ hồng: 1 cách.<br>Nhân: 66 × 210 = 13860.<br>Vậy có 13860 cách.<br>Mẹo: cũng bằng 12! : (2! × 4! × 6!), chia cho số cách đổi chỗ các vật cùng màu.</p>
   </details>
 </li>
 <li class="q" id="cau-23">
   <div class="q-head"><span class="q-n">Câu 23</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">Count the 4-digit (có bốn chữ số) numbers that have digit (chữ số) sum (tổng) 3. How many are there?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Count the 3-digit (có ba chữ số) numbers that have at least (ít nhất) one even (chẵn) digit (chữ số). How many are there?</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 23</summary>
-    <p><b>Đáp án: 10</b></p>
-    <p>Nhận dạng: đếm số có 4 chữ số mà tổng các chữ số bằng 3.<br>Ý tưởng: hạ hàng đầu đi 1 để mọi chữ số đều ≥ 0, rồi coi như chia bi: xếp bi và vách ngăn thành hàng.<br>Bước 1: Gọi các chữ số là a, b, c, d (a ≥ 1): a + b + c + d = 3.<br>Đặt a = 1 + f (f ≥ 0): f + b + c + d = 3 − 1 = 2.<br>Bước 2: Mỗi bộ số ứng với một cách xếp 2 viên bi và 3 vách thành hàng 2 + 3 = 5 chỗ (số bi giữa hai vách là một chữ số).<br>Mọi chữ số đều không quá 3 &lt; 10 nên bộ nào cũng hợp lệ.<br>Bước 3: Chọn 3 chỗ đặt vách trong 5 chỗ: (5 × 4) : (2 × 1) = 10.<br>Vậy có 10 số.</p>
+    <p><b>Đáp án: 775</b></p>
+    <p>Nhận dạng: đếm số có 3 chữ số có ít nhất một chữ số chẵn.<br>Ý tưởng: đếm phần bù: lấy tất cả các số trừ đi các số không thoả.<br>Bước 1: Số có 3 chữ số đi từ 100 đến 999: 999 − 100 + 1 = 900 số.<br>Bước 2: Số mọi chữ số đều lẻ: mọi hàng là chữ số lẻ (1, 3, 5, 7, 9): mỗi hàng 5 cách.<br>Có 5 × 5 × 5 = 125 số.<br>Bước 3: Trừ: 900 − 125 = 775.<br>Vậy có 775 số.<br>Mẹo: &quot;ít nhất một&quot; có nhiều trường hợp, còn phần bù chỉ có một trường hợp.</p>
   </details>
 </li>
 <li class="q" id="cau-24">
   <div class="q-head"><span class="q-n">Câu 24</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">How many ordered 4-tuples of integers (a, b, c, d), each greater than (lớn hơn) 2, satisfy (thoả mãn) a + b + c + d = 15?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">There are 12 cards numbered 1, 2, …, 12. Two cards are drawn one after another without replacement. Find the probability (xác suất) that the product (tích) of the two numbers is even (chẵn). Write this probability as a fraction (phân số) a/b in lowest terms (tối giản). Find a + b.</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 24</summary>
-    <p><b>Đáp án: 20</b></p>
-    <p>Nhận dạng: đếm bộ 4 số (có thứ tự) có tổng cho trước, mỗi số lớn hơn một số cho trước.<br>Ý tưởng: bớt trước phần bắt buộc để đưa về bộ 4 số nguyên dương, rồi đặt vách vào khe.<br>Bước 1: Mỗi số lớn hơn 2 nghĩa là mỗi số ≥ 3.<br>Đặt số mới bằng số cũ trừ 2 (vd a&#x27; = a − 2), số mới nào cũng ≥ 1.<br>Bước 2: Tổng các số mới: 15 − 4 × 2 = 7.<br>Coi mỗi đơn vị là một viên bi.<br>Bước 3: Xếp 7 viên bi thành hàng: có 7 − 1 = 6 khe giữa hai viên bi liền nhau.<br>Đặt 4 − 1 = 3 vách vào 3 khe khác nhau thì được 4 phần, phần nào cũng có ít nhất 1.<br>Bước 4: Chọn 3 khe trong 6 khe: (6 × 5 × 4) : (3 × 2 × 1) = 20 cách.<br>Vậy có 20 bộ.</p>
+    <p><b>Đáp án: 39</b></p>
+    <p>Nhận dạng: rút lần lượt hai thẻ, xét tích chẵn.<br>Ý tưởng: tích lẻ chỉ khi cả hai số đều lẻ nên đếm phần bù.<br>Bước 1: Rút lần lượt có thứ tự: 12 × 11 = 132 kết quả.<br>Có 6 số lẻ, 6 số chẵn.<br>Bước 2: Cả hai lẻ: 6 × 5 = 30.<br>Tích chẵn: 132 − 30 = 102.<br>Bước 3: Xác suất: 102/132 = 17/22.<br>Bước 4: Xác suất là 17/22, nên a = 17, b = 22, a + b = 17 + 22 = 39.<br>Vậy a + b = 39.</p>
   </details>
 </li>
 <li class="q" id="cau-25">
   <div class="q-head"><span class="q-n">Câu 25</span><span class="q-pts">4 điểm</span></div>
-  <p class="q-stem" lang="en">Roll a six-sided die (xúc xắc) 3 times (lần) in a row. How many ordered outcomes (kết quả) are there in which the product (tích) of the three numbers is at least (ít nhất) 150?</p><p class="q-fill">Điền đáp số: ……</p>
+  <p class="q-stem" lang="en">Given x, y are positive integers (số nguyên dương) with 3x + 8y = 862, find the greatest (lớn nhất) value (giá trị) of x − y.</p><p class="q-fill">Điền đáp số: ……</p>
   <details><summary>Đáp án và lời giải câu 25</summary>
-    <p><b>Đáp án: 7</b></p>
-    <p>Nhận dạng: đếm kết quả gieo ba xúc xắc có tích lớn.<br>Ý tưởng: liệt kê bộ không kể thứ tự (x ≥ y ≥ z) có tích đủ lớn, rồi đếm số cách đổi thứ tự của mỗi bộ.<br>Bước 1: Có 6 × 6 × 6 = 216 kết quả.<br>Bước 2: Bộ ba số giống nhau có 1 thứ tự, hai số giống nhau có 3, ba số khác nhau có 3 × 2 × 1 = 6.<br>Bước 3: x = 6, y = 6 cần 6 × 6 × z ≥ 150, nên z từ 5 tới 6: (6, 6, 6) có 1 cách, (6, 6, 5) có 3 cách.<br>Bước 4: x = 6, y = 5 cần 6 × 5 × z ≥ 150, nên z = 5: (6, 5, 5) có 3 cách.<br>Bước 5: Cộng lại: 1 + 3 + 3 = 7.<br>Vậy có 7 kết quả.</p>
+    <p><b>Đáp án: 280</b></p>
+    <p>Nhận dạng: phương trình bậc nhất hai ẩn nghiệm nguyên, tìm cực trị của một biểu thức bậc nhất.<br>Ý tưởng: rút y theo x, điều kiện y nguyên cho x cách đều nhau;<br>biểu thức cần tìm tăng (hoặc giảm) theo x nên đạt cực trị ở x lớn nhất hoặc nhỏ nhất.<br>Bước 1: y = (862 − 3x)/8;<br>y nguyên khi 862 − 3x chia hết cho 8, tức là x chia 8 dư 2 (thử x = 2: 862 − 6 = 856 = 8 × 107).<br>Bước 2: y ≥ 1 nên 3x ≤ 854, x ≤ 854/3;<br>x ≥ 1;<br>x = 2, 10, 18, …, 282.<br>Bước 3: x − y = (8x − (862 − 3x))/8 = (11x − 862)/8, tăng khi x tăng, nên giá trị lớn nhất đạt khi x lớn nhất: x = 282, y = 2.<br>Bước 4: x − y = 282 − 2 = 280.<br>Vậy giá trị lớn nhất là 280.</p>
   </details>
 </li>
 </ol>
 <h2 id="dap-an">Đáp án đề thi TIMO lớp 9</h2>
-<div class="table-wrap"><table class="answer-key"><thead><tr><th scope="col">Câu</th><th scope="col">Đáp án</th></tr></thead><tbody><tr><td><a href="#cau-1">Câu 1</a></td><td>12</td></tr><tr><td><a href="#cau-2">Câu 2</a></td><td>64</td></tr><tr><td><a href="#cau-3">Câu 3</a></td><td>18</td></tr><tr><td><a href="#cau-4">Câu 4</a></td><td>114</td></tr><tr><td><a href="#cau-5">Câu 5</a></td><td>152</td></tr><tr><td><a href="#cau-6">Câu 6</a></td><td>3</td></tr><tr><td><a href="#cau-7">Câu 7</a></td><td>1831</td></tr><tr><td><a href="#cau-8">Câu 8</a></td><td>15</td></tr><tr><td><a href="#cau-9">Câu 9</a></td><td>72</td></tr><tr><td><a href="#cau-10">Câu 10</a></td><td>6</td></tr><tr><td><a href="#cau-11">Câu 11</a></td><td>642</td></tr><tr><td><a href="#cau-12">Câu 12</a></td><td>2525</td></tr><tr><td><a href="#cau-13">Câu 13</a></td><td>2005</td></tr><tr><td><a href="#cau-14">Câu 14</a></td><td>2</td></tr><tr><td><a href="#cau-15">Câu 15</a></td><td>119</td></tr><tr><td><a href="#cau-16">Câu 16</a></td><td>165</td></tr><tr><td><a href="#cau-17">Câu 17</a></td><td>46</td></tr><tr><td><a href="#cau-18">Câu 18</a></td><td>11</td></tr><tr><td><a href="#cau-19">Câu 19</a></td><td>52</td></tr><tr><td><a href="#cau-20">Câu 20</a></td><td>49</td></tr><tr><td><a href="#cau-21">Câu 21</a></td><td>8</td></tr><tr><td><a href="#cau-22">Câu 22</a></td><td>11550</td></tr><tr><td><a href="#cau-23">Câu 23</a></td><td>10</td></tr><tr><td><a href="#cau-24">Câu 24</a></td><td>20</td></tr><tr><td><a href="#cau-25">Câu 25</a></td><td>7</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="answer-key"><thead><tr><th scope="col">Câu</th><th scope="col">Đáp án</th></tr></thead><tbody><tr><td><a href="#cau-1">Câu 1</a></td><td>205</td></tr><tr><td><a href="#cau-2">Câu 2</a></td><td>86</td></tr><tr><td><a href="#cau-3">Câu 3</a></td><td>75</td></tr><tr><td><a href="#cau-4">Câu 4</a></td><td>96</td></tr><tr><td><a href="#cau-5">Câu 5</a></td><td>72</td></tr><tr><td><a href="#cau-6">Câu 6</a></td><td>2</td></tr><tr><td><a href="#cau-7">Câu 7</a></td><td>2052</td></tr><tr><td><a href="#cau-8">Câu 8</a></td><td>1500</td></tr><tr><td><a href="#cau-9">Câu 9</a></td><td>11</td></tr><tr><td><a href="#cau-10">Câu 10</a></td><td>9</td></tr><tr><td><a href="#cau-11">Câu 11</a></td><td>2599</td></tr><tr><td><a href="#cau-12">Câu 12</a></td><td>7003</td></tr><tr><td><a href="#cau-13">Câu 13</a></td><td>107</td></tr><tr><td><a href="#cau-14">Câu 14</a></td><td>10</td></tr><tr><td><a href="#cau-15">Câu 15</a></td><td>311</td></tr><tr><td><a href="#cau-16">Câu 16</a></td><td>28</td></tr><tr><td><a href="#cau-17">Câu 17</a></td><td>81</td></tr><tr><td><a href="#cau-18">Câu 18</a></td><td>60</td></tr><tr><td><a href="#cau-19">Câu 19</a></td><td>84</td></tr><tr><td><a href="#cau-20">Câu 20</a></td><td>4</td></tr><tr><td><a href="#cau-21">Câu 21</a></td><td>13</td></tr><tr><td><a href="#cau-22">Câu 22</a></td><td>13860</td></tr><tr><td><a href="#cau-23">Câu 23</a></td><td>775</td></tr><tr><td><a href="#cau-24">Câu 24</a></td><td>39</td></tr><tr><td><a href="#cau-25">Câu 25</a></td><td>280</td></tr></tbody></table></div>
+<h2>Vòng khác của TIMO lớp 9</h2>
+<ul><li><b>Vòng loại:</b> <a href="/app/quiz?mode=exam&amp;contest=timo&amp;round=loai&amp;grade=9&amp;src=public" aria-label="Làm online đề TIMO vòng loại lớp 9" data-track="de-timo-loai-9-vong">Làm online</a> · <a aria-label="Tải PDF đề TIMO vòng loại lớp 9" href="/trial/open/pdf/timo-9-loai.pdf" download data-track="de-timo-loai-9-vong-pdf">Tải PDF</a></li><li><b>Vòng quốc tế:</b> <a href="/app/quiz?mode=exam&amp;contest=timo&amp;round=quocte&amp;grade=9&amp;src=public" aria-label="Làm online đề TIMO vòng quốc tế lớp 9" data-track="de-timo-quocte-9-vong">Làm online</a> · <a aria-label="Tải PDF đề TIMO vòng quốc tế lớp 9" href="/trial/open/pdf/timo-9-quocte.pdf" download data-track="de-timo-quocte-9-vong-pdf">Tải PDF</a></li></ul>
 <h2>Đề thi khác</h2>
 <p><b>Cùng cuộc thi TIMO, lớp khác:</b> <a href="/de-thi-timo/vong-quoc-gia/mam-non/">Mầm non</a> · <a href="/de-thi-timo/vong-quoc-gia/lop-1/">Lớp 1</a> · <a href="/de-thi-timo/vong-quoc-gia/lop-2/">Lớp 2</a> · <a href="/de-thi-timo/vong-quoc-gia/lop-3/">Lớp 3</a> · <a href="/de-thi-timo/vong-quoc-gia/lop-4/">Lớp 4</a> · <a href="/de-thi-timo/vong-quoc-gia/lop-5/">Lớp 5</a> · <a href="/de-thi-timo/vong-quoc-gia/lop-6/">Lớp 6</a> · <a href="/de-thi-timo/vong-quoc-gia/lop-7/">Lớp 7</a> · <a href="/de-thi-timo/vong-quoc-gia/lop-8/">Lớp 8</a></p>
 <p><b>Vòng đầu của TIMO lớp 9:</b> <a href="/de-thi-timo/lop-9/">đề thi thử TIMO lớp 9</a>.</p>
@@ -754,7 +751,7 @@
       </details>
       <details>
         <summary>Làm đề thi thử TIMO lớp 9 online ở đâu?</summary>
-        <div><p>Trên Cú Pi Math (cupimath.com/app): mỗi lần thi là một đề TIMO mới theo cấu trúc đã công bố, có bấm giờ, chấm điểm theo luật của cuộc thi và lời giải từng câu sau khi nộp bài.</p></div>
+        <div><p>Bấm “Làm đề này online” ở đầu trang: làm đúng đề này, có bấm giờ, không cần tài khoản. Đăng nhập app Cú Pi Math thì mỗi lần thi là một đề TIMO mới theo cấu trúc đã công bố, có lời giải từng câu sau khi nộp bài.</p></div>
       </details>
       <details>
         <summary>TIMO vòng quốc gia lớp 9 2026 thi ngày nào?</summary>
@@ -770,7 +767,7 @@
       </details>
       <details>
         <summary>Ôn dạng bài nào trước khi thi TIMO vòng quốc gia lớp 9?</summary>
-        <div><p>Đề chia đều 5 mảng nên cần ôn đủ cả 5, không bỏ mảng nào. Mỗi mảng có các dạng như: Chuồng bồ câu; Căn thức; Phân số tối giản; Góc; Hằng đẳng thức.</p></div>
+        <div><p>Đề chia đều 5 mảng nên cần ôn đủ cả 5, không bỏ mảng nào. Mỗi mảng có các dạng như: Dãy liên tiếp; Căn thức; Hằng đẳng thức; Góc; Bất phương trình.</p></div>
       </details>
 </div>
 
@@ -798,7 +795,7 @@
       <article class="learn-card">
         <a href="/toan-thcs/">
           <h3>Toán THCS lớp 6–9</h3>
-          <p>Dạng toán lớp 6–9 có lời giải, thi thử TIMO, Kangaroo, ASMO…</p>
+          <p>Dạng toán lớp 6–9 có lời giải, thi thử TIMO, Kangaroo (IKMC), ASMO…</p>
         </a>
       </article>
       <article class="learn-card">
@@ -822,7 +819,7 @@
       <article class="learn-card">
         <a href="/de-thi/">
           <h3>Đề thi có đáp án</h3>
-          <p>Đề TIMO, Kangaroo, ASMO, FMO… từ mầm non đến lớp 9, có lời giải.</p>
+          <p>Đề TIMO, Kangaroo (IKMC), ASMO, FMO… từ mầm non đến lớp 9, có lời giải.</p>
         </a>
       </article>
       <article class="learn-card">
@@ -861,7 +858,7 @@
         <li><a href="/thi-ikmc/">Thi Kangaroo (IKMC)</a></li>
         <li><a href="/de-thi/">Đề thi Toán quốc tế có đáp án</a></li>
         <li><a href="/de-thi-timo/">Đề thi TIMO có đáp án</a></li>
-        <li><a href="/de-thi-kangaroo/">Đề thi Kangaroo có đáp án</a></li>
+        <li><a href="/de-thi-kangaroo/">Đề thi Kangaroo (IKMC) có đáp án</a></li>
         <li><a href="/day-toan-cho-con/">Cách dạy toán cho con</a></li>
       </ul>
     </div>
@@ -889,7 +886,7 @@
       <p class="legal-org"><b>Hộ kinh doanh Phong Như Đăng</b> · Mã số HKD/MST: 001192033534, cấp lần đầu 15/09/2025 tại Phòng KT, HT&amp;ĐT phường Bạch Mai, Hà Nội · Địa chỉ: Số 255 phố Lạc Nghiệp, phường Bạch Mai, Hà Nội · ĐT: <a href="tel:+84344301016">0344 301 016</a> · Email: <a href="mailto:hello@cupimath.com">hello@cupimath.com</a></p>
       <a class="bct-badge" href="https://online.gov.vn/nen-tang/037613d7-926a-4a92-838e-2ac867ba09f5" target="_blank" rel="noopener" title="Đã xác nhận với Bộ Công Thương"><img src="/img/bct-da-thong-bao.png" alt="Đã thông báo Bộ Công Thương" width="118" height="44" loading="lazy"></a>
       <span>© 2026 Cú Pi Math</span>
-      <span>Không liên kết với ban tổ chức TIMO, HKIMO, FMO, Kangaroo, ASMO, SEAMO, SASMO, AMO, IMAS, Big Bay Bei, ITMC, AIMO, VIAMC, IMEC, PIMSO, JMMC, ELMO, CREST, SiL.</span>
+      <span>Không liên kết với ban tổ chức TIMO, HKIMO, FMO, Kangaroo (IKMC), ASMO, SEAMO, SASMO, AMO, IMAS, Big Bay Bei, ITMC, AIMO, VIAMC, IMEC, PIMSO, JMMC, ELMO, CREST, SiL.</span>
     </div>
   </div>
 </footer>

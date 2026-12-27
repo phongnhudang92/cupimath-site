@@ -655,6 +655,7 @@ figure.phone { margin: 0; }
 .q-opts b { color: var(--ink-3); margin-right: 4px; }
 .q-fill { color: var(--ink-3); margin: 8px 0; }
 .pdf-dl { margin: 1.2em 0; }
+.exam-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 1.2em 0 .5em; }
 .q details { margin-top: 8px; }
 .q summary { cursor: pointer; color: var(--teal); font-weight: 700; font-size: var(--text-sm); }
 .q summary:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; border-radius: 4px; }
