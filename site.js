@@ -23,7 +23,7 @@
     if (el.getAttribute('data-end') < today) el.hidden = true;
   });
   var calm = !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-  if (calm && document.querySelector('.season-ribbon:not([hidden])')) batsLater(9000);
+  if (calm && document.querySelector('.season-ribbon:not([hidden]):not(.cup-ribbon)')) batsLater(9000);
 
   // Video mẫu trên trang chủ: nút phát to giữa khung, ẩn khi video đã chạy (dùng thanh điều khiển của trình duyệt)
   document.querySelectorAll('.video-box').forEach(function (box) {
