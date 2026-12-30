@@ -119,6 +119,8 @@
         }).catch(function () {});
       } catch (e) { /* trình duyệt cũ: bỏ qua, trang vẫn chạy bình thường */ }
     };
+    // trang quy chế Cúp: đếm lượt mở, tách link bố mẹ gửi nhau (có mã giới thiệu)
+    if (location.pathname.indexOf('/cup-cu-pi') === 0) send('site_cup_view', { ref: /[?&]ref=/.test(location.search) });
     // bắt ở document: nút vẽ sau khi tải trang (thẻ kết quả tra điểm trong tra-cuu.js) cũng được đếm
     document.addEventListener('click', function (ev) {
       var a = ev.target && ev.target.closest ? ev.target.closest('[data-track]') : null;

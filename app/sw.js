@@ -23,6 +23,7 @@ self.addEventListener('notificationclick', (e) => {
   e.notification.close();
   const { url, logId } = e.notification.data || {};
   const target = new URL(url || './', self.registration.scope);
+  const path = target.pathname + target.search;   // giữ tham số (vd /cup?from=push) để app biết bé tới từ thông báo
   if (logId) target.searchParams.set('pl', logId);
   e.waitUntil((async () => {
     const tabs = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
@@ -31,7 +32,7 @@ self.addEventListener('notificationclick', (e) => {
     if (tab) {
       // app đang mở: nhắn để app tự chuyển màn (listenPushClicks ở src/lib/push.ts), không tải lại trang
       await tab.focus();
-      tab.postMessage({ type: 'cupi-push-open', url: target.pathname, logId: logId || null });
+      tab.postMessage({ type: 'cupi-push-open', url: path, logId: logId || null });
       return;
     }
     return self.clients.openWindow(target.href);

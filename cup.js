@@ -3,7 +3,7 @@
   var ref = (new URLSearchParams(location.search).get('ref') || '').toUpperCase();
   if (!/^[A-Z2-9]{6}$/.test(ref)) ref = '';
   if (ref) {
-    document.querySelectorAll('a[data-track="cup_register"]').forEach(function (a) { a.href = '/app/cup?ref=' + ref; });
+    document.querySelectorAll('a[data-track="cup_register"]').forEach(function (a) { a.href = '/app/cup?from=link&ref=' + ref; });
   }
   var btn = document.querySelector('[data-cup-share]');
   if (!btn || !(navigator.share || navigator.clipboard)) return;
